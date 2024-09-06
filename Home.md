@@ -10,3 +10,4 @@ Welcome to the content-2024-09 wiki!
 
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-09-nickname/week01)
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-09-nickname/week01)
+- 09 - Lena! -- [Title of homework](Link to your homework repo molab-2024-09-nickname/week01)
