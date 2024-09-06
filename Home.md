@@ -19,4 +19,4 @@ Welcome to the content-2024-09 wiki!
 - 10 - Lindsay -- [Title of homework](Link to your homework repo molab-2024-09-nickname/week01)
 -11-Enock--[Title of homework](Link to your homework repo molab-2024-09-nickname/week01)
 - 7-Chloe -- [Title of homework](Link to your homework repo molab-2024-09-nickname/week01)
-- 06 - Asgar! -- [Title of homework](Link to your homework repo molab-2024-09-nickname/week01)
+- 06 - Asgar-- [Title of homework](Link to your homework repo molab-2024-09-nickname/week01)
