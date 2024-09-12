@@ -9,7 +9,7 @@ Welcome to the content-2024-09 wiki!
 **Week 01 Homework Links**
 
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-09-nickname/week01)
-- 02-Jindi-- [Title of homework](Link to your homework repo molab-2024-09-nickname/week01)
+- 02-Jindi-- [Purple House](https://github.com/JindiChai/molab-2024-09-Jindi/tree/main/week1/Week1.playground)
 - 04-irvan-- [Title of homework](Link to your homework repo molab-2024-09-nickname/week01)
 - 05-Annica-- [Title of homework](Link to your homework repo molab-2024-09-nickname/week01)
 - 06-Asgar-- [Title of homework](Link to your homework repo molab-2024-09-nickname/week01)
