@@ -2,7 +2,7 @@ Welcome to the content-2024-09 wiki!
 
 ## Week 02 Homework
 
-- more ascii/UIRender art
+- ascii art/UIRender art
 - enter required links below
 - [details](https://github.com/molab-itp/content-2024-09/blob/main/weeks/02_swift.md#homework-week02)
 
