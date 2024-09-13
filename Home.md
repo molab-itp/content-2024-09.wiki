@@ -29,7 +29,7 @@ Welcome to the content-2024-09 wiki!
 - 13-keya -- [Daily Dose of Joy!](https://github.com/keys19/molab-2024-09-keya/tree/main)
 - 14-Leo -- -- [Title of homework](Link to your homework repo molab-2024-09-nickname/week01)
 - 15-James-- [Moonlight Crystal](https://github.com/DaBanBa/molab-2024-09-JamesWang/tree/main/01-Homework-Playground/01-Homework-Playground.playground)
-- 16-Leah -- [Title of homework](Link to your homework repo molab-2024-09-nickname/week01)
+- 16-Leah -- [Practice one](https://github.com/Leahhha/molab-2024-09-Leah)
 - 06-Ellen -- [Title of homework](Link to your homework repo molab-2024-09-nickname/week01)
 
 <!-- - 04-irvan-- [Title of homework](Link to your homework repo molab-2024-09-nickname/week01) -->
