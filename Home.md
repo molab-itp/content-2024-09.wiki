@@ -1,5 +1,15 @@
 Welcome to the content-2024-09 wiki!
 
+## Week 02 Homework
+
+- more ascii/UIRender art
+- enter required links below
+- [details](https://github.com/molab-itp/content-2024-09/blob/main/weeks/02_swift.md#homework-week02)
+
+**Week 02 Homework Links**
+
+- Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-09-nickname/week02)
+
 ## Week 01 Homework
 
 - work on swift fundamentals
