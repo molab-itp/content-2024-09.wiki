@@ -9,18 +9,18 @@ Welcome to the content-2024-09 wiki!
 **Week 02 Homework Links**
 
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-09-nickname/week02)
-- 01-Jindi-- [Title](repo link molab-2024-09-nickname/week02)
-- 02-Annica-- [Title](repo link molab-2024-09-nickname/week02)
-- 03-Asgar-- [Title](repo link molab-2024-09-nickname/week02)
-- 04-Chloe -- [Title](repo link molab-2024-09-nickname/week02)
-- 05-Lena! -- [Title](repo link molab-2024-09-nickname/week02)
-- 06-Ellen -- [Title](repo link molab-2024-09-nickname/week02)
-- 07-Lindsay -- [Title](repo link molab-2024-09-nickname/week02)
-- 08-Enock--[Title](repo link molab-2024-09-nickname/week02)
-- 09-keya -- [Title](repo link molab-2024-09-nickname/week02)
-- 10-Leo -- -- [Title](repo link molab-2024-09-nickname/week02)
-- 11-James-- [Title](repo link molab-2024-09-nickname/week02)
-- 12-Leah -- [Title](repo link molab-2024-09-nickname/week02)
+- 01-Jindi-- [Title](repo link molab-2024-09-name/week02)
+- 02-Annica-- [Title](repo link molab-2024-09-name/week02)
+- 03-Asgar-- [Title](repo link molab-2024-09-name/week02)
+- 04-Chloe -- [Title](repo link molab-2024-09-name/week02)
+- 05-Lena! -- [Title](repo link molab-2024-09-name/week02)
+- 06-Ellen -- [Title](repo link molab-2024-09-name/week02)
+- 07-Lindsay -- [Title](repo link molab-2024-09-name/week02)
+- 08-Enock--[Title](repo link molab-2024-09-name/week02)
+- 09-keya -- [Title](repo link molab-2024-09-name/week02)
+- 10-Leo -- -- [Title](repo link molab-2024-09-name/week02)
+- 11-James-- [Title](repo link molab-2024-09-name/week02)
+- 12-Leah -- [Title](repo link molab-2024-09-name/week02)
 
 ## Week 01 Homework
 
