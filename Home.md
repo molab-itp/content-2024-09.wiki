@@ -24,7 +24,7 @@ Welcome to the content-2024-09 wiki!
 - 06-Asgar-- [Football Simulation Game](https://github.com/Asgar-Fataymamode/molab-2024-09-Asgar)
 - 07-Chloe -- [Fishes](https://github.com/chloegg/molab-2024-09-Chloe/tree/main)
 - 09-Lena! -- [Title of homework](Link to your homework repo molab-2024-09-nickname/week01)
-- 10-Lindsay -- [Title of homework](Link to your homework repo molab-2024-09-nickname/week01)
+- 10-Lindsay -- [Learning Swift](https://github.com/l1ndsay05/molab-2024-09-Lindsay/blob/main/Week01
 - 11-Enock--[Title of homework](Link to your homework repo molab-2024-09-nickname/week01)
 - 13-keya -- [Daily Dose of Joy!](https://github.com/keys19/molab-2024-09-keya/tree/main)
 - 14-Leo -- -- [Title of homework](Link to your homework repo molab-2024-09-nickname/week01)
