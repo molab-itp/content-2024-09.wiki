@@ -42,6 +42,6 @@ Welcome to the content-2024-09 wiki!
 - 09-keya -- [Daily Dose of Joy!](https://github.com/keys19/molab-2024-09-keya/tree/main)
 - 10-Leo -- -- [ASCII ART](https://github.com/ImPrankster/molab-2024-09-Leo/tree/main/week01)
 - 11-James-- [Moonlight Crystal](https://github.com/DaBanBa/molab-2024-09-JamesWang/tree/main/01-Homework-Playground/01-Homework-Playground.playground)
-- 12-Leah -- [Practice one](https://github.com/Leahhha/molab-2024-09-Leah)
+- 12-Leah -- [Fun Emojis](https://github.com/Leahhha/molab-2024-09-Leah)
 
 <!-- - 04-irvan-- [Title of homework](Link to your homework repo molab-2024-09-nickname/week01) -->
