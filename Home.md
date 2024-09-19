@@ -9,7 +9,7 @@ Welcome to the content-2024-09 wiki!
 **Week 02 Homework Links**
 
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-09-nickname/week02)
-- 01-Jindi-- [Title](repo link molab-2024-09-name/week02)
+- 01-Jindi-- [Picnic Time!](https://github.com/JindiChai/molab-2024-09-Jindi/tree/main/week2)
 - 02-Annica-- [Title](repo link molab-2024-09-name/week02)
 - 03-Asgar-- [Title](repo link molab-2024-09-name/week02)
 - 04-Chloe -- [Title](repo link molab-2024-09-name/week02)
