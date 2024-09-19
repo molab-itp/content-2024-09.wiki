@@ -8,4 +8,4 @@ Week 2 - This week, I worked on creating ASCII images with Swift Playground, in 
 
                 let picLength = splitedPic[j].map { $0.count }.max() ?? 0
 
-Despite every possible picLength in this case as an integer value, the console will pop an error if I don't add the ?? 0; there seems to be some protocol behind it. In any case, I think this was a great week of learning, and I am looking forward to more swift!
+Despite every possible picLength being an integer value, the console will pop an error if I don't add the ?? 0; there seems to be some protocol behind it. In any case, I think this was a great week of learning, and I am looking forward to more swift!
