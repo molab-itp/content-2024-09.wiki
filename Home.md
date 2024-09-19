@@ -18,7 +18,7 @@ Welcome to the content-2024-09 wiki!
 - 07-Lindsay -- [Title](repo link molab-2024-09-name/week02)
 - 08-Enock--[Title](repo link molab-2024-09-name/week02)
 - 09-keya -- [Title](repo link molab-2024-09-name/week02)
-- 10-Leo -- -- [Title](repo link molab-2024-09-name/week02)
+- 10-Leo -- [POETIC PATTERN](https://github.com/ImPrankster/molab-2024-09-Leo/tree/main/week02)
 - 11-James-- [The Partying Animals!!](https://github.com/DaBanBa/molab-2024-09-JamesWang/tree/main/Week2/Week2.playground)
 - 12-Leah -- [Title](repo link molab-2024-09-name/week02)
 
