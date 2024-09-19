@@ -15,7 +15,7 @@ Welcome to the content-2024-09 wiki!
 - 04-Chloe -- [Title](repo link molab-2024-09-name/week02)
 - 05-Lena! -- [Title](repo link molab-2024-09-name/week02)
 - 06-Ellen -- [Title](repo link molab-2024-09-name/week02)
-- 07-Lindsay -- [Title](repo link molab-2024-09-name/week02)
+- 07-Lindsay -- [Mickey Mouse](https://github.com/l1ndsay05/molab-2024-09-Lindsay/tree/main/Week02)
 - 08-Enock--[Title](repo link molab-2024-09-name/week02)
 - 09-keya -- [Title](repo link molab-2024-09-name/week02)
 - 10-Leo -- [POETIC PATTERN](https://github.com/ImPrankster/molab-2024-09-Leo/tree/main/week02)
