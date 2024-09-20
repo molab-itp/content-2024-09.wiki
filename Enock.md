@@ -9,7 +9,7 @@ I utilized string interpolation for dynamic messages.
 This project enhanced my understanding of basic Swift programming concepts.
 
 
-WEEK 2
+## week 2
 In this project, I gained a comprehensive understanding of key Swift programming concepts through the creation of an ASCII art animal management system. Here are the specific learning outcomes I achieved:
 
 Understanding Object Types: I explored the three primary object types in Swift: enum, struct, and class. I learned the differences between these types, including the value semantics of structs and enums versus the reference semantics of classes.
