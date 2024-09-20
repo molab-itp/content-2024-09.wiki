@@ -36,7 +36,7 @@ Welcome to the content-2024-09 wiki!
   <!-- - 05-Lena! -- [Title](repo link molab-2024-09-name/week02) -->
   <!-- - 06-Ellen -- [Title](repo link molab-2024-09-name/week02) -->
 - 05-Lindsay -- [Mickey Mouse](https://github.com/l1ndsay05/molab-2024-09-Lindsay/tree/main/Week02)
-- 06-Enock--[Title](repo link molab-2024-09-name/week02)
+- 06-Enock--[Animal ASCII Gallery](https://github.com/EnockMagara/molab-2024-09-Enock/tree/main/WEEK2)
 - 07-Vlera--[Title](repo link molab-2024-09-name/week02)
 - 08-Keya -- [Teddy vs Panda: ASCII Showdown?"](https://github.com/keys19/molab-2024-09-keya/tree/main/week02)
 - 09-Janae--[Title](repo link molab-2024-09-name/week02)
