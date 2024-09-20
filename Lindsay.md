@@ -1,3 +1,9 @@
+# Week 02
+This week, I continued to work on 100 days of swiftui days 8-14, however, the syntax and properties used are now different from the other languages that I've learned. I had a lot of trouble understanding tuples, struct vs class, access control, and static properties. However, when doing the checkpoints, I found it not as hard as doing the mini quizzes since swift would pop up with errors when my syntax was wrong. The logic of what should be done was not as difficult since I think the logic part of coding is more intuitive to me than the syntax and which specific func or struct or class to use. 
+
+The homework, once I understood what was being asked, was really fun to play around. I chose the iconic Mickey Mouse and played around with the number of lines and characters in the drawing 
+Resources: code given to us in class + apple developer sources
+
 # Week 01
 
 First Class!
@@ -43,9 +49,3 @@ for i in 1...100{
 //The idea of for loops, while loops, and if, else statements are familiar to intro to python course 
 //that I took before, but the ternary operators and enums confuse me. I'm still trying to get familiar 
 //with them but I do also agree that these built in functions make the coding process easier to read
-
-
-# Week 02
-This week, I continued to work on 100 days of swiftui days 8-14, however, the syntax and properties used are now different from the other languages that I've learned. I had a lot of trouble understanding tuples, struct vs class, access control, and static properties. However, when doing the checkpoints, I found it not as hard as doing the mini quizzes since swift would pop up with errors when my syntax was wrong. The logic of what should be done was not as difficult since I think the logic part of coding is more intuitive to me than the syntax and which specific func or struct or class to use. 
-
-The homework, once I understood what was being asked, was really fun to play around. I chose the iconic Mickey Mouse and played around with the number of lines and characters in the drawing 
