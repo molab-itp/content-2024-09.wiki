@@ -16,3 +16,7 @@ Execution was interrupted, reason: EXC_BREAKPOINT (code=1, subcode=0x1062ccd38).
 __lldb_expr_23/ascii figures.xcplaygroundpage:6: Fatal error: Unexpectedly found nil while unwrapping an Optional value
 
 I tried to debug it for 15 minutes, got nowhere, and suddenly the code started working and I saw the ASCII characters in the output. Not sure if it was by luck or not, but I need an explanation for why there was an error at first and now there isn't.
+
+This is the photo to ASCII website link:
+
+https://www.asciiart.eu/image-to-ascii
