@@ -7,3 +7,23 @@ I can generate random numbers using Int.random(in: 1...100). 2. I used a for loo
 I declared and initialized variables like var isGuessedCorrectly and let maxAttempts.
 I utilized string interpolation for dynamic messages.
 This project enhanced my understanding of basic Swift programming concepts.
+
+
+WEEK 2
+In this project, I gained a comprehensive understanding of key Swift programming concepts through the creation of an ASCII art animal management system. Here are the specific learning outcomes I achieved:
+
+Understanding Object Types: I explored the three primary object types in Swift: enum, struct, and class. I learned the differences between these types, including the value semantics of structs and enums versus the reference semantics of classes.
+
+Implementing Protocols: I utilized protocols to define common behaviors for different animal types. This experience taught me how to create and adopt protocols, ensuring a consistent interface across various implementations.
+
+Utilizing Structs: By using structs to encapsulate animal properties, I grasped how to define and manage data structures in Swift. I understood the importance of stored properties and how to initialize them effectively.
+
+Creating Classes: I gained experience in defining classes that implement protocols, allowing for more complex behaviors and interactions. I learned about initializers, methods, and how to manage state within class instances.
+Using Extensions: By extending the functionality of classes, I learned how to add new methods and properties without modifying the original class definition. This promoted code organization and modularity.
+
+Incorporating ASCII Art: The integration of ASCII art added a creative element to my project, allowing me to visualize my data structures. 
+
+
+//Here is the reference to the Youtube tutorial :
+// https://www.youtube.com/watch?v=X3wxs3iQVek
+// A useful textbook i used is iOS 15 Programming Fundamentals with Swift by Matt Neuburg.
