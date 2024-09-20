@@ -5,3 +5,14 @@ I decided to go with option 2 for learning Swift programming. I've totaled aroun
 Note: Not sure why it's in a zip format. I committed the changes to main from Git.
 
 # Week 02
+
+I continued with days 7-14. I've not finished yet as the material is a bit more complex and less easy to digest. This is the point where things are starting to get a little bit difficult (and dare I say boring).
+**As for the ASCII project, I kept getting this error in the output when I ran the code:**
+
+Execution was interrupted, reason: EXC_BREAKPOINT (code=1, subcode=0x1062ccd38).
+
+**And this error next to line 6:**
+
+__lldb_expr_23/ascii figures.xcplaygroundpage:6: Fatal error: Unexpectedly found nil while unwrapping an Optional value
+
+I tried to debug it for 15 minutes, got nowhere, and suddenly the code started working and I saw the ASCII characters in the output. Not sure if it was by luck or not, but I need an explanation for why there was an error at first and now there isn't.
