@@ -1,5 +1,25 @@
 Welcome to the content-2024-09 wiki!
 
+## Week 03 Homework
+
+- single view SwiftUI app
+- enter required links below
+- [details](https://github.com/molab-itp/content-2024-09/blob/main/weeks/03_swiftui.md#homework-week03)
+
+**Week 03 Homework Links**
+
+- 01-Jindi-- [Title](repo link molab-2024-09-name/week03)
+- 02-Annica-- [Title](repo link molab-2024-09-name/week03)
+- 03-Asgar-- [Title](repo link molab-2024-09-name/week03)
+- 04-Chloe -- [Title](repo link molab-2024-09-name/week03)
+- 05-Lindsay -- [Title](repo link molab-2024-09-name/week03)
+- 06-Enock --[Title](repo link molab-2024-09-name/week03)
+- 07 Vlera --[Title](repo link molab-2024-09-name/week03)
+- 08-Keya -- [Title](repo link molab-2024-09-name/week03)
+- 09 Janae --[Title](repo link molab-2024-09-name/week03)
+- 10-James-- [Title](repo link molab-2024-09-name/week03)
+- 11-Leo -- [Title](repo link molab-2024-09-name/week03)
+
 ## Week 02 Homework
 
 - ascii art/UIRender art
