@@ -42,7 +42,7 @@ The task was to display a series of football-related ASCII images in order, with
 
 ### Features:
 - **Sequential display of ASCII images** representing a football match.
-- **Descriptions** are shown before each image, providing context (e.g., "Here is the stadium in which the game will be played").
+- **Descriptions** are shown before each image, providing context.
 - **Images sourced from the resources folder**: ASCII files were loaded dynamically and displayed.
 - **Simple code structure**: Functions were used to read from text files and print ASCII art to the console.
 
