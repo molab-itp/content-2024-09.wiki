@@ -13,14 +13,16 @@ Welcome to the content-2024-09 wiki!
 - 02-Annica-- [Prominent Figures](https://github.com/annicadng/molab-2024-09-annica/tree/main/Week02)
 - 03-Asgar-- [Title](repo link molab-2024-09-name/week02)
 - 04-Chloe -- [Visit to the Zoo](https://github.com/chloegg/molab-2024-09-Chloe/tree/main/week2)
-- 05-Lena! -- [Title](repo link molab-2024-09-name/week02)
-- 06-Ellen -- [Title](repo link molab-2024-09-name/week02)
-- 07-Lindsay -- [Mickey Mouse](https://github.com/l1ndsay05/molab-2024-09-Lindsay/tree/main/Week02)
-- 08-Enock--[Title](repo link molab-2024-09-name/week02)
-- 09-keya -- [Teddy vs Panda: ASCII Showdown?"](https://github.com/keys19/molab-2024-09-keya/tree/main/week02)
+  <!-- - 05-Lena! -- [Title](repo link molab-2024-09-name/week02) -->
+  <!-- - 06-Ellen -- [Title](repo link molab-2024-09-name/week02) -->
+- 05-Lindsay -- [Mickey Mouse](https://github.com/l1ndsay05/molab-2024-09-Lindsay/tree/main/Week02)
+- 06-Enock--[Title](repo link molab-2024-09-name/week02)
+- 07-Vlera--[Title](repo link molab-2024-09-name/week02)
+- 08-Keya -- [Teddy vs Panda: ASCII Showdown?"](https://github.com/keys19/molab-2024-09-keya/tree/main/week02)
+- 09-Janae--[Title](repo link molab-2024-09-name/week02)
 - 10-Leo -- [POETIC PATTERN](https://github.com/ImPrankster/molab-2024-09-Leo/tree/main/week02)
 - 11-James-- [The Partying Animals!!](https://github.com/DaBanBa/molab-2024-09-JamesWang/tree/main/Week2/Week2.playground)
-- 12-Leah -- [Title](repo link molab-2024-09-name/week02)
+<!-- - 12-Leah -- [Title](repo link molab-2024-09-name/week02) -->
 
 ## Week 01 Homework
 
