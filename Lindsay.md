@@ -3,6 +3,7 @@ This week, I continued to work on 100 days of swiftui days 8-14, however, the sy
 
 The homework, once I understood what was being asked, was really fun to play around. I chose the iconic Mickey Mouse and played around with the number of lines and characters in the drawing 
 Resources: code given to us in class + apple developer sources
+
 Ascii Art Source: https://www.asciiart.eu/cartoons/mickey-mouse
 
 # Week 01
