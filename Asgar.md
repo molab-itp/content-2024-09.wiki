@@ -50,4 +50,3 @@ The task was to display a series of football-related ASCII images in order, with
 - How to organize external resources (like `.txt` files) in an Xcode Playground.
 - Loading and displaying data (ASCII art) from external text files in Swift.
 - Using Swift functions to handle repetitive tasks such as displaying text and images in sequence.
-- Improving understanding of file paths, `Bundle`, and resource management in Swift.
