@@ -12,7 +12,7 @@ Welcome to the content-2024-09 wiki!
 - 01-Jindi-- [Picnic Time!](https://github.com/JindiChai/molab-2024-09-Jindi/tree/main/week2)
 - 02-Annica-- [Prominent Figures](https://github.com/annicadng/molab-2024-09-annica/tree/main/Week02)
 - 03-Asgar-- [Title](repo link molab-2024-09-name/week02)
-- 04-Chloe -- [Title](repo link molab-2024-09-name/week02)
+- 04-Chloe -- [Visit to the Zoo](https://github.com/chloegg/molab-2024-09-Chloe/tree/main/week2)
 - 05-Lena! -- [Title](repo link molab-2024-09-name/week02)
 - 06-Ellen -- [Title](repo link molab-2024-09-name/week02)
 - 07-Lindsay -- [Mickey Mouse](https://github.com/l1ndsay05/molab-2024-09-Lindsay/tree/main/Week02)
