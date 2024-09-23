@@ -6,3 +6,8 @@ I read through Swift's doc, learned about the basics, like variables, function, 
 
 ## Week 02
 
+A few thoughts:
+
+- The type casting is very literal, and you need to manually cast the type often. E.g. `5 / 100` is `0` unless you do `Double(5) / Double(100)`.
+
+- The language server is kinda slow.
