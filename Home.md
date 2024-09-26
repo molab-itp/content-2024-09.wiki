@@ -13,7 +13,7 @@ Welcome to the content-2024-09 wiki!
 - 02-Annica-- [Title](repo link molab-2024-09-name/week03)
 - 03-Asgar-- [Title](repo link molab-2024-09-name/week03)
 - 04-Chloe -- [Title](repo link molab-2024-09-name/week03)
-- 05-Lindsay -- [Title](repo link molab-2024-09-name/week03)
+- 05-Lindsay -- [RGB Picker](https://github.com/l1ndsay05/molab-2024-09-Lindsay/tree/main/week03)
 - 06-Enock --[Title](repo link molab-2024-09-name/week03)
 - 07 Vlera --[Title](repo link molab-2024-09-name/week03)
 - 08-Keya -- [Title](repo link molab-2024-09-name/week03)
