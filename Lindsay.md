@@ -1,3 +1,8 @@
+# Week 03
+This week, I continued with the 100 days of learning SwiftUI, this time moving on to create a bill splitting program. Whenever there were things I didn't understand, I would reference to Apple's developer tools. It was a lot more intuitive to follow through this week because the logic and syntax previously learned was being put into actual use. I am definitely only comfortable with what was covered, such as creating sections, forms and such. Although not exactly alike, it has similar thought processes as html and css in a way?
+
+For my homework, I did something fairly simple, in which the user can input a number from 0-255 for r g and b values that changes the colour of the circle drawn. After writing my code, I realised that instead of having an input number, it would make more sense for it to be a slider to see the gradient differences, so I think I might change it to a slider later on. I also named my folder weirdly, naming both my week 3 folder "week03" and also my swiftUI app folder "week03" which seems to be causing some troubles for Github 
+
 # Week 02
 This week, I continued to work on 100 days of swiftui days 8-14, however, the syntax and properties used are now different from the other languages that I've learned. I had a lot of trouble understanding tuples, struct vs class, access control, and static properties. However, when doing the checkpoints, I found it not as hard as doing the mini quizzes since swift would pop up with errors when my syntax was wrong. The logic of what should be done was not as difficult since I think the logic part of coding is more intuitive to me than the syntax and which specific func or struct or class to use. 
 
