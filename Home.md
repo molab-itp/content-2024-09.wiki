@@ -11,7 +11,7 @@ Welcome to the content-2024-09 wiki!
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-09-nickname/week03)
 - 01-Jindi-- [🍊🍓🍑](https://github.com/JindiChai/molab-2024-09-Jindi/tree/main/week3)
 - 02-Annica-- [randomly colored vectors](https://github.com/annicadng/molab-2024-09-annica)
-- 03-Asgar-- [Title](repo link molab-2024-09-name/week03)
+- 03-Asgar-- [Football Random Facts Generator App](https://github.com/Asgar-Fataymamode/molab-2024-09-Asgar/tree/main/week%203)
 - 04-Chloe -- [Title](repo link molab-2024-09-name/week03)
 - 05-Lindsay -- [RGB Picker](https://github.com/l1ndsay05/molab-2024-09-Lindsay/tree/main/week03)
 - 06-Enock --[RANDOM_ART](https://github.com/EnockMagara/molab-2024-09-Enock/tree/main/WEEK3)
