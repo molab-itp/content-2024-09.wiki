@@ -20,3 +20,7 @@ I tried to debug it for 15 minutes, got nowhere, and suddenly the code started w
 This is the photo to ASCII website link:
 
 https://www.asciiart.eu/image-to-ascii
+
+# Week 03
+
+I am still trying to familiarize myself with SwiftUI principles, occasionally testing the sample code given in _100 Days of SwiftUI_ in XCode. I am frustrated with its extremely slow run-time, which makes studying SwiftUI tedious and borderline laborious. I am so used to the instant results I get when I run a p5.js sketch or the code for a website (all it takes is a simple refresh), that I expect that same efficiency in XCode. I still can't get over the fact that this is the standard software that Apple developers use--you would expect it to be faster given the positive reputation that Apple UI gets. 
