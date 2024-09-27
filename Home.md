@@ -18,7 +18,7 @@ Welcome to the content-2024-09 wiki!
 - 07 Vlera --[Title](repo link molab-2024-09-name/week03)
 - 08-Keya -- [Title](repo link molab-2024-09-name/week03)
 - 09 Janae --[Title](repo link molab-2024-09-name/week03)
-- 10-James-- [Title](repo link molab-2024-09-name/week03)
+- 10-James-- [MoonCrystal+](https://github.com/DaBanBa/molab-2024-09-JamesWang/tree/main/Week3)
 - 11-Leo -- [Title](repo link molab-2024-09-name/week03)
 
 ## Week 02 Homework
