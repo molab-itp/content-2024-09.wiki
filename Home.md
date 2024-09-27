@@ -14,7 +14,7 @@ Welcome to the content-2024-09 wiki!
 - 03-Asgar-- [Title](repo link molab-2024-09-name/week03)
 - 04-Chloe -- [Title](repo link molab-2024-09-name/week03)
 - 05-Lindsay -- [RGB Picker](https://github.com/l1ndsay05/molab-2024-09-Lindsay/tree/main/week03)
-- 06-Enock --[Title](repo link molab-2024-09-name/week03)
+- 06-Enock --[RANDOM_ART](https://github.com/EnockMagara/molab-2024-09-Enock/tree/main/WEEK3)
 - 07 Vlera --[Title](repo link molab-2024-09-name/week03)
 - 08-Keya -- [Shape symphony](https://github.com/keys19/molab-2024-09-keya/tree/main/week3)
 - 09 Janae --[Title](repo link molab-2024-09-name/week03)
