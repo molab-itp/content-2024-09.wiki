@@ -9,3 +9,7 @@ Week 2 - This week, I worked on creating ASCII images with Swift Playground, in 
                 let picLength = splitedPic[j].map { $0.count }.max() ?? 0
 
 Despite every possible picLength being an integer value, the console will pop an error if I don't add the ?? 0; there seems to be some protocol behind it. In any case, I think this was a great week of learning, and I am looking forward to more swift!
+
+# Week 3
+
+Week 3 - This week, I experimented with swiftUI, how it structures, and how it works. I think while its parameters and syntax are very complex, the logic is rather clear. I didn't have much problem with it. I also implemented the learning into my homework, creating almost a DOM with stacks and using functions to fill them out. If anything, I think the idea of options kind of tricked me a little bit, with Int? and Int not being the same thing. In any case, I think this was a great week of learning, and I am looking forward to more swift!
