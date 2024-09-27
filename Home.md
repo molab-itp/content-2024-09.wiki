@@ -67,6 +67,6 @@ Welcome to the content-2024-09 wiki!
 - 11-James-- [Moonlight Crystal](https://github.com/DaBanBa/molab-2024-09-JamesWang/tree/main/01-Homework-Playground/01-Homework-Playground.playground)
 - 12-Leah -- [Fun Emojis](https://github.com/Leahhha/molab-2024-09-Leah)
 - 13-Enock--[Title](repo link molab-2024-09-name/week02)
-- 14-Vlera--[Title](repo link molab-2024-09-name/week02)
+- 14-Vlera--[Week 1](https://github.com/vm2291/molab-2024-09-vlera/tree/main/week01)
 
 <!-- - 04-irvan-- [Title of homework](Link to your homework repo molab-2024-09-nickname/week01) -->
