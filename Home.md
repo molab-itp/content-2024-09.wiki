@@ -19,7 +19,7 @@ Welcome to the content-2024-09 wiki!
 - 08-Keya -- [Shape symphony](https://github.com/keys19/molab-2024-09-keya/tree/main/week3)
 - 09 Janae --[Title](repo link molab-2024-09-name/week03)
 - 10-James-- [MoonCrystal+](https://github.com/DaBanBa/molab-2024-09-JamesWang/tree/main/Week3)
-- 11-Leo -- [Title](repo link molab-2024-09-name/week03)
+- 11-Leo -- [POEM IN AN APP](https://github.com/ImPrankster/molab-2024-09-Leo/tree/main/week03/Cool%20Stuff%201)
 
 ## Week 02 Homework
 
