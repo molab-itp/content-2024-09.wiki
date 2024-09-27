@@ -10,7 +10,7 @@ For this week's homework, I continued with the Swift lesson from "100 Days of Sw
 
 For the coding portion of this week's homework, I decided to focus on creating ASCII art of animals. Since I made a simple version of the ASCII art last week, I thought I would challenge myself a bit more to add to what I already had. Thus I created 4 Txt files and added the art into them and that process was fun as I got to design them myself. For the actual code portion, instead of just printing all 4 animals out directly, I made it so that the user could choose which one to see as if they were at the zoo. In the beginning, I had a small issue where I wanted the user to be again to type in a number in the output and then the animal showed up based on the corresponding number. I did some research, and it seems like it isn't possible with Xcode, so now you would have to change the number within the code to choose the animal.
 
-#Week 03
+# Week 03
 
 This week I continued my study on SwiftUI and slowed down my pace so I would understand the information in depth. Along with that, I looked into SwiftUI and how the making of the interface works. For SwiftUI, I understood how the layout works and the code that goes along with it by watching videos found online.
 
