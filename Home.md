@@ -9,7 +9,7 @@ Welcome to the content-2024-09 wiki!
 **Week 03 Homework Links**
 
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-09-nickname/week03)
-- 01-Jindi-- [Title](repo link molab-2024-09-name/week03)
+- 01-Jindi-- [🍊🍓🍑](https://github.com/JindiChai/molab-2024-09-Jindi/tree/main/week3)
 - 02-Annica-- [Title](repo link molab-2024-09-name/week03)
 - 03-Asgar-- [Title](repo link molab-2024-09-name/week03)
 - 04-Chloe -- [Title](repo link molab-2024-09-name/week03)
