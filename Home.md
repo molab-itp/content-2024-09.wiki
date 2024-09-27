@@ -16,7 +16,7 @@ Welcome to the content-2024-09 wiki!
 - 05-Lindsay -- [RGB Picker](https://github.com/l1ndsay05/molab-2024-09-Lindsay/tree/main/week03)
 - 06-Enock --[Title](repo link molab-2024-09-name/week03)
 - 07 Vlera --[Title](repo link molab-2024-09-name/week03)
-- 08-Keya -- [Title](repo link molab-2024-09-name/week03)
+- 08-Keya -- [Shape symphony](https://github.com/keys19/molab-2024-09-keya/tree/main/week3)
 - 09 Janae --[Title](repo link molab-2024-09-name/week03)
 - 10-James-- [MoonCrystal+](https://github.com/DaBanBa/molab-2024-09-JamesWang/tree/main/Week3)
 - 11-Leo -- [Title](repo link molab-2024-09-name/week03)
