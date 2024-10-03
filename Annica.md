@@ -40,6 +40,9 @@ For some reason, my laptop doesn't like XCode as there have been too many strang
 I renamed all the files and came across this error...
 
 <img width="273" alt="Screenshot 2024-10-03 at 7 24 56 PM" src="https://github.com/user-attachments/assets/c3f58ed6-2999-4e34-ad20-b61eebc50feb">
+
+...and fixed it, as displayed through the following screenshots...
+
 <img width="574" alt="Screenshot 2024-10-03 at 7 25 01 PM" src="https://github.com/user-attachments/assets/2e757529-effa-453d-98a1-30f49a1cf4ee">
 <img width="574" alt="Screenshot 2024-10-03 at 7 25 12 PM" src="https://github.com/user-attachments/assets/e973d08f-3310-4e00-be21-94ee4964f65c">
 <img width="574" alt="Screenshot 2024-10-03 at 7 25 18 PM" src="https://github.com/user-attachments/assets/42c4be0a-c71a-4d1a-b43a-1deedc07dc59">
