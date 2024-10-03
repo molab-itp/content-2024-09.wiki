@@ -26,3 +26,6 @@ https://www.asciiart.eu/image-to-ascii
 I am still trying to familiarize myself with SwiftUI principles, occasionally testing the sample code given in _100 Days of SwiftUI_ in XCode. I am frustrated with its extremely slow run-time, which makes studying SwiftUI tedious and borderline laborious. I am so used to the instant results I get when I run a p5.js sketch or the code for a website (all it takes is a simple refresh), that I expect that same efficiency in XCode. I still can't get over the fact that this is the standard software that Apple developers use--you would expect it to be faster given the positive reputation that Apple UI gets. 
 
 As for the learning itself-- to be honest, I was getting tired of learning Swift by reading and then implementing the code samples into XCode. Also, Swift's principles weren't really sticking with me as much as other languages have in the past, so I began to despise it (which is really weird because I actually enjoy coding so theoretically I should enjoy coding with Swift). This week is the week where I've switched up my method of learning. I'm about 30 minutes into Paul Hudson's [Learn the Essentials of Swift in one hour](https://www.youtube.com/watch?v=n5X_V81OYnQ) and the concepts are piecing together way better than they did before. 
+
+# Week 04
+
