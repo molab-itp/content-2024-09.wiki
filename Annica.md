@@ -35,4 +35,4 @@ Now onto the app creating part-- I tried to open up an app project in XCode, whi
 
 <img width="953" alt="Screenshot 2024-10-03 at 6 31 50 PM" src="https://github.com/user-attachments/assets/33d985c4-88cb-479f-a894-6ea7fc60fff2">
 
-For some reason, my laptop doesn't like XCode as there have been too many strange mishaps that have happened by coincidence...but I digress...I ended up duplicating the AboutMe app files and moving them to my Week04 folder, because every time I tried to log in to those codesign login, another login popup poppped up on my screen.
+For some reason, my laptop doesn't like XCode as there have been too many strange mishaps that have happened by coincidence...but I digress...I ended up duplicating the AboutMe app files and moving them to my Week04 folder, because every time I tried to log in to those codesign keychain logins, another one popped up on my screen.
