@@ -29,3 +29,8 @@ As for the learning itself-- to be honest, I was getting tired of learning Swift
 
 # Week 04
 
+I like how similar creating apps is to creating a website. I found that creating files within the app folder was much like creating files within a project folder—you create the app's/website's pages and call them in a designated "nav" or "content view" folder to be viewed, except the syntax is a little different. I do prefer Swift's syntax more; it was refreshing to see no <> operators in the syntax, which allowed for the code to be much more tidy and easy to read.
+
+Now onto the app creating part-- I tried to open up an app project in XCode, which was successful until I was hit with many of these things:
+
+<img width="953" alt="Screenshot 2024-10-03 at 6 31 50 PM" src="https://github.com/user-attachments/assets/33d985c4-88cb-479f-a894-6ea7fc60fff2">
