@@ -12,7 +12,7 @@ Welcome to the content-2024-09 wiki!
 - 02-Annica -- [Title](repo link molab-2024-09-name/week04)
 - 03-Asgar -- [Title](repo link molab-2024-09-name/week04)
 - 04-Chloe -- [Title](repo link molab-2024-09-name/week04)
-- 05-Lindsay -- [Title](repo link molab-2024-09-name/week04)
+- 05-Lindsay -- [Animal Noise](https://github.com/l1ndsay05/molab-2024-09-Lindsay/tree/main/week04)
 - 06-Enock -- [Title](repo link molab-2024-09-name/week04)
 - 08-Keya -- [Title](repo link molab-2024-09-name/week04)
 - 07-Vlera -- [Title](repo link molab-2024-09-name/week04)
