@@ -14,7 +14,7 @@ Welcome to the content-2024-09 wiki!
 - 04-Chloe -- [Title](repo link molab-2024-09-name/week04)
 - 05-Lindsay -- [Animal Noise](https://github.com/l1ndsay05/molab-2024-09-Lindsay/tree/main/week04)
 - 06-Enock -- [Title](repo link molab-2024-09-name/week04)
-- 08-Keya -- [Title](repo link molab-2024-09-name/week04)
+- 08-Keya -- [Mindful Minutes](https://github.com/keys19/molab-2024-09-keya/tree/main/week04)
 - 07-Vlera -- [Title](repo link molab-2024-09-name/week04)
 - 08-James -- [Title](repo link molab-2024-09-name/week04)
 - 09-Leo -- [Title](repo link molab-2024-09-name/week04)
