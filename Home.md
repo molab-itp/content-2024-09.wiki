@@ -8,7 +8,7 @@ Welcome to the content-2024-09 wiki!
 
 **Week 04 Homework Links**
 
-- 01-Jindi -- [Title](repo link molab-2024-09-name/week04)
+- 01-Jindi -- [Focus Timer](https://github.com/JindiChai/molab-2024-09-Jindi/tree/main/Week4)
 - 02-Annica -- [Circle](https://github.com/annicadng/molab-2024-09-annica/tree/main/Week%2004)
 - 03-Asgar -- [Title](repo link molab-2024-09-name/week04)
 - 04-Chloe -- [Title](repo link molab-2024-09-name/week04)
