@@ -16,7 +16,7 @@ Welcome to the content-2024-09 wiki!
 - 06-Enock -- [Title](repo link molab-2024-09-name/week04)
 - 08-Keya -- [Mindful Minutes](https://github.com/keys19/molab-2024-09-keya/tree/main/week04)
 - 07-Vlera -- [Title](repo link molab-2024-09-name/week04)
-- 08-James -- [Title](repo link molab-2024-09-name/week04)
+- 08-James -- [Music Time!](https://github.com/DaBanBa/molab-2024-09-JamesWang/tree/main/Week4/Week4)
 - 09-Leo -- [Title](repo link molab-2024-09-name/week04)
 - 10-Janae --[Title](repo link molab-2024-09-name/week04)
 - 11-Vlera --[Title](repo link molab-2024-09-name/week04)
