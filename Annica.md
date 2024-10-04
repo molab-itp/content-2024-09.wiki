@@ -48,3 +48,5 @@ I renamed all the files and came across this error...
 <img width="574" alt="Screenshot 2024-10-03 at 7 25 18 PM" src="https://github.com/user-attachments/assets/42c4be0a-c71a-4d1a-b43a-1deedc07dc59">
 
 ...that, dare I say...I'm very proud of troubleshooting.
+
+This error (albeit very minor) made it 10000x easier to troubleshoot the future errors I had. 
