@@ -11,7 +11,7 @@ Welcome to the content-2024-09 wiki!
 - 01-Jindi -- [Focus Timer](https://github.com/JindiChai/molab-2024-09-Jindi/tree/main/Week4)
 - 02-Annica -- [Circle](https://github.com/annicadng/molab-2024-09-annica/tree/main/Week%2004)
 - 03-Asgar -- [Title](repo link molab-2024-09-name/week04)
-- 04-Chloe -- [Title](repo link molab-2024-09-name/week04)
+- 04-Chloe -- [Nature](https://github.com/chloegg/molab-2024-09-Chloe/tree/main/week4)
 - 05-Lindsay -- [Animal Noise](https://github.com/l1ndsay05/molab-2024-09-Lindsay/tree/main/week04)
 - 06-Enock -- [Title](repo link molab-2024-09-name/week04)
 - 08-Keya -- [Mindful Minutes](https://github.com/keys19/molab-2024-09-keya/tree/main/week04)
