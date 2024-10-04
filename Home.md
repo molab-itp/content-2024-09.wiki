@@ -14,7 +14,7 @@ Welcome to the content-2024-09 wiki!
 - 04-Chloe -- [Nature](https://github.com/chloegg/molab-2024-09-Chloe/tree/main/week4)
 - 05-Lindsay -- [Animal Noise](https://github.com/l1ndsay05/molab-2024-09-Lindsay/tree/main/week04)
 - 06-Enock -- [Procrastination Police](https://github.com/EnockMagara/molab-2024-09-Enock/tree/main/Week4)
-- 07-Keya -- [Mindful Minutes](https://github.com/keys19/molab-2024-09-keya/tree/main/week04)
+- 07-Keya -- [Mindful Minutes](https://github.com/keys19/molab-2024-09-keya/tree/main/week4)
 - 08-James -- [Music Time!](https://github.com/DaBanBa/molab-2024-09-JamesWang/tree/main/Week4/Week4)
 - 09-Leo -- [COOL_TODO_APP](https://github.com/ImPrankster/molab-2024-09-Leo/tree/main/week04/Cool%20Todo%20App)
 - 10-Janae --[Title](repo link molab-2024-09-name/week04)
