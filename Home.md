@@ -1,5 +1,23 @@
 Welcome to the content-2024-09 wiki!
 
+## Week 05 Homework
+
+- incorporate one of the class demos into your navigation app
+- enter required links below
+- [details](https://github.com/molab-itp/content-2024-09/blob/main/weeks/05_data.md#homework-week05)
+
+- 01-Jindi -- [Title](repo link molab-2024-09-name/week05)
+- 02-Annica -- [Title](repo link molab-2024-09-name/week05)
+- 03-Asgar -- [Title](repo link molab-2024-09-name/week05)
+- 04-Chloe -- [Title](repo link molab-2024-09-name/week05)
+- 05-Lindsay -- [Title](repo link molab-2024-09-name/week05)
+- 06-Enock -- [Title](repo link molab-2024-09-name/week05)
+- 07-Keya -- [Title](repo link molab-2024-09-name/week05)
+- 08-James -- [Title](repo link molab-2024-09-name/week05)
+- 09-Leo -- [Title](repo link molab-2024-09-name/week05)
+- 10-Janae --[Title](repo link molab-2024-09-name/week05)
+- 11-Vlera --[Title](repo link molab-2024-09-name/week05)
+
 ## Week 04 Homework
 
 - SwiftUI app that incorporates time and/or audio playback
