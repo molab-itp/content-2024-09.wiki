@@ -8,7 +8,7 @@ Welcome to the content-2024-09 wiki!
 
 **Week 05 Homework Links**
 
-- 01-Jindi -- [Title](repo link molab-2024-09-name/week05)
+- 01-Jindi -- [Focus Timer2.0](https://github.com/JindiChai/molab-2024-09-Jindi/tree/main/Week5)
 - 02-Annica -- [Title](repo link molab-2024-09-name/week05)
 - 03-Asgar -- [Title](repo link molab-2024-09-name/week05)
 - 04-Chloe -- [Title](repo link molab-2024-09-name/week05)
