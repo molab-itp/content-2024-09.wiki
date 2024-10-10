@@ -50,3 +50,7 @@ I renamed all the files and came across this error...
 ...that, dare I say...I'm very proud of troubleshooting.
 
 This error (albeit very minor) made it 10000x easier to troubleshoot the future errors I had. 
+
+# Week 05
+
+This week, we were tasked to build on one of the class demos.
