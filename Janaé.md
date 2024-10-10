@@ -7,4 +7,5 @@ Ok, I'm understanding more and I go through Linked In Modules. I finished Chapte
 # Week 3 
 
 Soo..... I created an app that shows a grid of colorful lines that are randomly placed, but I cannot see it because, for some reason, my preview isn't working. I tried looking up the problem, but I'm not sure how to fix it. There are no error messages, so I don't know where to start fixing it. Here's a screenshot, maybe it's my computer. I'm not sure! 
-<img width="1440" alt="Annoying" src="https://github.com/user-attachments/assets/f91d8b33-b0f2-46d9-a1c2-a995357073a9">
+
+<img width="1440" alt="Screenshot 2024-10-10 at 3 33 09 PM" src="https://github.com/user-attachments/assets/df949f01-7d0e-4d44-aefc-4a0ec058dc45">
