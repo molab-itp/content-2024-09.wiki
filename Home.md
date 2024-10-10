@@ -15,7 +15,7 @@ Welcome to the content-2024-09 wiki!
 - 05-Lindsay -- [Title](repo link molab-2024-09-name/week05)
 - 06-Enock -- [Title](repo link molab-2024-09-name/week05)
 - 07-Keya -- [Title](repo link molab-2024-09-name/week05)
-- 08-James -- [Title](repo link molab-2024-09-name/week05)
+- 08-James -- [GuessTheWord](https://github.com/DaBanBa/molab-2024-09-JamesWang/tree/main/Week5/MusicMaker)
 - 09-Leo -- [Title](repo link molab-2024-09-name/week05)
 - 10-Janae --[Title](repo link molab-2024-09-name/week05)
 - 11-Vlera --[Title](repo link molab-2024-09-name/week05)
