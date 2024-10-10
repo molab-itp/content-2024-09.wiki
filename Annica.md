@@ -57,9 +57,8 @@ This week, we were tasked with building on one of the class demos. I wasn't sure
 
 I used the AppStorage demo to create an upvote system akin to Reddit's. The only minor difference is that you can upvote/downvote something as many times as you want. I integrated this with the Week04 app, so users can upvote/downvote a chapter if they wish to. There is a different vote storage for each chapter:
 
-<img width="416" alt="Screenshot 2024-10-10 at 1 43 37 PM" src="https://github.com/user-attachments/assets/5945eb2f-e8db
+<img width="416" alt="Screenshot 2024-10-10 at 1 43 37 PM" src="https://github.com/user-attachments/assets/5945eb2f-e8db-46c0-8fbe-74fe012dd2a8">
 <img width="416" alt="Screenshot 2024-10-10 at 1 43 51 PM" src="https://github.com/user-attachments/assets/23e46add-e636-48b2-9de1-35a1482d000e">
--46c0-8fbe-74fe012dd2a8">
 <img width="416" alt="Screenshot 2024-10-10 at 1 44 04 PM" src="https://github.com/user-attachments/assets/645cabca-90a6-4c0f-8fc2-394b8dbd3a2f">
 
 ...and so a different vote count is displayed for each chapter. I found this demo to be extremely easy to understand. The only thing I want to know is how you can limit a user from voting more than once.
