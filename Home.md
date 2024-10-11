@@ -13,7 +13,7 @@ Welcome to the content-2024-09 wiki!
 - 03-Asgar -- [Title](repo link molab-2024-09-name/week05)
 - 04-Chloe -- [Title](repo link molab-2024-09-name/week05)
 - 05-Lindsay -- [Title](repo link molab-2024-09-name/week05)
-- 06-Enock -- [Title](repo link molab-2024-09-name/week05)
+- 06-Enock -- [EcoTrack](https://github.com/EnockMagara/molab-2024-09-Enock/tree/main/WEEK5)
 - 07-Keya -- [Mindfulness Minutes Revamped](https://github.com/keys19/molab-2024-09-keya/tree/main/week05)
 - 08-James -- [GuessTheWord](https://github.com/DaBanBa/molab-2024-09-JamesWang/tree/main/Week5/MusicMaker)
 - 09-Leo -- [Title](repo link molab-2024-09-name/week05)
