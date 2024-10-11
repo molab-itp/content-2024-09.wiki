@@ -33,7 +33,7 @@ In Week 3, I worked on developing a SwiftUI application called "LineArt," which 
 ### WEEK 4
 In week 4 of my Swift learning journey, I delved into the development of a simple yet functional iOS application using SwiftUI. Through this project, I gained hands-on experience with state management by utilizing `@State` properties to handle user input and control the app's behavior. I learned how to create a user interface with SwiftUI components such as `Text`, `TextField`, and `Button`, and how to style them using modifiers for a polished look. Additionally, I explored the integration of system features like timers and audio playback, using `Timer` to implement a countdown mechanism and `AVAudioPlayer` to play sound alerts. This project also introduced me to handling user interactions and presenting alerts, enhancing my understanding of user experience design.
 
-###WEEK 5
+#### WEEK 5
 
 In Week 5, I delved deeper into the intricacies of SwiftUI and its application in building dynamic and responsive user interfaces. One of the key learning outcomes was understanding how to effectively use SwiftUI's declarative syntax to create complex UI components. I explored the use of `NavigationView` and `NavigationLink` to build seamless navigation flows within an app, which is crucial for enhancing user experience. Additionally, I learned how to leverage `VStack` and `HStack` to organize UI elements vertically and horizontally, respectively, allowing for a clean and structured layout. This week also emphasized the importance of state management in SwiftUI, where I practiced using `@State` and `@StateObject` to manage and update UI states dynamically, ensuring that the app responds to user interactions in real-time.
 
