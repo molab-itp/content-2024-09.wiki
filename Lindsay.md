@@ -1,3 +1,6 @@
+# Week 05
+This week, I decided to continue working on my previous assignment with the colour slider. I incorporated images into the background of the circle. If I were to expand upon this work, I would have made it into a game where the user can try and match the colour to the image or part of the image
+
 # Week 04
 This week for the homework assignment, I decided to play with animal sound audios. I sourced all of my audio files from https://freesound.org/. I created a menu that allows the user to pick an animal and it linked to a page that lets the user click play audio or stop audio. A lot of my syntax and how I created this page, especially with using the audio files, I used apple's developer program and the swiftui teaching guy to help me create this. I also kept all the original wav file names because it credits the audio creators. I think that this would be functional if audio can also be created because I've been seeing on Chinese social media where people (mostly females) save audio recordings of men having a "conversation" with them to stay safe when riding on ubers or walking by themselves to give off the impression that someone else (a man in their life) has and knows their location
 
