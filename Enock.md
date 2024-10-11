@@ -1,6 +1,6 @@
 journal
 
-# Week 1: 
+# Week 1 
 What I learned from Week 1
 
 I learned the following about Swift from this project:
