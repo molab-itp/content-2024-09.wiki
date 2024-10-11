@@ -82,7 +82,7 @@ Welcome to the content-2024-09 wiki!
 - 10-Leo -- [POETIC PATTERN](https://github.com/ImPrankster/molab-2024-09-Leo/tree/main/week02)
 - 11-James-- [The Partying Animals!!](https://github.com/DaBanBa/molab-2024-09-JamesWang/tree/main/Week2/Week2.playground)
 <!-- - 12-Leah -- [Title](repo link molab-2024-09-name/week02) -->
-- 07-Vlera--[shapes](https://github.com/vm2291/molab-2024-09-vlera/tree/main/week02/MyPlaygroundweek2.playground)
+- 07-Vlera--[shapes](https://github.com/vm2291/molab-2024-09-vlera/tree/main/week02)
 - 09-Janae--[Kitten](https://github.com/JanaeSylOli/MoLab02024-09-Janae/tree/main/Week02)
 
 ## Week 01 Homework
