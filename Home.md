@@ -6,13 +6,13 @@ Welcome to the content-2024-09 wiki!
 - enter required links below
 - [details](https://github.com/molab-itp/content-2024-09/blob/main/weeks/06_data.md#homework-week06)
 
-**Week 05 Homework Links**
+**Week 06 Homework Links**
 
 - 01-Jindi -- [Title](repo link molab-2024-09-name/week06)
 - 02-Annica -- [Title](repo link molab-2024-09-name/week06)
 - 03-Asgar -- [Title](repo link molab-2024-09-name/week06)
 - 04-Chloe -- [Title](repo link molab-2024-09-name/week06)
-- 05-Lindsay -- [Title](repo link molab-2024-09-name/week06)
+- 05-Lindsay -- [Image Colour](https://github.com/l1ndsay05/molab-2024-09-Lindsay/tree/main/week06)
 - 06-Enock -- [Title](repo link molab-2024-09-name/week06)
 - 07-Keya -- [Title](repo link molab-2024-09-name/week06)
 - 08-James -- [Title](repo link molab-2024-09-name/week06)
