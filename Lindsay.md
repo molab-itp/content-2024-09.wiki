@@ -1,3 +1,5 @@
+# Week 06
+This week, I continued to work on my image color picker thingy. I added 2 separate navigation pages, one for image, and one for colour. After picking a colour using the slider, the colour is saved and used in the two navigation sites. I didn't use JSON because I wasn't sure how it fit into this week's project. But I'll probably incorporate into next weeks!
 # Week 05
 This week, I decided to continue working on my previous assignment with the colour slider. I incorporated images into the background of the circle. If I were to expand upon this work, I would have made it into a game where the user can try and match the colour to the image or part of the image. I decided I wanted to use images because recently, I went out to take photos in the city and I really liked the results.
 
