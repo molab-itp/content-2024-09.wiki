@@ -21,3 +21,6 @@ Week 4—This week, I mainly researched the AVAudio Libraries and found their Au
 # Week 5
 
 Week 5— I Used Apple Storage this week, and I find it pretty interesting as it acts both similarly and differently with databases and cookies. I initially wanted to create a music maker in which users can play notes and record them,  which I later abundant due to the need for very specific sound samplings. I then made this hangman word guesser game, which is pretty fun. I didn't have much issue, and if I had more time, I would love to use animation to further enhance the visual experience.  
+
+# Week 6
+
