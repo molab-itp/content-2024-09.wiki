@@ -24,3 +24,4 @@ Week 5— I Used Apple Storage this week, and I find it pretty interesting as it
 
 # Week 6
 
+Week 6— I used JSON to enhance the project from last week. It was pretty straightforward in general since I borrowed the code from Demo and only had to write a few extra functions, so the code adapted to my structure. I now see how exceptions play a big part in Swift, as Int? from Json does not convert straight to Int, and <Bending>Int does not wor with Int either. These transitions between types are annoying, but overall, I think it's great. I adopted some user experience elements too, making the game a bit easier. 
