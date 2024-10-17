@@ -1,5 +1,19 @@
 Welcome to the content-2024-09 wiki!
 
+**Week 06 Homework Links**
+
+- 01-Jindi -- [Title](repo link molab-2024-09-name/week06)
+- 02-Annica -- [Title](repo link molab-2024-09-name/week06)
+- 03-Asgar -- [Title](repo link molab-2024-09-name/week06)
+- 04-Chloe -- [Title](repo link molab-2024-09-name/week06)
+- 05-Lindsay -- [Title](repo link molab-2024-09-name/week06)
+- 06-Enock -- [Title](repo link molab-2024-09-name/week06)
+- 07-Keya -- [Title](repo link molab-2024-09-name/week06)
+- 08-James -- [GuessTheWord 2.0](https://github.com/DaBanBa/molab-2024-09-JamesWang/tree/main/Week6/MusicMaker)
+- 09-Leo -- [Title](repo link molab-2024-09-name/week06)
+- 10-Janae --[Title](repo link molab-2024-09-name/week06)
+- 11-Vlera --[Title](repo link molab-2024-09-name/week06)
+
 ## Week 05 Homework
 
 - incorporate one of the class demos into your navigation app
