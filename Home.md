@@ -10,7 +10,7 @@ Welcome to the content-2024-09 wiki!
 
 - 01-Jindi -- [Title](repo link molab-2024-09-name/week06)
 - 02-Annica -- [Title](repo link molab-2024-09-name/week06)
-- 03-Asgar -- [Title](repo link molab-2024-09-name/week06)
+- 03-Asgar -- [Football Trivia With App Storage](https://github.com/Asgar-Fataymamode/molab-2024-09-Asgar/tree/main/Week%206)
 - 04-Chloe -- [Title](repo link molab-2024-09-name/week06)
 - 05-Lindsay -- [Image Colour](https://github.com/l1ndsay05/molab-2024-09-Lindsay/tree/main/week06)
 - 06-Enock -- [EcoTrack 2.0](https://github.com/EnockMagara/molab-2024-09-Enock/tree/main/WEEK6)
