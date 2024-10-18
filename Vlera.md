@@ -13,13 +13,17 @@ In order to be able to update the Xcode to version 16 I had to update my MacOS v
 
 I am still learning from the "hacking with swift" and this week I was taking the tests there from scratch. Here is my progress in more detail for each concept: 
 
-<img width="1440" alt="1" src="https://github.com/user-attachments/assets/955a9810-c13d-41d6-b6f1-6b26f77b51f6">
+<img width="1098" alt="Screenshot 2024-10-18 at 12 06 25 PM" src="https://github.com/user-attachments/assets/0d07f488-5dc0-4e69-a259-950d9327a3eb">
+
 
 <img width="516" alt="2" src="https://github.com/user-attachments/assets/274e0d12-7f3e-421a-9557-dc89b4986a80">
 
+
 <img width="479" alt="3" src="https://github.com/user-attachments/assets/d442dfeb-ee6f-48b7-9133-d43ed3b767f3">
 
+
 <img width="748" alt="4" src="https://github.com/user-attachments/assets/6ffb205f-1fe1-42ee-87e2-6a57c0e23ed8">
+
 
 For the answer I had wrong, I had not noticed the brackets were not the correct ones.
 
