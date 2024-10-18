@@ -8,7 +8,7 @@ Welcome to the content-2024-09 wiki!
 
 **Week 06 Homework Links**
 
-- 01-Jindi -- [Title](repo link molab-2024-09-name/week06)
+- 01-Jindi -- [Focus Timer3.0](https://github.com/JindiChai/molab-2024-09-Jindi/tree/main/Week6)
 - 02-Annica -- [Title](repo link molab-2024-09-name/week06)
 - 03-Asgar -- [Football Trivia With App Storage](https://github.com/Asgar-Fataymamode/molab-2024-09-Asgar/tree/main/Week%206)
 - 04-Chloe -- [Create Profile](https://github.com/chloegg/molab-2024-09-Chloe/tree/main/week6)
