@@ -4,14 +4,14 @@ This week I focused on learning swift fundamentals and for that I used this reso
 
 # Week 2
  
-This week I wanted to reflect on what I learned from the previous week and look for another resource that would be more interactive than the swift fundamentals documentation. I was looking for something where I would be able to build projects so that I get to try myself and not just read about it. I found the resource Hacking with Swift - https://www.hackingwithswift.com/review#start very helpful for that. After every topic there is a quiz to test my comprehension of the concepts explained and then after a few topics there are checkpoints like there is some coding challenges for us to solve and projects to build.
+This week I wanted to change the reousrce because I felt like it was not very interactive and there were some concepts I did not understand very well.  So I was looking for another resource that would be more interactive than the swift fundamentals documentation like something where I would be able to build projects so that I get to try myself and not just read about it. I found the resource Hacking with Swift - https://www.hackingwithswift.com/review#start very helpful for that. After every topic there is a quiz to test my comprehension of the concepts explained and then after a few topics there are checkpoints like there is some coding challenges for us to solve and projects to build. So I started learning the concepts with this resource from scratch.
 
 In order to be able to update the Xcode to version 16 I had to update my MacOS version and I had very little storage left so it took me some time to free up some space and do this updates and set up but now I can focus solely on learning swift fundamentals and making projects. 
 
 
 #Week 3 
 
-I am still learning from the "hacking with swift" and this week I was taking the tests there from scratch. Here is my progress in more detail for each concept: 
+I am still learning from the "hacking with swift" and this week I was taking the tests. Here is my progress in more detail for each concept: 
 
 <img width="1098" alt="Screenshot 2024-10-18 at 12 06 25 PM" src="https://github.com/user-attachments/assets/0d07f488-5dc0-4e69-a259-950d9327a3eb">
 
