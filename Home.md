@@ -75,7 +75,7 @@ Welcome to the content-2024-09 wiki!
 - 04-Chloe -- [Random Creatures](https://github.com/chloegg/molab-2024-09-Chloe/tree/main/week3)
 - 05-Lindsay -- [RGB Picker](https://github.com/l1ndsay05/molab-2024-09-Lindsay/tree/main/week03)
 - 06-Enock --[RANDOM_ART](https://github.com/EnockMagara/molab-2024-09-Enock/tree/main/WEEK3)
-- 07 Vlera --[Title](repo link molab-2024-09-name/week03)
+- 07 Vlera --[Colorful Moon](https://github.com/vm2291/molab-2024-09-vlera/tree/main/week03)
 - 08-Keya -- [Shape symphony](https://github.com/keys19/molab-2024-09-keya/tree/main/week3)
 - 09 Janae --[Lines](https://github.com/JanaeSylOli/MoLab02024-09-Janae/tree/main/Week03/MyPlayground.playground)
 - 10-James-- [MoonCrystal+](https://github.com/DaBanBa/molab-2024-09-JamesWang/tree/main/Week3)
