@@ -1,5 +1,25 @@
 Welcome to the content-2024-09 wiki!
 
+## Week 07 Homework
+
+- options photo image maniplation
+- enter required links below
+- [details](https://github.com/molab-itp/content-2024-09/blob/main/weeks/07_photo.md#homework-week07)
+
+**Week 07 Homework Links**
+
+- 01-Jindi -- [Title](repo link molab-2024-09-name/week07)
+- 02-Annica -- [Title](repo link molab-2024-09-name/week07)
+- 03-Asgar -- [Title](repo link molab-2024-09-name/week07)
+- 04-Chloe -- [Title](repo link molab-2024-09-name/week07)
+- 05-Lindsay -- [Title](repo link molab-2024-09-name/week07)
+- 06-Enock -- [Title](repo link molab-2024-09-name/week07)
+- 07-Keya -- [Title](repo link molab-2024-09-name/week07)
+- 08-James -- [Title](repo link molab-2024-09-name/week07)
+- 09-Leo -- [Title](repo link molab-2024-09-name/week07)
+- 10-Janae --[Title](repo link molab-2024-09-name/week07)
+- 11-Vlera --[Title](repo link molab-2024-09-name/week07)
+
 ## Week 06 Homework
 
 - options for saving data
