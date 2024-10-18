@@ -15,7 +15,7 @@ Welcome to the content-2024-09 wiki!
 - 05-Lindsay -- [Image Colour](https://github.com/l1ndsay05/molab-2024-09-Lindsay/tree/main/week06)
 - 06-Enock -- [EcoTrack 2.0](https://github.com/EnockMagara/molab-2024-09-Enock/tree/main/WEEK6)
 - 07-Keya -- [Your Mindful Minutes](https://github.com/keys19/molab-2024-09-keya/tree/main/week06)
-- 08-James -- [Title](repo link molab-2024-09-name/week06)
+- 08-James -- [WordGuesser2.0](https://github.com/DaBanBa/molab-2024-09-JamesWang/tree/main/Week6/MusicMaker)
 - 09-Leo -- [COOL_TODO_APP_V2](https://github.com/ImPrankster/molab-2024-09-Leo)
 - 10-Janae --[Title](repo link molab-2024-09-name/week06)
 - 11-Vlera --[Title](repo link molab-2024-09-name/week06)
