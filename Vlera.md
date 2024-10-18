@@ -11,7 +11,7 @@ In order to be able to update the Xcode to version 16 I had to update my MacOS v
 
 #Week 3 
 
-I am learning from hacking with swift and I was taking the tests there from scratch. Here is my progress in more detail for each concept: 
+I am still learning from the "hacking with swift" and this week I was taking the tests there from scratch. Here is my progress in more detail for each concept: 
 
 <img width="1440" alt="1" src="https://github.com/user-attachments/assets/955a9810-c13d-41d6-b6f1-6b26f77b51f6">
 
@@ -20,6 +20,7 @@ I am learning from hacking with swift and I was taking the tests there from scra
 <img width="479" alt="3" src="https://github.com/user-attachments/assets/d442dfeb-ee6f-48b7-9133-d43ed3b767f3">
 
 <img width="748" alt="4" src="https://github.com/user-attachments/assets/6ffb205f-1fe1-42ee-87e2-6a57c0e23ed8">
+
 For the answer I had wrong, I had not noticed the brackets were not the correct ones.
 
 
