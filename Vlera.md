@@ -1,2 +1,34 @@
-# Week 1: 
-I focused on learning swift fundamentals and for that I used this resource: https://docs.swift.org/swift-book/documentation/the-swift-programming-language/guidedtour that was listed under the options we could choose to learn swift fundamentals. I went through these topics “Basics”, “Basic Operations”, "Strings and Characters", "Collection Types", "Control Flow", “Variables”, and “Functions”. 
+# Week 1
+
+This week I focused on learning swift fundamentals and for that I used this resource: https://docs.swift.org/swift-book/documentation/the-swift-programming-language/guidedtour that was listed under the options we could choose to learn swift fundamentals. I went through these topics “Basics”, “Basic Operations”, "Strings and Characters", "Collection Types", "Control Flow", “Variables”, and “Functions”. The programming languages I most familiar with is C++  and it was very interesting to see the differences between these two languages.
+
+# Week 2
+ 
+This week I wanted to reflect on what I learned from the previous week and look for another resource that would be more interactive than the swift fundamentals documentation. I was looking for something where I would be able to build projects so that I get to try myself and not just read about it. I found the resource Hacking with Swift - https://www.hackingwithswift.com/review#start very helpful for that. After every topic there is a quiz to test my comprehension of the concepts explained and then after a few topics there are checkpoints like there is some coding challenges for us to solve and projects to build.
+
+In order to be able to update the Xcode to version 16 I had to update my MacOS version and I had very little storage left so it took me some time to free up some space and do this updates and set up but now I can focus solely on learning swift fundamentals and making projects. 
+
+
+#Week 3 
+
+I am learning from hacking with swift and I was taking the tests there from scratch. Here is my progress in more detail for each concept: 
+
+<img width="1440" alt="1" src="https://github.com/user-attachments/assets/955a9810-c13d-41d6-b6f1-6b26f77b51f6">
+
+<img width="516" alt="2" src="https://github.com/user-attachments/assets/274e0d12-7f3e-421a-9557-dc89b4986a80">
+
+<img width="479" alt="3" src="https://github.com/user-attachments/assets/d442dfeb-ee6f-48b7-9133-d43ed3b767f3">
+
+<img width="748" alt="4" src="https://github.com/user-attachments/assets/6ffb205f-1fe1-42ee-87e2-6a57c0e23ed8">
+For the answer I had wrong, I had not noticed the brackets were not the correct ones.
+
+
+
+Also, when I wanted to push this week's homework I came across this error:
+<img width="957" alt="githubPushError" src="https://github.com/user-attachments/assets/eaa363fc-6335-406d-81ec-4f67db0a8574">
+
+I learned from the professor that the way to fix is to go to the folder (Github repo - Reveal in Finder) do list view and press: command shift period and delete the git hidden file that was created. 
+I also learned that the reason this error appeared was because when a new project is created I should make sure to unselect Github repository.  Also when creating a new project I learned that there is no need to create tests so I should unselect that too because it's unnecessary code. 
+
+
+#Week 4 
