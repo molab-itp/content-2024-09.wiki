@@ -21,6 +21,8 @@ My App
 
 Inspired by hunger, I wanted to create an app that playfully connects to this everyday feeling, allowing users to express their hunger and respond with fun or relaxing sounds. 
 
+Errors: My sound isn't working. I'll work on it more and ask questions in class on Friday.
+
 <img width="1440" alt="Screenshot 2024-10-20 at 2 07 04 PM" src="https://github.com/user-attachments/assets/c7199b6c-8178-4845-9ef2-cd1381e149df">
 .
 
