@@ -13,3 +13,6 @@ Soo..... I created an app that shows a grid of colorful lines that are randomly 
 I've figured out all the issues with my project the file was in a playground, but we put it in the playground. That makes sense. I've also changed my project. I wanted to do something with a slider, so I made different random animal icons change color and size 
 <img width="1440" alt="Screenshot 2024-10-20 at 11 24 08 AM" src="https://github.com/user-attachments/assets/64442531-cca8-4ec8-8058-fe5236bdf764">
 
+#Week4
+
+
