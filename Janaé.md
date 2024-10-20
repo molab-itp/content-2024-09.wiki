@@ -13,6 +13,14 @@ Soo..... I created an app that shows a grid of colorful lines that are randomly 
 I've figured out all the issues with my project the file was in a playground, but we put it in the playground. That makes sense. I've also changed my project. I wanted to do something with a slider, so I made different random shapes change color and size with the slider
 <img width="1440" alt="Screenshot 2024-10-20 at 12 04 43 PM" src="https://github.com/user-attachments/assets/5329caa8-9c52-4319-8a0f-df3e98b1ac6e">
 
-#Week4
+# Week 4
 
+ In the SwiftUI course on LinkedIn Learning, I learned the basics of writing code with if statements to make decisions, and using for-in loops and while loops to repeat tasks. I also learned about options and how to safely use them with unwrapping. These lessons helped me understand how to control the flow of my code and make it work better
+
+My App
+
+Inspired by hunger, I wanted to create an app that playfully connects to this everyday feeling, allowing users to express their hunger and respond with fun or relaxing sounds. 
+
+<img width="1440" alt="Screenshot 2024-10-20 at 2 07 04 PM" src="https://github.com/user-attachments/assets/c7199b6c-8178-4845-9ef2-cd1381e149df">
+.
 
