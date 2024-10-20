@@ -17,7 +17,7 @@ I've figured out all the issues with my project the file was in a playground, bu
 
  In the SwiftUI course on LinkedIn Learning, I learned the basics of writing code with if statements to make decisions, and using for-in loops and while loops to repeat tasks. I also learned about options and how to safely use them with unwrapping. These lessons helped me understand how to control the flow of my code and make it work better
 
-My App
+## My App
 
 Inspired by hunger, I wanted to create an app that playfully connects to this everyday feeling, allowing users to express their hunger and respond with fun or relaxing sounds. 
 
