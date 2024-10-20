@@ -97,7 +97,7 @@ Welcome to the content-2024-09 wiki!
 - 06-Enock --[RANDOM_ART](https://github.com/EnockMagara/molab-2024-09-Enock/tree/main/WEEK3)
 - 07 Vlera --[Colorful Moon](https://github.com/vm2291/molab-2024-09-vlera/tree/main/week03)
 - 08-Keya -- [Shape symphony](https://github.com/keys19/molab-2024-09-keya/tree/main/week3)
-- 09 Janae --[Lines](https://github.com/JanaeSylOli/MoLab02024-09-Janae/tree/main/Week03)
+- 09 Janae --[Random Animal Icon](https://github.com/JanaeSylOli/MoLab02024-09-Janae/tree/main/Week03/Week03.xcodeproj)
 - 10-James-- [MoonCrystal+](https://github.com/DaBanBa/molab-2024-09-JamesWang/tree/main/Week3)
 - 11-Leo -- [POEM IN AN APP](https://github.com/ImPrankster/molab-2024-09-Leo/tree/main/week03/Cool%20Stuff%201)
 
