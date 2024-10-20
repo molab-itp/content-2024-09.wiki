@@ -6,6 +6,10 @@ Ok, I'm understanding more and I go through Linked In Modules. I finished Chapte
 
 # Week 3 
 
-Soo..... I created an app that shows a grid of colorful lines that are randomly placed, but I cannot see it because, for some reason, my preview isn't working. I tried looking up the problem, but I'm not sure how to fix it. There are no error messages, so I don't know where to start fixing it. Here's a screenshot, maybe it's my computer. I'm not sure! 
+Soo..... I created an app that shows a grid of colorful lines that are randomly placed, but I cannot see it because, for some reason, my preview isn't working. I tried looking up the problem, but I'm unsure how to fix it. There are no error messages, so I don't know where to start fixing it. Here's a screenshot, maybe it's my computer. I'm not sure! 
 
 <img width="1440" alt="Screenshot 2024-10-10 at 3 33 09 PM" src="https://github.com/user-attachments/assets/df949f01-7d0e-4d44-aefc-4a0ec058dc45">
+
+I've figured out all the issues with my project the file was in a playground, but we put it in the playground. That makes sense. I've also changed my project. I wanted to do something with a slider, so I made different random animal icons change color and size 
+<img width="1440" alt="Screenshot 2024-10-20 at 11 24 08 AM" src="https://github.com/user-attachments/assets/64442531-cca8-4ec8-8058-fe5236bdf764">
+
