@@ -10,7 +10,7 @@ Welcome to the content-2024-09 wiki!
 
 - 01-Jindi -- [Title](repo link molab-2024-09-name/week07)
 - 02-Annica -- [Title](repo link molab-2024-09-name/week07)
-- 03-Asgar -- [Title](repo link molab-2024-09-name/week07)
+- 03-Asgar -- [Football Diary](https://github.com/Asgar-Fataymamode/molab-2024-09-Asgar/tree/main/Week%207)
 - 04-Chloe -- [Title](repo link molab-2024-09-name/week07)
 - 05-Lindsay -- [Title](repo link molab-2024-09-name/week07)
 - 06-Enock -- [Title](repo link molab-2024-09-name/week07)
