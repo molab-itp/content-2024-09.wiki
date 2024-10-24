@@ -8,7 +8,7 @@ Welcome to the content-2024-09 wiki!
 
 **Week 07 Homework Links**
 
-- 01-Jindi -- [Title](repo link molab-2024-09-name/week07)
+- 01-Jindi -- [Focus Timer4.0](https://github.com/JindiChai/molab-2024-09-Jindi/tree/main/Week7)
 - 02-Annica -- [Title](repo link molab-2024-09-name/week07)
 - 03-Asgar -- [Football Diary](https://github.com/Asgar-Fataymamode/molab-2024-09-Asgar/tree/main/Week%207)
 - 04-Chloe -- [Title](repo link molab-2024-09-name/week07)
