@@ -48,19 +48,19 @@ Understanding these differences has helped me decide which framework to use base
 
 
 ####### WEEK7
-# This Week's Learning: ImageResizer App
+ This Week's Learning: ImageResizer App
 
 This week, I created a SwiftUI app called ImageResizer. Here's a breakdown of what I did:
 
-## Project Setup
+ Project Setup
 
 I started by setting up the main entry point of the app using the `@main` attribute. This is where I defined the `ImageResizerApp` struct, which conforms to the `App` protocol. The `body` property returns a `Scene`, specifically a `WindowGroup`, which contains the `ContentView`.
 
-## SwiftUI Basics
+ SwiftUI Basics
 
 I explored SwiftUI's declarative syntax, which allows me to build user interfaces by describing the view hierarchy. I used `VStack` and `NavigationStack` to organize the layout and navigation of the app.
 
-## Image Processing
+ Image Processing
 
 I delved into Core Image to handle image processing tasks. I learned how to:
 
@@ -68,17 +68,17 @@ I delved into Core Image to handle image processing tasks. I learned how to:
 - Apply filters with `CIFilter`, specifically adjusting brightness.
 - Render processed images using `CIContext`.
 
-## User Interaction
+ User Interaction
 
 I implemented user interaction features using:
 
 - **PhotosPicker**: To allow users to select images from their photo library.
 - **Sliders**: To adjust image properties like brightness, width, and height dynamically.
 
-## Sharing Functionality
+Sharing Functionality
 
 I added a sharing feature using `ShareLink`, which lets users share the processed image. I learned how to convert a `UIImage` to PNG data for sharing.
 
-## State Management
+ State Management
 
 I used `@State` properties to manage the app's state, such as the selected image and filter settings. This helped me understand how SwiftUI updates the UI in response to state changes.
