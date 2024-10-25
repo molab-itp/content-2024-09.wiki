@@ -13,7 +13,7 @@ Welcome to the content-2024-09 wiki!
 - 03-Asgar -- [Football Diary](https://github.com/Asgar-Fataymamode/molab-2024-09-Asgar/tree/main/Week%207)
 - 04-Chloe -- [Title](repo link molab-2024-09-name/week07)
 - 05-Lindsay -- [Title](repo link molab-2024-09-name/week07)
-- 06-Enock -- [Title](repo link molab-2024-09-name/week07)
+- 06-Enock -- [Image resizer](https://github.com/EnockMagara/molab-2024-09-Enock/tree/main/WEEK7)
 - 07-Keya -- [Title](repo link molab-2024-09-name/week07)
 - 08-James -- [ImageMod](https://github.com/DaBanBa/molab-2024-09-JamesWang/tree/main/Week7/ImageMod)
 - 09-Leo -- [Title](repo link molab-2024-09-name/week07)
