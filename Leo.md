@@ -6,15 +6,31 @@ I read through Swift's doc, learned about the basics, like variables, function, 
 
 ## Week 02
 
-A few thoughts:
+I worked on a piece of code that generates image consisting randomized characters from a Chinese poem. It uses sin and cos function to emulate a flowing and twisting effect.
+
+### Swift Language Features
 
 - The type casting is very literal, and you need to manually cast the type often. E.g. `5 / 100` is `0` unless you do `Double(5) / Double(100)`.
 
 - The language server is kinda slow.
 
-## What is it to love about Swift?
+## Week 03
 
-Coming from a JavaScript background, I love how Swift is designed from the ground up to be a safe and feature-rich language.
+I was building an app that extends that idea of last week and made so that user can refresh the generated image.
+
+### State management for Swift UI
+
+The State management in Swift is intuitive, it handles data binding automatically unlike in React
+
+## Week 04
+
+I started working on a to-do app (as people do when starting to learn a new way of building software. I got the basic adding & deleting function done. Now I have a better understanding of how state management in Swift works.
+
+Before I learned Web Dev, I dabbled in iOS development for a little bit of time. The reason It didn't click for me was how UIKit is a pain to work with. Switching to doing React & other Web frameworks was a much better experience, they are declarative and fun to work with. Now SwiftUI brought a lot of the benefits of the declarative approach to iOS development.
+
+## Week 05
+
+I continued working on how 
 
 ### Strong typing
 
@@ -23,10 +39,6 @@ I have always appreciated the strong typing brought by TypeScript, it makes you 
 ### Optionals and error handling
 
 Swift provides great syntax sugar for handling optionals and errors. I particularly like `try?` and `try!`, which allow you to convert errors into optionals. This makes your code more expressive and easier to read.
-
-### SwiftUI
-
-Before I learned Web Dev, I dabbled in iOS development for a little bit of time. The reason It didn't click for me was how UIKit is a pain to work with. Switching to doing React & other Web frameworks was a much better experience, they are declarative and fun to work with. Now SwiftUI brought a lot of the benefits of the declarative approach to iOS development.
 
 ### Data Binding
 
