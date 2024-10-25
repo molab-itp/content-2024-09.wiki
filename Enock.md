@@ -41,7 +41,44 @@ In Week 5, I delved deeper into the intricacies of SwiftUI and its application i
 Another significant learning outcome was the integration of data models and view models to create a robust architecture for SwiftUI applications. I gained insights into the Model-View-ViewModel (MVVM) pattern, which helps in separating the UI logic from the business logic, making the codebase more maintainable and scalable. By implementing view models, I was able to handle data fetching and processing outside the view, which simplified the UI code and improved performance. Furthermore, I explored the use of `@Published` properties to automatically update the UI when the underlying data changes, providing a reactive programming approach. This week solidified my understanding of SwiftUI's capabilities and prepared me to tackle more complex app development challenges in the future.
 
 ###### WEEK6
+This week, I learned about the differences between SwiftUI and UIKit. SwiftUI is a modern, declarative framework that allows me to describe what the UI should look like and how it should behave, making it more intuitive and concise. It also offers built-in state management and cross-platform capabilities, which is great for developing apps that work across all Apple devices.
+
+On the other hand, UIKit is an older, imperative framework that provides fine-grained control over UI components. It's mature and feature-rich, with a large community and extensive documentation. UIKit supports older iOS versions, making it suitable for projects that need backward compatibility. It also allows for the use of Interface Builder with storyboards and XIB files, which can be helpful for visual layout design.
+Understanding these differences has helped me decide which framework to use based on the specific needs of my projects. For new projects where I want to leverage modern Swift features and create cross-platform apps quickly, SwiftUI is the way to go. However, for projects that require more control or need to support older iOS versions, UIKit remains a strong choice.
 
 
+####### WEEK7
+# This Week's Learning: ImageResizer App
 
-######## WEEK7
+This week, I created a SwiftUI app called ImageResizer. Here's a breakdown of what I did:
+
+## Project Setup
+
+I started by setting up the main entry point of the app using the `@main` attribute. This is where I defined the `ImageResizerApp` struct, which conforms to the `App` protocol. The `body` property returns a `Scene`, specifically a `WindowGroup`, which contains the `ContentView`.
+
+## SwiftUI Basics
+
+I explored SwiftUI's declarative syntax, which allows me to build user interfaces by describing the view hierarchy. I used `VStack` and `NavigationStack` to organize the layout and navigation of the app.
+
+## Image Processing
+
+I delved into Core Image to handle image processing tasks. I learned how to:
+
+- Use `CIImage` to represent images for processing.
+- Apply filters with `CIFilter`, specifically adjusting brightness.
+- Render processed images using `CIContext`.
+
+## User Interaction
+
+I implemented user interaction features using:
+
+- **PhotosPicker**: To allow users to select images from their photo library.
+- **Sliders**: To adjust image properties like brightness, width, and height dynamically.
+
+## Sharing Functionality
+
+I added a sharing feature using `ShareLink`, which lets users share the processed image. I learned how to convert a `UIImage` to PNG data for sharing.
+
+## State Management
+
+I used `@State` properties to manage the app's state, such as the selected image and filter settings. This helped me understand how SwiftUI updates the UI in response to state changes.
