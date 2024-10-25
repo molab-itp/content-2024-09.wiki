@@ -73,7 +73,7 @@ Features:
 - **Game Over and Celebration Screens**: If a user answers all questions correctly, a **congratulations message** with a **confetti animation** is displayed. If the user runs out of time or selects an incorrect answer, they are presented with a **Game Over** message.
 - **Restart Option**: After completing the trivia (either by winning or losing), users are presented with an option to **restart** and play again.
 
-# Week 5 - Updated Football Trivia Game
+# Week 5 - Updated Football Trivia Game (Version 2)
 
 Overview:
 The **Football Trivia Game** is an application that challenges users with trivia questions related to both **club-level** and **international football**. 
@@ -81,7 +81,7 @@ The **Football Trivia Game** is an application that challenges users with trivia
 Features:
 - Improved Football Trivia Game, with high scores and achievements, showcasing data storage
 
-# Week 6 - Updated Football Trivia Game
+# Week 6 - Updated Football Trivia Game (Version 3)
 
 Features
 - Improved Football Trivia Game, with data storage dealing with JSON objects
