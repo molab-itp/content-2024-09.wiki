@@ -70,10 +70,12 @@ Here on the questions that I was wrong I had confused the brackets.
 
 
 <img width="762" alt="10a" src="https://github.com/user-attachments/assets/f070b3c3-9eff-42d9-82d6-df49e6b4c77c">
+
 Here I did not carefully look at the boundaries.
 
 
 <img width="717" alt="11a" src="https://github.com/user-attachments/assets/26c4c6f0-18d6-412b-a378-0ec4dc613f8d">
+
 Again I did not notice the brackets were not the correct ones. 
 
 
