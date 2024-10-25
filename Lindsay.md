@@ -1,3 +1,6 @@
+# Week 07
+TBD: I will have stuff soon
+
 # Week 06
 This week, I continued to work on my image color picker thingy. I added 2 separate navigation pages, one for image, and one for colour. After picking a colour using the slider, the colour is saved and used in the two navigation sites. I didn't use JSON because I wasn't sure how it fit into this week's project. But I'll probably incorporate into next weeks!
 # Week 05
