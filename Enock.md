@@ -10,7 +10,7 @@ I utilized string interpolation for dynamic messages.
 This project enhanced my understanding of basic Swift programming concepts.
 
 
-## week 2
+# week 2
 In this project, I gained a comprehensive understanding of key Swift programming concepts through the creation of an ASCII art animal management system. Here are the specific learning outcomes I achieved:
 
 Understanding Object Types: I explored the three primary object types in Swift: enum, struct, and class. I learned the differences between these types, including the value semantics of structs and enums versus the reference semantics of classes.
@@ -28,7 +28,7 @@ Incorporating ASCII Art: The integration of ASCII art added a creative element t
 //Here is the reference to the Youtube tutorial :
 // https://www.youtube.com/watch?v=X3wxs3iQVek
 // A useful textbook i used is iOS 15 Programming Fundamentals with Swift by Matt Neuburg.
-### WEEK 3
+# WEEK 3
 
 In Week 3, I worked on developing a SwiftUI application called "LineArt," which focuses on generating random shapes and patterns on the screen. Through this project, I learned how to effectively use SwiftUI's declarative syntax to create dynamic user interfaces. I gained hands-on experience with state management using @State variables, allowing me to control the app's behavior based on user interactions, such as tapping the screen to regenerate shapes. Additionally, I explored the use of ZStack for layering views and ForEach for iterating over collections, which enhanced my understanding of SwiftUI's layout system. This project also reinforced my skills in random number generation and color manipulation.
 #### WEEK 4
