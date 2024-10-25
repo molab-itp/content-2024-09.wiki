@@ -50,3 +50,56 @@ The task was to display a series of football-related ASCII images in order, with
 - How to organize external resources (like `.txt` files) in an Xcode Playground.
 - Loading and displaying data (ASCII art) from external text files in Swift.
 - Using Swift functions to handle repetitive tasks such as displaying text and images in sequence.
+
+
+# Week 3 - # Football Random Facts App
+
+## Overview
+The **Football Clubs and Random Facts App** is a simple SwiftUI-based application that displays random football facts and images for some of the most famous football clubs in the world. 
+
+## Features
+- **Random Fact Generation**: Each football club has a list of facts and corresponding images. When the user selects a club and presses the **"Generate Random Fact"** button, a random fact about the club is displayed alongside an image.
+- **Clubs Included**: The app includes the following football clubs:
+  - Chelsea
+  - Manchester United
+  - Liverpool
+  - Arsenal
+ 
+# Week 4 - Football Trivia Game
+
+## Overview
+The **Football Trivia Game** is an application that challenges users with trivia questions related to both **club-level** and **international football**. 
+
+## Features
+- **Club and International Trivia**: The app offers two categories of trivia questions: **Club Level Trivia** and **International Level Trivia**. Users can select their preferred category from the home screen.
+- **Multiple-Choice Questions**: Each trivia question provides users with **four possible answers**. Users must select the correct answer to proceed to the next question.
+- **Images for Context**: Each trivia question is accompanied by an image relevant to the topic, enhancing user engagement.
+- **Countdown Timer**: A **15-second countdown timer** is displayed for each question, challenging users to respond quickly before time runs out.
+- **Correct and Incorrect Feedback**: Upon selecting an answer, the correct answer is highlighted in **green** and incorrect answers in **red**, giving immediate visual feedback.
+- **Game Over and Celebration Screens**: If a user answers all questions correctly, a **congratulations message** with a **confetti animation** is displayed. If the user runs out of time or selects an incorrect answer, they are presented with a **Game Over** message.
+- **Restart Option**: After completing the trivia (either by winning or losing), users are presented with an option to **restart** and play again.
+
+# Week 5 - Updated Football Trivia Game
+
+## Overview
+The **Football Trivia Game** is an application that challenges users with trivia questions related to both **club-level** and **international football**. 
+
+## Features
+- Improved Football Trivia Game, with high scores and achievements, showcasing data storage
+
+# Week 6 - Updated Football Trivia Game
+
+## Features
+- Improved Football Trivia Game, with data storage dealing with JSON objects
+- Implemented a login system, where users log in with their usernames
+- The high scores of each user is saved, as well as the highest score achieved.
+- Whenever a user logs in, the latter can view his high score in a leaderboard compared to the scores achieved by everyone else
+
+# Week 7 - Football Diary
+
+## Features
+- Allow users to create a digital album of football-related images and memories.
+- Users can upload football images, add descriptions, and apply image filters to customize each page of the album.
+- This project showcases image manipulation.
+- Users can also add new pages and delete existing ones in this football diary book.
+
