@@ -39,5 +39,6 @@ I also learned that the reason this error appeared was because when a new projec
 # Week 4 
 
 
+This week I continued learning from "hacking with swift" and for each topic I took the review tests to reflect on what I have learned. Here is the results:
 
 # Week 5
