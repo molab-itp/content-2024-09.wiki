@@ -43,14 +43,19 @@ This week I continued learning from "hacking with swift" and for each topic I to
 
 
 <img width="711" alt="5a" src="https://github.com/user-attachments/assets/8278d463-7aef-404b-8519-2074ba5beaf1">
+
 <img width="682" alt="6a" src="https://github.com/user-attachments/assets/138bb72f-a81f-4379-8313-d96598e97226">
+
 <img width="621" alt="7aa" src="https://github.com/user-attachments/assets/4bbac4d9-0204-4827-bbc6-2086a04af7d8">
 
 <img width="481" alt="8aa" src="https://github.com/user-attachments/assets/b5ce5f0a-0b54-4bc3-b22f-384caca847b2">
+
 <img width="634" alt="9a" src="https://github.com/user-attachments/assets/196f06b2-c8e4-402f-9cdd-c75702da3ebd">
 
 <img width="726" alt="10a0" src="https://github.com/user-attachments/assets/ebd554ab-a0a8-4d50-b537-c548b169d8dc">
+
 <img width="727" alt="10a01" src="https://github.com/user-attachments/assets/4084d281-2df4-4fbc-8e4e-2dd55a2ee34d">
+
 <img width="762" alt="10a" src="https://github.com/user-attachments/assets/f070b3c3-9eff-42d9-82d6-df49e6b4c77c">
 
 
