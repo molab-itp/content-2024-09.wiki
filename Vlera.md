@@ -45,6 +45,7 @@ This week I continued learning from "hacking with swift" and for each topic I to
 <img width="711" alt="5a" src="https://github.com/user-attachments/assets/8278d463-7aef-404b-8519-2074ba5beaf1">
 
 <img width="682" alt="6a" src="https://github.com/user-attachments/assets/138bb72f-a81f-4379-8313-d96598e97226">
+Here on the questions that I was wrong I had confused the brackets.
 
 <img width="621" alt="7aa" src="https://github.com/user-attachments/assets/4bbac4d9-0204-4827-bbc6-2086a04af7d8">
 
