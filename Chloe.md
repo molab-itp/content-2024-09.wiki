@@ -29,3 +29,6 @@ For this week's homework, I decided to continue with last week's, which focused 
 # Week 06
 
 In this week's assignment, I focused on using JSON to save data. I started with another project as the previous one didn't require much of a saving data function. For the project I created, I worked on first having a starting page where the user can either sign up (for first-time account users) or log in (revisiting the app). When the user selects the signup button, they are brought to a page where they can fill out some basic information. Once completed, they will be led to a page showing all their bio. On the other hand, the login page allows the user to input the email and password that they had set up during the sign-up phase and once inputted they'll be brought to the profile viewing page as well. 
+
+# Week 07
+Instead of continuing on from last week, I decided to create a new one in order to best take practice in terms of implementing image features. I decided to delve leader on a one is about UI and design fundamental. The app is an interactive photo editing tool designed to let users personalize their images with a creative twist. Starting with a blank canvas, users can tap to select a photo and then apply a range of artistic filters, from crystallize to vignette, adjusting intensity with a sleek slider.
