@@ -14,7 +14,7 @@ Welcome to the content-2024-09 wiki!
 - 04-Chloe -- [Title](repo link molab-2024-09-name/week07)
 - 05-Lindsay -- [Title](repo link molab-2024-09-name/week07)
 - 06-Enock -- [Image resizer](https://github.com/EnockMagara/molab-2024-09-Enock/tree/main/WEEK7)
-- 07-Keya -- [Title](repo link molab-2024-09-name/week07)
+- 07-Keya -- [Are you calm enough to meditate?](https://github.com/keys19/molab-2024-09-keya/tree/main/week07)
 - 08-James -- [ImageMod](https://github.com/DaBanBa/molab-2024-09-JamesWang/tree/main/Week7/ImageMod)
 - 09-Leo -- [Title](repo link molab-2024-09-name/week07)
 - 10-Janae --[Title](repo link molab-2024-09-name/week07)
