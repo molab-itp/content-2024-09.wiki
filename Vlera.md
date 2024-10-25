@@ -9,7 +9,7 @@ This week I wanted to change the reousrce because I felt like it was not very in
 In order to be able to update the Xcode to version 16 I had to update my MacOS version and I had very little storage left so it took me some time to free up some space and do this updates and set up but now I can focus solely on learning swift fundamentals and making projects. 
 
 
-#Week 3 
+# Week 3 
 
 I am still learning from the "hacking with swift" and this week I was taking the tests. Here is my progress in more detail for each concept: 
 
