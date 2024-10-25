@@ -30,7 +30,7 @@ Before I learned Web Dev, I dabbled in iOS development for a little bit of time.
 
 ## Week 05
 
-I continued working on how 
+I continued working on the to-do app and incorporated the app storage which is really convenient.
 
 ### Strong typing
 
@@ -40,23 +40,17 @@ I have always appreciated the strong typing brought by TypeScript, it makes you 
 
 Swift provides great syntax sugar for handling optionals and errors. I particularly like `try?` and `try!`, which allow you to convert errors into optionals. This makes your code more expressive and easier to read.
 
-### Data Binding
+## Week 06
 
-Data binding is - although it could be dangerous - it can simplify how you build your UI (If you know what you are doing).
-
-## What is it to not love about Swift?
-
-### Language Server
-
-The language server _sucks_, it's slow and crashes often.
-
-### Previewablity
-
-I know for a compiled language, Apple had tried hard to make SwiftUI previewable. But coming from a JavaScript background, I miss the hot module replacement and the ability to see the changes in real time.
+This time I incorporated a little note-pad thing into the todo app and revamped the app so that it uses a more extensible document structure. Also, I tried to make the app look prettier.
 
 ### Decorators
 
-Decorators are not a good idea...
+In Swift UI, you use decorators for things like `#ObservableObject` or `#PublishedObject`. I gotta say I'm not the biggest fan. It really makes what something does unclear sometimes.
+
+### Data Binding
+
+Data binding is - although it could be dangerous - it can simplify how you build your UI (If you know what you are doing). Unlike in JS frameworks where they try to enforce a immutability across everything.
 
 ### Styling
 
@@ -80,6 +74,10 @@ List {
 .scrollContentBackground(.red)
 ```
 
-## Ok, what's the conclusion
+### Week 07
 
-I think Swift is a very exciting language. Weirdly I think it has great potentials outside of iOS development as a high-performance & safe language. We are seeing its adoption in apps like Arc or Ladybird. And I think SwiftUI is a great step forward, but still has a lot of room for improvement.
+I incorporated the image blend example and tried to make an app where you can select a picture of yourself and a series of background photos and the app will generated photos where you appear on the series of background photos.
+
+### Previewablity
+
+I know for a compiled language, Apple had tried hard to make SwiftUI previewable. But coming from a JavaScript background, I miss the hot module replacement and the ability to see the changes in real time.
