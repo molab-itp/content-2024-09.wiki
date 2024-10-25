@@ -47,7 +47,7 @@ On the other hand, UIKit is an older, imperative framework that provides fine-gr
 Understanding these differences has helped me decide which framework to use based on the specific needs of my projects. For new projects where I want to leverage modern Swift features and create cross-platform apps quickly, SwiftUI is the way to go. However, for projects that require more control or need to support older iOS versions, UIKit remains a strong choice.
 
 
-###### WEEK7
+####### WEEK7
 
  This Week's Learning: ImageResizer App
 
