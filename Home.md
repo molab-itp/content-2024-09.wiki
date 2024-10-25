@@ -11,7 +11,7 @@ Welcome to the content-2024-09 wiki!
 - 01-Jindi -- [Focus Timer4.0](https://github.com/JindiChai/molab-2024-09-Jindi/tree/main/Week7)
 - 02-Annica -- [Title](repo link molab-2024-09-name/week07)
 - 03-Asgar -- [Football Diary](https://github.com/Asgar-Fataymamode/molab-2024-09-Asgar/tree/main/Week%207)
-- 04-Chloe -- [Title](repo link molab-2024-09-name/week07)
+- 04-Chloe -- [Profile Selection](https://github.com/chloegg/molab-2024-09-Chloe/tree/main/week7)
 - 05-Lindsay -- [Title](repo link molab-2024-09-name/week07)
 - 06-Enock -- [Image resizer](https://github.com/EnockMagara/molab-2024-09-Enock/tree/main/WEEK7)
 - 07-Keya -- [Are you calm enough to meditate?](https://github.com/keys19/molab-2024-09-keya/tree/main/week07)
