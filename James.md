@@ -29,3 +29,7 @@ Week 6— I used JSON to enhance the project from last week. It was pretty strai
 # Week 7
 
 Week 7— This week I worked with different apis such as the one introduced in class, the photo selector, and others such as UIKit. Most of it went smoothly, and its functions and documentations are relatively accessible, but I did face a problem when implementing text/emojis into UIImage. While everything logs fine, the positioning doesn't seem to work. I looked on StackOverflow, and that seems to be an issue for UIGraphicImageRenderer, I then copied and learned the solution by using NSAttributedString instead, which solved the problem of the string not locating correctly. 
+
+# Week 8
+
+Week 8—This week, I dealt with the video filter, decomposing it, and understanding it. Through a study of the contentViewModel and the two managers, I have a good grasp of what it's doing and eventually manipulated the filters to my liking. I didn't face anything particularly difficult, but it's interesting how they passed the images frame by frame and added the filters after the frames were processed. I researched the parameters of different filters and added them as binding objects, which resulted in more interactions in my opinion. 
