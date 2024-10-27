@@ -76,7 +76,17 @@ Here I did not carefully look at the boundaries.
 
 <img width="717" alt="11a" src="https://github.com/user-attachments/assets/26c4c6f0-18d6-412b-a378-0ec4dc613f8d">
 
-Again I did not notice the brackets were not the correct ones. 
+I did not notice the brackets were not the correct ones. 
+
+
+
+I also did this checkpoint 2 challenge "create an array of strings, then write some code that prints the number of items in the array and also the number of unique items in the array."
+here is my code for it:
+var checkpoint2Array = ["ex 1", "ex 2", "ex 3", "ex 4", "ex 4"]
+print(checkpoint2Array.count)
+print(Set(checkpoint2Array).count)
+
+I was not sure how to do the last one but then I reminded that I could use the Set properties. I don't know if this was the correct way to do this challenge but it did what was required so hopefully it's good!
 
 
 
