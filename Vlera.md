@@ -105,6 +105,23 @@ I continued learning from "hacking with swift" watching the videos and went thro
 This one took me quite some time since the boundaries were quite tricky but I am glad I did not rush and went through each question carefully and along this process learned a lot, the explanations provided after responding to each are very useful to clarify any doubts.
 
 
+<img width="576" alt="Screenshot 2024-10-28 at 4 27 38 PM" src="https://github.com/user-attachments/assets/afe57e46-e32f-4079-957f-63bee1f83b38">
+
+
+<img width="727" alt="Screenshot 2024-10-28 at 4 16 30 PM" src="https://github.com/user-attachments/assets/0df3e7ac-eef9-475b-8e16-8d76522b48a2"> 
+Here I was not sure whether that was invalid syntax or not but I learned now! :)
+
+
+
+
+<img width="716" alt="Screenshot 2024-10-28 at 4 21 08 PM" src="https://github.com/user-attachments/assets/a6d39ac6-8838-494a-9d96-cb8dce66d087">
+Here I did not carefully look at it I thought since it's saying <10 it would not enter the loop and meet the condition of equal but then I realized that it increments inside before the condition so when it's 8 it enters the loop since it's less than 10 but then it gets incremented by 2 so that's why it meets the condition of ==10 and it works. 
+
+
+<img width="728" alt="Screenshot 2024-10-28 at 4 23 17 PM" src="https://github.com/user-attachments/assets/48f0d25a-0633-4381-824f-8e7006b648d7">
+
+Here I just did not carefully check the condition.
+
 
 
  
