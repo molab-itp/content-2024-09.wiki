@@ -25,7 +25,7 @@ I am still learning from the "hacking with swift" and this week I was taking the
 <img width="748" alt="4" src="https://github.com/user-attachments/assets/6ffb205f-1fe1-42ee-87e2-6a57c0e23ed8">
 
 
-For the answer I had wrong, I had not noticed the brackets were not the correct ones.
+For that one question I had wrong, I had not noticed the brackets were not the correct ones.
 
 
 
@@ -108,20 +108,45 @@ This one took me quite some time since the boundaries were quite tricky but I am
 <img width="576" alt="Screenshot 2024-10-28 at 4 27 38 PM" src="https://github.com/user-attachments/assets/afe57e46-e32f-4079-957f-63bee1f83b38">
 
 
+
+
 <img width="727" alt="Screenshot 2024-10-28 at 4 16 30 PM" src="https://github.com/user-attachments/assets/0df3e7ac-eef9-475b-8e16-8d76522b48a2"> 
+
 Here I was not sure whether that was invalid syntax or not but I learned now! :)
 
 
 
 
+
+
 <img width="716" alt="Screenshot 2024-10-28 at 4 21 08 PM" src="https://github.com/user-attachments/assets/a6d39ac6-8838-494a-9d96-cb8dce66d087">
-Here I did not carefully look at it I thought since it's saying <10 it would not enter the loop and meet the condition of equal but then I realized that it increments inside before the condition so when it's 8 it enters the loop since it's less than 10 but then it gets incremented by 2 so that's why it meets the condition of ==10 and it works. 
+
+Here I thought since it's saying <10 it would not enter the loop and meet the condition of equal but then I realized that it increments inside before the condition so when it's 8 it enters the loop since it's less than 10 but then it gets incremented by 2 so that's why it meets the condition of ==10 and it works. 
+
+
+
+
 
 
 <img width="728" alt="Screenshot 2024-10-28 at 4 23 17 PM" src="https://github.com/user-attachments/assets/48f0d25a-0633-4381-824f-8e7006b648d7">
+
 
 Here I just did not carefully check the condition.
 
 
 
- 
+ Checkpoint 3: Your goal is to loop from 1 through 100, and for each number:
+
+If it’s a multiple of 3, print “Fizz”
+If it’s a multiple of 5, print “Buzz”
+If it’s a multiple of 3 and 5, print “FizzBuzz”
+Otherwise, just print the number.
+
+My solution: 
+
+
+<img width="844" alt="Screenshot 2024-10-30 at 3 33 10 PM" src="https://github.com/user-attachments/assets/7841f89f-edb8-4899-ae33-0b73f3ad2700">
+
+
+
+
