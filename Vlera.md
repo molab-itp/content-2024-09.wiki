@@ -39,7 +39,7 @@ I also learned that the reason this error appeared was because when a new projec
 # Week 4 
 
 
-This week I continued learning from "hacking with swift" and for each topic I took the review tests to reflect on what I have learned. Here is the results:
+This week I continued learning from "hacking with swift" and for each topic I took the review tests to reflect on what I have learned. Here is my progress:
 
 
 <img width="711" alt="5a" src="https://github.com/user-attachments/assets/8278d463-7aef-404b-8519-2074ba5beaf1">
@@ -96,3 +96,15 @@ I was not sure how to do the last one but then I reminded that I could use the S
 
 
 # Week 5
+
+I continued learning from "hacking with swift" watching the videos and went through the review tests and I also did checkpoint 3. Below is my progress: 
+
+
+<img width="625" alt="12" src="https://github.com/user-attachments/assets/da845787-6c62-4338-919a-930b473b6275">
+
+This one took me quite some time since the boundaries were quite tricky but I am glad I did not rush and went through each question carefully and along this process learned a lot, the explanations provided after responding to each are very useful to clarify any doubts.
+
+
+
+
+ 
