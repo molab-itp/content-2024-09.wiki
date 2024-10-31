@@ -37,5 +37,6 @@ I was inspired to create the "Are You Hungry Right Now?" app after experiencing 
 
 <img width="266" alt="Screenshot 2024-10-30 at 9 51 25 PM" src="https://github.com/user-attachments/assets/1055fc23-de7c-4fc7-9457-013740e4bc8c">
 
+# Week 6
 
 
