@@ -30,10 +30,12 @@ Errors: My sound isn't working. I'll work on it more and ask questions in class 
 
 In my SwiftUI course on LinkedIn Learning, I learned the basics of Swift programming, including creating and using functions. I advanced to topics like overloading functions and closures. The instructor, Harrison Ferrone, made the concepts easy to understand with clear explanations and practical examples. This course improved my skills in building functional and responsive applications with SwiftUI.
 
-was inspired to create the "Are You Hungry Right Now?" app after experiencing those moments when I couldn't decide if I was truly hungry or just bored. This simple project is designed to help users quickly assess their hunger and respond accordingly. By incorporating playful visuals of food items and intuitive interactions, the app provides a fun and engaging way to check in on one's hunger levels. 
-<img width="266" alt="Screenshot 2024-10-30 at 9 51 25 PM" src="https://github.com/user-attachments/assets/d748511c-c34f-430a-bf19-6f3ccc967f00">
+I was inspired to create the "Are You Hungry Right Now?" app after experiencing moments when I couldn't decide if I was hungry or just bored. This simple project is designed to help users quickly assess their hunger and respond accordingly. By incorporating playful visuals of food items and intuitive interactions, the app provides a fun and engaging way to check in on one's hunger levels. 
 
-<img width="283" alt="Screenshot 2024-10-30 at 9 50 09 PM" src="https://github.com/user-attachment
-<img width="256" alt="Screenshot 2024-10-30 at 9 50 58 PM" src="https://github.com/user-attachments/assets/60645903-a42d-4051-93fa-a5683c447f88">
-s/assets/32b9a701-123a-47bd-a5f9-f13ac2a70e42">
+<img width="283" alt="Screenshot 2024-10-30 at 9 50 09 PM" src="https://github.com/user-attachments/assets/a51387c0-c0a9-48cb-9988-d51c7b4e9325">
+<img width="256" alt="Screenshot 2024-10-30 at 9 50 58 PM" src="https://github.com/user-attachments/assets/9efb4e2d-765a-42f3-9f26-c8112c69f6c1">
+
+<img width="266" alt="Screenshot 2024-10-30 at 9 51 25 PM" src="https://github.com/user-attachments/assets/1055fc23-de7c-4fc7-9457-013740e4bc8c">
+
+
 
