@@ -8,7 +8,7 @@ Welcome to the content-2024-09 wiki!
 
 **Week 08 Homework Links**
 
-- 01-Jindi -- [Title](repo link molab-2024-09-name/week08)
+- 01-Jindi -- [Selfie App](https://github.com/JindiChai/molab-2024-09-Jindi/tree/main/Week8)
 - 02-Annica -- [Title](repo link molab-2024-09-name/week08)
 - 03-Asgar -- [Title](repo link molab-2024-09-name/week08)
 - 04-Chloe -- [Title](repo link molab-2024-09-name/week08)
