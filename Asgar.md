@@ -97,3 +97,11 @@ Features
 - This project showcases image manipulation.
 - Users can also add new pages and delete existing ones in this football diary book.
 
+
+
+# Week 8 - ExpressEmojis
+
+Features:
+This app leverages face mesh technology to recognize and respond to various facial expressions in real-time. By identifying key expressions such as smiling, being angry, shocked, sad etc the app provides an interactive and fun experience by generating corresponding emojis on the screen. This dynamic emoji overlay feature allows users to see expressive emojis appear instantly as their facial expressions change, creating an engaging and entertaining experience.
+
+
