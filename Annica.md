@@ -63,3 +63,19 @@ I used the AppStorage demo to create an upvote system akin to Reddit's. The only
 
 ...and so a different vote count is displayed for each chapter. I found this demo to be extremely easy to understand. The only thing I want to know is how you can limit a user from voting more than once.
 
+#Week 07
+
+I spent a little time experimenting with the AR stuff and was able to figure out how to replace one of the assets to create this creepy filter:
+
+<img width="422" alt="Screenshot 2024-10-31 at 9 40 36 PM" src="https://github.com/user-attachments/assets/39a55c72-1013-4029-950d-a228c142f1e7">
+
+Courtesy of Apple's demo. I just replaced the rainbow grid texture with a phantom of the opera mask. The mask didn't overlay the face correctly, but I decided I liked the mistake better than how it should've come out because it looks creepier and cooler--fitting for Halloween.
+
+I also played around with the Face Mesh demo by having a message popup if someone was frowning or winking. The intention was to combine these two so that someone had a creepy face filter on while these messages popped up, but I couldn't figure out what was happening that made it not work. Unfortunately I somehow deleted the screenshots that I took of those errors and I can't retrieve the file where I attempted to mesh the two code files together.
+
+After doing this, I took a look at the assignment directions again and realized that I had made a mistake. I had neglected the fact that we were supposed use a demo to warp images. I decided to download the demos about images but encountered several mistakes.
+
+For one, I encountered this error when running one of the demos:
+
+<img width="1275" alt="Screenshot 2024-10-31 at 10 18 36 PM" src="https://github.com/user-attachments/assets/669ed3b6-e553-49d7-94b3-36cf1aef8b20">
+
