@@ -15,7 +15,7 @@ Welcome to the content-2024-09 wiki!
 - 05-Lindsay -- [Week08](https://github.com/l1ndsay05/molab-2024-09-Lindsay/tree/main/week07%2608)
 - 06-Enock -- [Title](repo link molab-2024-09-name/week08)
 - 07-Keya -- [Title](repo link molab-2024-09-name/week08)
-- 08-James -- [Title](repo link molab-2024-09-name/week08)
+- 08-James -- [MoreCustomizationFilter](https://github.com/DaBanBa/molab-2024-09-JamesWang)
 - 09-Leo -- [Title](repo link molab-2024-09-name/week08)
 - 10-Janae --[Title](repo link molab-2024-09-name/week08)
 - 11-Vlera --[Title](repo link molab-2024-09-name/week08)
