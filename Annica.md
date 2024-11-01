@@ -79,3 +79,8 @@ For one, I encountered this error when running one of the demos:
 
 <img width="1275" alt="Screenshot 2024-10-31 at 10 18 36 PM" src="https://github.com/user-attachments/assets/669ed3b6-e553-49d7-94b3-36cf1aef8b20">
 
+For two, when I tried to download the other one I ran out of disk space:
+
+<img width="428" alt="Screenshot 2024-10-31 at 10 11 21 PM" src="https://github.com/user-attachments/assets/e5c0f53b-6dc9-405b-9353-8ab9fb703d94">
+
+
