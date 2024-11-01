@@ -1,5 +1,25 @@
 Welcome to the content-2024-09 wiki!
 
+## Week 08 Homework
+
+- options create a video manipulation app
+- enter required links below
+- [details](https://github.com/molab-itp/content-2024-09/blob/main/weeks/08_video.md#homework-week08)
+
+**Week 08 Homework Links**
+
+- 01-Jindi -- [Title](repo link molab-2024-09-name/week08)
+- 02-Annica -- [Title](repo link molab-2024-09-name/week08)
+- 03-Asgar -- [Title](repo link molab-2024-09-name/week08)
+- 04-Chloe -- [Title](repo link molab-2024-09-name/week08)
+- 05-Lindsay -- [Title](repo link molab-2024-09-name/week08)
+- 06-Enock -- [Title](repo link molab-2024-09-name/week08)
+- 07-Keya -- [Title](repo link molab-2024-09-name/week08)
+- 08-James -- [Title](repo link molab-2024-09-name/week08)
+- 09-Leo -- [Title](repo link molab-2024-09-name/week08)
+- 10-Janae --[Title](repo link molab-2024-09-name/week08)
+- 11-Vlera --[Title](repo link molab-2024-09-name/week08)
+
 ## Week 07 Homework
 
 - options photo image maniplation
