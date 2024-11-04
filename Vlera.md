@@ -150,7 +150,7 @@ My solution:
 
 
 # Week 6
-I continued learning swift with 'hacking with swift' and did some refection tests (see below). Then instead of going through each topics' reflection test I decided to do from now chapter reflection tests and focus more on building the projects with swiftUI. 
+I continued learning swift with 'hacking with swift' and this week instead of going through each topics' reflection test I decided to do from now on chapter reflection tests and focus more on building the projects with swiftUI. 
 Here is my progress so far:
 
 
