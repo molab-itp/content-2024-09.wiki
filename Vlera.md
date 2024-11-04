@@ -150,3 +150,17 @@ My solution:
 
 
 # Week 6
+I continued learning swift with 'hacking with swift' and did some refection tests (see below). Then instead of going through each topics' reflection test I decided to do from now chapter reflection tests and focus more on building the projects with swiftUI. 
+Here is my progress so far:
+
+
+<img width="691" alt="Screenshot 2024-11-04 at 4 18 43 PM" src="https://github.com/user-attachments/assets/16f87bc9-77d4-4e40-9df9-708aea751353">
+
+
+<img width="713" alt="Screenshot 2024-11-04 at 4 17 22 PM" src="https://github.com/user-attachments/assets/e884c180-c70a-4d3b-acfd-547928f8ff06">
+
+
+Here I did not notice that the colon was missing. 
+
+
+
