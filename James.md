@@ -33,3 +33,7 @@ Week 7— This week I worked with different apis such as the one introduced in c
 # Week 8
 
 Week 8—This week, I dealt with the video filter, decomposing it, and understanding it. Through a study of the contentViewModel and the two managers, I have a good grasp of what it's doing and eventually manipulated the filters to my liking. I didn't face anything particularly difficult, but it's interesting how they passed the images frame by frame and added the filters after the frames were processed. I researched the parameters of different filters and added them as binding objects, which resulted in more interactions in my opinion. 
+
+#Week 9
+
+Week 9-This is a frustrating week, as all of the exercises and tutorials are outdated. I looked over the tutorials and spent nearly 2 hours updating the packages, finding and installing all the dependencies (somehow they were all missing after I resolved them), and I still left with issues such as git path not found (even though I literally just pulled all of the dependencies off of it). I still went through the line by line and looked through your updated and completed code to make sure I understood everything. I then tried setting up Firebase with your updated codes, and thankfully, everything works perfectly fine. Finally, I tried to debug all the code and packages from the tutorial and spent 2 hours changing property types and syntax, only making a bigger mess. I now just left with what I have, hoping to debug it all in class. 
