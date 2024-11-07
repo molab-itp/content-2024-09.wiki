@@ -11,7 +11,7 @@ Welcome to the content-2024-09 wiki!
 - 01-Jindi -- [Selfie App](https://github.com/JindiChai/molab-2024-09-Jindi/tree/main/Week8)
 - 02-Annica -- [Title](repo link molab-2024-09-name/week08)
 - 03-Asgar -- [ExpressEmojis](https://github.com/Asgar-Fataymamode/molab-2024-09-Asgar/tree/main/Week%208)
-- 04-Chloe -- [Title](repo link molab-2024-09-name/week08)
+- 04-Chloe -- [Profile Selection 2.0](https://github.com/chloegg/molab-2024-09-Chloe/tree/main/week8)
 - 05-Lindsay -- [Week08](https://github.com/l1ndsay05/molab-2024-09-Lindsay/tree/main/week07%2608)
 - 06-Enock -- [Title](repo link molab-2024-09-name/week08)
 - 07-Keya -- [Fun with Filters](https://github.com/keys19/molab-2024-09-keya/tree/main/week08)
