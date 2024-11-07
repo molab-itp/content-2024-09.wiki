@@ -32,3 +32,6 @@ In this week's assignment, I focused on using JSON to save data. I started with 
 
 # Week 07
 Instead of continuing on from last week, I decided to create a new one in order to best take practice in terms of implementing image features. I decided to delve leader on a one is about UI and design fundamental. The app is an interactive photo editing tool designed to let users personalize their images with a creative twist. Starting with a blank canvas, users can tap to select a photo and then apply a range of artistic filters, from crystallize to vignette, adjusting intensity with a sleek slider.
+
+# Week 08
+For this week's assignment, we had to work with video manipulation. Initially, I wanted to utilize what we worked on in class about the filter of video and opening up a new app. After many trials, I realized that it didn't quite fit in with the app I was trying to create, and many errors were raised. Thus I had to switch to incorporating a video of my own and having that be incorporated instead of adding filters for a video.
