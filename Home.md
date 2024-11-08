@@ -13,7 +13,7 @@ Welcome to the content-2024-09 wiki!
 - 03-Asgar -- [Title](repo link molab-2024-09-name/week09)
 - 04-Chloe -- [Title](repo link molab-2024-09-name/week09)
 - 05-Lindsay -- [Title](repo link molab-2024-09-name/week09)
-- 06-Enock -- [Title](repo link molab-2024-09-name/week09)
+- 06-Enock -- [FavoritesOnMap 2](https://github.com/EnockMagara/molab-2024-09-Enock/tree/main/WEEK9)
 - 07-Keya -- [Title](repo link molab-2024-09-name/week09)
 - 08-James -- [Title](repo link molab-2024-09-name/week09)
 - 09-Leo -- [Title](repo link molab-2024-09-name/week09)
