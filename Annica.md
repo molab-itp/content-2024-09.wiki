@@ -95,3 +95,7 @@ I feel upset that I wasn't able to do the assignment as intended, but at least I
 
 # Week 10: Final Project Proposal
 
+For my final project, I want to convert one of my past Figma designs into a fully working app. Here is the link to the Figma prototype:
+
+https://www.figma.com/design/r0Ch6viHaQWRCdyxM227xa/ConnectPack-App-V2?node-id=0-1&m=dev&t=MIhvaWI39f3jGDAM-1
+
