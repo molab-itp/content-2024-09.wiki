@@ -2,8 +2,9 @@ Welcome to the content-2024-09 wiki!
 
 ## Week 10 Homework
 
-- 
--
+- final project proposal
+- enter required links below
+- [details](https://github.com/molab-itp/content-2024-09/blob/main/weeks/10_multi.md#homework-week10)
 
 **Week 10 Homework Links**
 
