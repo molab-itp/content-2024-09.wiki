@@ -8,7 +8,7 @@ Welcome to the content-2024-09 wiki!
 
 **Week 09 Homework Links**
 
-- 01-Jindi -- [Title](repo link molab-2024-09-name/week09)
+- 01-Jindi -- [Fire ❌ Cards](https://github.com/JindiChai/molab-2024-09-Jindi/tree/main/Week9)
 - 02-Annica -- [Title](repo link molab-2024-09-name/week09)
 - 03-Asgar -- [Title](repo link molab-2024-09-name/week09)
 - 04-Chloe -- [Title](repo link molab-2024-09-name/week09)
