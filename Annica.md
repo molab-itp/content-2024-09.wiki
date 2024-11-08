@@ -97,5 +97,5 @@ I feel upset that I wasn't able to do the assignment as intended, but at least I
 
 For my final project, I want to convert one of my past Figma designs into a fully working app. Here is the link to the Figma prototype:
 
-https://www.figma.com/design/r0Ch6viHaQWRCdyxM227xa/ConnectPack-App-V2?node-id=0-1&m=dev&t=MIhvaWI39f3jGDAM-1
+<iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="800" height="450" src="https://embed.figma.com/design/r0Ch6viHaQWRCdyxM227xa/ConnectPack-App-V2?node-id=0-1&embed-host=share" allowfullscreen></iframe>
 
