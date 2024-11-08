@@ -95,7 +95,18 @@ I feel upset that I wasn't able to do the assignment as intended, but at least I
 
 # Week 10: Final Project Proposal
 
-For my final project, I want to convert one of my past Figma designs into a fully working app. Here is the link to the Figma prototype:
+For my final project, I will convert one of my past Figma designs into a fully working app. Here are all the interactions I would love to build out if I had the time and was well-versed in Swift enough to do so:
 
-<iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="800" height="450" src="https://embed.figma.com/design/r0Ch6viHaQWRCdyxM227xa/ConnectPack-App-V2?node-id=0-1&embed-host=share" allowfullscreen></iframe>
+<img width="945" alt="Screenshot 2024-11-08 at 11 20 52 AM" src="https://github.com/user-attachments/assets/f0e8e109-9064-4809-a29f-7dd03227c735">
 
+Given the circumstances, however, I instead will focus on majorly on the profile creation/saving part of this app. Here is a video of how the whole flow should look when I build it in Swift.
+
+Part 1:
+
+https://github.com/user-attachments/assets/e1603b26-65b1-41f0-a90b-1c5667dcbf49
+
+Part 2:
+
+https://github.com/user-attachments/assets/c021c471-2799-4d76-b01c-b0b014bdd73a
+
+The app is a social networking platform for people at concerts who would like to connect with other people around them. The connection is possible via Bluetooth, and the app has three features, 1, a home page that displays nearby devices, 2, a light editor page that displays controls to adjust the light brightness/speed/other settings of the LED light fanny pack they are wearing that is enabled via Bluetooth (so on the home page the 'nearby devices' would be the nearby fanny packs), and 3, a message portal that opens up when a user is connected to another user. I can't implement all of these pages, but I will try my best to at least implement the UI for it. The profile setup is what I am going to be focusing on for the final project. I hope that the Figma file to Swift file converter works well, but given what I've been reading on Reddit and some other developer forums, it seems as if plugins such as builder.io aren't that effective. Therefore, I think it is best that I attempt to hardcode everything for the final project. 
