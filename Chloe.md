@@ -35,3 +35,8 @@ Instead of continuing on from last week, I decided to create a new one in order 
 
 # Week 08
 For this week's assignment, we had to work with video manipulation. Initially, I wanted to utilize what we worked on in class about the filter of video and opening up a new app. After many trials, I realized that it didn't quite fit in with the app I was trying to create, and many errors were raised. Thus I had to switch to incorporating a video of my own and having that be incorporated instead of adding filters for a video.
+
+# Week 09
+
+# Week 10
+For the final project, I'm considering creating a productivity app. For now, the main features that I can think of are incorporating a to-do list system and a timer that users can set to be concentrated for a persistent amount of time. To differentiate from the other productivity apps out there, what I'm thinking of incorporating is having users raise digital pets that function kind of like Tamagotchi. The users will be allowed to select a digital pet of their own and personalize it by naming the pet. Once everything is set up, the main goal for users is to keep the pets alive by staying productive. These are the main basic features that are on my mind right now, but I may come up with more as time progresses. Here is a sample Figma design created by me previously, though I may change up some of the styles: https://www.figma.com/design/KTeQEsPaaCFt08HmtFgxG9/Tamagotchi?node-id=0-1&node-type=canvas&t=m1MADCQcxA8t0eNf-0 
