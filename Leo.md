@@ -74,7 +74,7 @@ List {
 .scrollContentBackground(.red)
 ```
 
-### Week 07
+## Week 07
 
 I incorporated the image blend example and tried to make an app where you can select a picture of yourself and a series of background photos and the app will generated photos where you appear on the series of background photos.
 
