@@ -14,7 +14,7 @@ Welcome to the content-2024-09 wiki!
 - 04-Chloe -- [Final Project](https://github.com/chloegg/molab-2024-09-Chloe/tree/main/week10/FinalProject)
 - 05-Lindsay -- [Title](repo link molab-2024-09-name/week10)
 - 06-Enock -- [Title](repo link molab-2024-09-name/week10)
-- 07-Keya -- [Title](repo link molab-2024-09-name/week10)
+- 07-Keya -- [Final Project folder and proposal](https://github.com/keys19/molab-2024-09-keya/tree/main/week10)
 - 08-James -- [Title](repo link molab-2024-09-name/week10)
 - 09-Leo -- [Title](repo link molab-2024-09-name/week10)
 - 10-Janae --[Title](repo link molab-2024-09-name/week10)
