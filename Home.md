@@ -33,7 +33,7 @@ Welcome to the content-2024-09 wiki!
 - 01-Jindi -- [Fire ❌ Cards](https://github.com/JindiChai/molab-2024-09-Jindi/tree/main/Week9)
 - 02-Annica -- [MakeItSo](https://github.com/annicadng/molab-2024-09-annica/commit/fabfa670450ca9f71d00a48a17059b2e49f91b70)
 - 03-Asgar -- [Title](repo link molab-2024-09-name/week09)
-- 04-Chloe -- [Title](repo link molab-2024-09-name/week09)
+- 04-Chloe -- [Fire Cards](https://github.com/chloegg/molab-2024-09-Chloe/tree/main/week9)
 - 05-Lindsay -- [Title](repo link molab-2024-09-name/week09)
 - 06-Enock -- [FavoritesOnMap 2](https://github.com/EnockMagara/molab-2024-09-Enock/tree/main/WEEK9)
 - 07-Keya -- [Title](repo link molab-2024-09-name/week09)
