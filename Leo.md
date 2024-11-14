@@ -95,3 +95,19 @@ The number of iOS standard libraries is huge, and it's hard to find the right do
 I trained an ML model to recognize if a picture contains a pigeon for my idea of a dating app for pigeons. I trained my model using CreateML and the model was trained on a dataset of images of pigeons.
 
 CreateML is really simple to use, and the model result can be directly used in SwiftUI. Some quirky APIs are required to use the model, but overall it's a great tool.
+
+## Week 10
+
+### Final Project Proposal - PIGEON
+
+PIGEON is a dating app for pigeons. The app will have a simple UI, and the user (pigeon) can select a picture of themselves and see other pigeons. The app will use the model trained in the previous week to predict if the picture contains a pigeon or not.
+
+The frontend will be built with SwiftUI, the backend will be an express.js server and using Supabase for user authentication and database.
+
+Features to implement:
+
+- [x] Use the model to predict if the picture contains a pigeon or not
+- [x] Authenticate the user using Supabase
+- [ ] User can upload a picture and description of themselves
+- [ ] User can browse profiles of other pigeons
+- [ ] User can like and comment on other pigeons
