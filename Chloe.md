@@ -37,6 +37,7 @@ Instead of continuing on from last week, I decided to create a new one in order 
 For this week's assignment, we had to work with video manipulation. Initially, I wanted to utilize what we worked on in class about the filter of video and opening up a new app. After many trials, I realized that it didn't quite fit in with the app I was trying to create, and many errors were raised. Thus I had to switch to incorporating a video of my own and having that be incorporated instead of adding filters for a video.
 
 # Week 09
+This week, I tried out the Fire Cards tutorial. Initially, I didn't realize I was using the old, no longer compatible package, so the project wasn’t functioning correctly. After identifying the issue, I switched to the new repository provided, which resolved the compatibility issues and allowed the project to work perfectly. Working with the updated version helped me understand the differences in package versions and how they can impact compatibility. Additionally, I gained a better understanding of how Firebase integrates with the app, particularly in setting up authentication and managing real-time data updates. The tutorial helped solidify my knowledge of Firebase’s core functionalities, and I’m now more comfortable troubleshooting package-related issues and working with Firebase on new projects.
 
 # Week 10
 Pitch: <br/>
