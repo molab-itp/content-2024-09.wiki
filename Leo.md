@@ -81,3 +81,17 @@ I incorporated the image blend example and tried to make an app where you can se
 ### Previewablity
 
 I know for a compiled language, Apple had tried hard to make SwiftUI previewable. But coming from a JavaScript background, I miss the hot module replacement and the ability to see the changes in real time.
+
+## Week 08
+
+I made a simple app incorporating the filter example to simulate effects of different animal's visions, using the CG Image Filters.
+
+### iOS Development Documentation
+
+The number of iOS standard libraries is huge, and it's hard to find the right documentation for the one you need.
+
+## Week 09
+
+I trained an ML model to recognize if a picture contains a pigeon for my idea of a dating app for pigeons. I trained my model using CreateML and the model was trained on a dataset of images of pigeons.
+
+CreateML is really simple to use, and the model result can be directly used in SwiftUI. Some quirky APIs are required to use the model, but overall it's a great tool.
