@@ -10,7 +10,7 @@ Welcome to the content-2024-09 wiki!
 
 - 01-Jindi -- [Title](repo link molab-2024-09-name/week10)
 - 02-Annica -- [Final Project](https://github.com/annicadng/molab-2024-09-annica/tree/main/Week10/FinalProject)
-- 03-Asgar -- [Title](repo link molab-2024-09-name/week10)
+- 03-Asgar -- [Final Project](https://github.com/Asgar-Fataymamode/molab-2024-09-Asgar/tree/main/Week%2010)
 - 04-Chloe -- [Final Project](https://github.com/chloegg/molab-2024-09-Chloe/tree/main/week10/FinalProject)
 - 05-Lindsay -- [Title](repo link molab-2024-09-name/week10)
 - 06-Enock -- [FINAL_PROJECT_PROPOSAL](https://github.com/EnockMagara/molab-2024-09-Enock/tree/main/WEEK10)
