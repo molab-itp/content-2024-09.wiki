@@ -38,3 +38,6 @@ For this week's project, I chose to build upon the FilterTheWorld video filter e
 # Week 9
 This week, I planned to follow the FireCards tutorial to recreate the app step-by-step and use Firebase. I downloaded the resources provided on the website and completed the basic Firebase setup. However, I encountered an issue where Xcode displayed the error: “ABSL_CONST_INIT extern "C" const int64_t kFIRFirestoreCacheSizeUnlimited = Settings::CacheSizeUnlimited; An attribute list cannot appear here,” and the app could not run properly. After researching, I found that the Firebase package version used in the tutorial was outdated and needed updating. I spent a lot of time figuring out how to update the package. Unfortunately, after updating, my project encountered even more errors and still wouldn’t run on the simulator. I’d like to know how to resolve compatibility issues that persist even after the package update.
 
+# Week 10
+
+[Echos of Infinity Slides](https://docs.google.com/presentation/d/1kZNuxwRXdMZS1x56guYsSt838WKXQVV-t1RbbFZTIIk/edit#slide=id.ge7646c84f0_1_2)
