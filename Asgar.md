@@ -107,24 +107,24 @@ This app leverages face mesh technology to recognize and respond to various faci
 
 # Week 9 - Thinking of how to implement Firebase Backend for our Final Project
 
-### 1. User Data and Profiles
+1. User Data and Profiles
 - **Firebase Authentication** secures user accounts and enables seamless cross-device syncing.
 - **Firestore** stores user profiles, preferences, and training history for personalized recommendations.
 
-### 2. Training Logs and Progress Tracking
+2. Training Logs and Progress Tracking
 - **Firestore** records daily training logs, including completed drills, reps, and notes, to power analytics and visual progress reports.
 
-### 3. Drill Library and Modules
+3. Drill Library and Modules
 - The drill library and modules are stored in **Firestore**, categorized by skill type and difficulty level for easy retrieval and updates.
 
-### 4. Goals, Challenges, and Leaderboards
+4. Goals, Challenges, and Leaderboards
 - **Firestore** tracks user-defined goals, achievements, and leaderboard standings.
 - **Firebase Realtime Database** ensures leaderboards and community challenge rankings update in real time.
 
-### 5. Push Notifications and Reminders
+5. Push Notifications and Reminders
 - **Firebase Cloud Messaging** sends personalized reminders, motivational alerts, and progress updates.
 
-### 6. Analytics and Insights
+6. Analytics and Insights
 - **Firebase Analytics** monitors user engagement, providing insights into skill usage, favorite drills, and progress trends.
 - **Firebase ML** enhances AI-driven recommendations for drills and training plans.
 
@@ -141,76 +141,77 @@ Aspiring footballers often struggle to reach their full potential due to the abs
 
 ## Key Features
 
-### 1. User Profiles and Personalization
+1. User Profiles and Personalization
 - Users create detailed profiles with information such as age, skill level, preferred position, and training goals.
 - *MasterKick* tailors specific training recommendations based on user profiles, ensuring every drill and goal is relevant to their needs.
 
-### 2. Goals and Challenges
+2. Goals and Challenges
 - Users can set personal goals (e.g., "Improve passing accuracy by 20%") and track their progress through visual indicators.
 - Weekly and monthly challenges, such as completing specific drills or achieving milestones, motivate users to push their limits.
 - Unlockable achievements provide rewards for consistency, skill improvement, and goal completion.
 
-### 3. Training Modules and Drill Library
+3. Training Modules and Drill Library
 - A robust library of football drills and training modules categorized into shooting, dribbling, passing, agility, and fitness.
 - Each drill includes video demonstrations, step-by-step instructions, and tips to ensure proper execution.
 - Progressive difficulty levels allow users to gradually enhance their skills as they advance.
 
-### 4. Interactive Training Log and Analysis
+4. Interactive Training Log and Analysis
 - A daily log enables users to record completed drills, reps, time spent, and notes about their performance.
 - Skill-specific graphs and analytics visualize user progress over time, helping identify strengths and areas for improvement.
 
-### 5. Smart Reminders and Notifications
+5. Smart Reminders and Notifications
 - Customizable reminders based on training schedules ensure users remain consistent in their practice.
 - Notifications celebrate goal milestones and deliver weekly/monthly progress summaries, keeping users motivated and engaged.
 
-### 6. Leaderboards and Community Engagement
+6. Leaderboards and Community Engagement
 - Leaderboards allow users to compare their progress with friends or other app users, fostering a sense of community and healthy competition.
 - Weekly or monthly competitions rank users based on activity levels, completed drills, and skill improvements.
 - Automated progress reports summarize key training stats, such as completed drills, time spent, and skills improved.
 
-### 8. Interactive Gamification
+7. Interactive Gamification
 - Gamified elements include badges, unlockable levels, and rewards for consistency and milestones.
 - Community challenges encourage group participation, motivating users to compete or collaborate with peers.
 
-### 9. Advanced Data Visualization
+8. Advanced Data Visualization
 - Graphs and dashboards display progress for each skill category, helping users identify patterns and adjust their focus.
 - Performance trends guide users toward balanced improvement across all skills.
 
-### 10. Social Features
+9. Social Features
 - Users can create training groups, join communities, and participate in team challenges.
 - A mentor feature connects users with experienced players or trainers for advice and motivation.
 
-### 11. Database and Firebase Usage
+10. Database and Firebase Usage
 - User Data and Profiles
 - Training Logs and Progress Tracking
 - Goals, Challenges, and Leaderboards
 - Push Notifications and Reminders
 
 
-## Homepage
+Homepage
 
 
 ![homepage](https://github.com/Asgar-Fataymamode/molab-2024-09-Asgar/blob/main/Week%2010/Images/homepage.png)
 
 
-## Sign-Up Page
+Sign-Up Page
 
 ![signup1](https://github.com/Asgar-Fataymamode/molab-2024-09-Asgar/blob/main/Week%2010/Images/signup1.png)
 
 ![signup2](https://github.com/Asgar-Fataymamode/molab-2024-09-Asgar/blob/main/Week%2010/Images/signup2.png)
 
-## Progress Tracker
+Progress Tracker
+
 ![progress_tracker](https://github.com/Asgar-Fataymamode/molab-2024-09-Asgar/blob/main/Week%2010/Images/progress.png)
 
-## Goals
+Goals
 
 ![goals](https://github.com/Asgar-Fataymamode/molab-2024-09-Asgar/blob/main/Week%2010/Images/goals.png)
 
-## Leaderboard
+Leaderboard
 
 ![leaderboard](https://github.com/Asgar-Fataymamode/molab-2024-09-Asgar/blob/main/Week%2010/Images/leaderboard.png)
 
-## Profile
+Profile
 
 ![profile](https://github.com/Asgar-Fataymamode/molab-2024-09-Asgar/blob/main/Week%2010/Images/profile.png)
 
