@@ -8,14 +8,14 @@ Welcome to the content-2024-09 wiki!
 
 **Week 10 Homework Links**
 
-- 01-Jindi -- [Title](repo link molab-2024-09-name/week10)
+- 01-Jindi -- [Echos of Infinite](https://github.com/DaBanBa/molab-2024-09-JamesWang/tree/main/FinalProject/The%20Echos%20of%20Infinity)
 - 02-Annica -- [Final Project](https://github.com/annicadng/molab-2024-09-annica/tree/main/Week10/FinalProject)
 - 03-Asgar -- [Final Project](https://github.com/Asgar-Fataymamode/molab-2024-09-Asgar/tree/main/Week%2010)
 - 04-Chloe -- [Final Project](https://github.com/chloegg/molab-2024-09-Chloe/tree/main/week10/FinalProject)
 - 05-Lindsay -- [Title](repo link molab-2024-09-name/week10)
 - 06-Enock -- [FINAL_PROJECT_PROPOSAL](https://github.com/EnockMagara/molab-2024-09-Enock/tree/main/WEEK10)
 - 07-Keya -- [Final Project folder and proposal](https://github.com/keys19/molab-2024-09-keya/tree/main/week10)
-- 08-James -- [Title](repo link molab-2024-09-name/week10)
+- 08-James -- Echos of Infinite](https://github.com/DaBanBa/molab-2024-09-JamesWang/tree/main/FinalProject/The%20Echos%20of%20Infinity)
 - 09-Leo -- [Title](repo link molab-2024-09-name/week10)
 - 10-Janae --[Title](repo link molab-2024-09-name/week10)
 - 11-Vlera --[Title](repo link molab-2024-09-name/week10)
