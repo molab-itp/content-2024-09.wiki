@@ -159,7 +159,7 @@ Aspiring footballers often struggle to reach their full potential due to the abs
 - A mentor feature connects users with experienced players or trainers for advice and motivation.
 
 
-## Homepage
+## Homepage
 
 
 ![homepage](https://github.com/Asgar-Fataymamode/molab-2024-09-Asgar/blob/main/Week%2010/Images/homepage.png)
@@ -173,18 +173,18 @@ Aspiring footballers often struggle to reach their full potential due to the abs
 
 ## Dashboard
 
-## - Progress Tracker
+## Progress Tracker
 ![progress_tracker](https://github.com/Asgar-Fataymamode/molab-2024-09-Asgar/blob/main/Week%2010/Images/progress.png)
 
-## - Goals
+## Goals
 
 ![goals](https://github.com/Asgar-Fataymamode/molab-2024-09-Asgar/blob/main/Week%2010/Images/goals.png)
 
-## - Leaderboard
+## Leaderboard
 
 ![leaderboard](https://github.com/Asgar-Fataymamode/molab-2024-09-Asgar/blob/main/Week%2010/Images/leaderboard.png)
 
-## - Profile
+## Profile
 
 ![profile](https://github.com/Asgar-Fataymamode/molab-2024-09-Asgar/blob/main/Week%2010/Images/profile.png)
 
