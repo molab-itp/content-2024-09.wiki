@@ -152,18 +152,30 @@ After this instead of instead of going through each topics' reflection test I de
 # Week 6
 I realized the learning log should include homework descriptions as well and I had thought it was just about learning swift language so I was going very in detail but I have learned a lot so I don't regret it. I will update my learning log to include homework descriptions and catch up on week 6-9.
 
+
+
+
 #Week 7
 
-Coming SOON :)
+Coming Soon :)
+
+
+
 
 
 #Week 8 
 
-Coming SOON :)
+Coming Soon :)
+
+
+
 
 #Week 9 
 
 Coming Soon :)
+
+
+
 
 #Week 10
 
