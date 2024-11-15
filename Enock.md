@@ -132,4 +132,52 @@ In Week 9, I focused on enhancing the app by adding more interactive features an
 - **UI/UX Design:** Improved understanding of designing intuitive and visually appealing user interfaces.
 - **Project Planning:** Learned the importance of planning for future features and backend integration to ensure scalability.
 
+#FINAL PROJECT PROPOSAL
+# Final Project Proposal: Community Map App
+
+## Project Overview
+
+The Community Map App is a streamlined extension of the "Favorites" app, designed to enable users to create and explore community-driven maps. This app will focus on allowing users to share and discover locations of interest, such as "Best Dog Parks" or "Local Farmers Markets," with a simplified feature set to fit a 4-week development timeline.
+
+## Objectives
+
+- To provide a platform for users to create and share maps of interest.
+- To enable users to discover popular locations within their community.
+- To foster community interaction through shared mapping experiences.
+
+## Key Features
+
+### 1. Community Maps
+
+- **Create and Share Maps:** Users can create maps based on themes or interests, such as "Best Hiking Trails" or "Local Art Galleries." These maps can be shared with the community for collaborative contributions.
+- **Map Annotations:** Users can add annotations to maps, including descriptions and images, to provide more context about each location.
+
+### 2. User Profiles
+
+- **Basic User Profiles:** Users can create a profile to manage their map contributions and view their favorite locations.
+
+### 3. Simplified Social Features
+
+- **Like and Comment:** Users can like and comment on locations to engage with the community and provide feedback.
+
+## Technologies
+
+- **Swift and SwiftUI:** For building the user interface and handling user interactions.
+- **MapKit and Core Location:** For map integration and location services.
+- **Firebase:** For backend services, including Firestore for real-time database capabilities and Firebase Authentication for user management.
+
+## Expected Outcomes
+
+- A functional iOS app that allows users to create and explore community maps.
+- Basic community engagement through map sharing and social interactions.
+- A scalable platform that can be expanded with additional features in the future.
+
+## Timeline
+
+- **Week 1:** Set up the project foundation and integrate Firebase for backend services.
+- **Week 2:** Implement community map creation and sharing features.
+- **Week 3:** Develop basic user profiles and social interaction functionalities.
+- **Week 4:** Test and refine.
+
+
 
