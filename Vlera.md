@@ -155,7 +155,7 @@ I realized the learning log should include homework descriptions as well and I h
 
 
 
-#Week 7
+# Week 7
 
 Coming Soon :)
 
@@ -163,21 +163,21 @@ Coming Soon :)
 
 
 
-#Week 8 
+# Week 8 
 
 Coming Soon :)
 
 
 
 
-#Week 9 
+# Week 9 
 
 Coming Soon :)
 
 
 
 
-#Week 10
+# Week 10
 
 
 ** Final Project Proposal**
