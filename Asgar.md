@@ -105,8 +105,30 @@ Features:
 This app leverages face mesh technology to recognize and respond to various facial expressions in real-time. By identifying key expressions such as smiling, being angry, shocked, sad etc the app provides an interactive and fun experience by generating corresponding emojis on the screen. This dynamic emoji overlay feature allows users to see expressive emojis appear instantly as their facial expressions change, creating an engaging and entertaining experience.
 
 
+# Week 9 - Thinking of how to implement Firebase Backend for our Final Project
 
+### 1. User Data and Profiles
+- **Firebase Authentication** secures user accounts and enables seamless cross-device syncing.
+- **Firestore** stores user profiles, preferences, and training history for personalized recommendations.
 
+### 2. Training Logs and Progress Tracking
+- **Firestore** records daily training logs, including completed drills, reps, and notes, to power analytics and visual progress reports.
+
+### 3. Drill Library and Modules
+- The drill library and modules are stored in **Firestore**, categorized by skill type and difficulty level for easy retrieval and updates.
+
+### 4. Goals, Challenges, and Leaderboards
+- **Firestore** tracks user-defined goals, achievements, and leaderboard standings.
+- **Firebase Realtime Database** ensures leaderboards and community challenge rankings update in real time.
+
+### 5. Push Notifications and Reminders
+- **Firebase Cloud Messaging** sends personalized reminders, motivational alerts, and progress updates.
+
+### 6. Analytics and Insights
+- **Firebase Analytics** monitors user engagement, providing insights into skill usage, favorite drills, and progress trends.
+- **Firebase ML** enhances AI-driven recommendations for drills and training plans.
+
+---
 
 
 # Week 10 - Final Project Proposal: *MasterKick*
@@ -158,6 +180,12 @@ Aspiring footballers often struggle to reach their full potential due to the abs
 - Users can create training groups, join communities, and participate in team challenges.
 - A mentor feature connects users with experienced players or trainers for advice and motivation.
 
+### 11. Database and Firebase Usage
+- User Data and Profiles
+- Training Logs and Progress Tracking
+- Goals, Challenges, and Leaderboards
+- Push Notifications and Reminders
+
 
 ## Homepage
 
@@ -170,8 +198,6 @@ Aspiring footballers often struggle to reach their full potential due to the abs
 ![signup1](https://github.com/Asgar-Fataymamode/molab-2024-09-Asgar/blob/main/Week%2010/Images/signup1.png)
 
 ![signup2](https://github.com/Asgar-Fataymamode/molab-2024-09-Asgar/blob/main/Week%2010/Images/signup2.png)
-
-## Dashboard
 
 ## Progress Tracker
 ![progress_tracker](https://github.com/Asgar-Fataymamode/molab-2024-09-Asgar/blob/main/Week%2010/Images/progress.png)
