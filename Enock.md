@@ -83,3 +83,51 @@ I added a sharing feature using `ShareLink`, which lets users share the processe
  State Management
 
 I used `@State` properties to manage the app's state, such as the selected image and filter settings. This helped me understand how SwiftUI updates the UI in response to state changes.
+
+
+# Week 8: Initial Setup and Core Features
+
+### Overview
+During Week 8, I focused on setting up the foundational elements of the "Favorites" app. This involved creating the basic structure of the app using Swift and SwiftUI, and implementing core features such as map integration and location management.
+
+### Key Activities
+1. **Project Initialization:**
+   - Set up the Xcode project and configured the necessary dependencies.
+   - Initialized the `FavoritesApp` with a `MainView` and an `AppModel` to manage the app's state.
+
+2. **Map Integration:**
+   - Utilized `MapKit` to display a map view in the app.
+   - Configured the map to focus on a specific region using `MKCoordinateRegion`.
+
+3. **Location Management:**
+   - Created a `Location` struct to represent places with attributes like name, coordinates, notes, and images.
+   - Implemented methods in `AppModel` to add and remove locations from a list.
+
+### Learnings
+- **MapKit Integration:** Acquired skills in integrating maps into iOS apps and handling map-related data.
+
+# Week 9
+ Enhancements and Additional Features
+
+### Overview
+In Week 9, I focused on enhancing the app by adding more interactive features and refining the user experience. This included implementing user interactions, refining the UI, and preparing for future backend integration.
+
+### Key Activities
+1. **User Interaction:**
+   - Added gesture recognizers to the map view to allow users to interact with map annotations.
+   - Implemented tap gestures to select and display details of specific locations.
+
+2. **UI Refinements:**
+   - Improved the UI by adding navigation titles and buttons for toggling between different views.
+   - Enhanced the visual presentation of location details using SwiftUI components.
+
+3. **Preparation for Backend Integration:**
+   - Planned the integration of a backend service (e.g., Firebase) for storing and retrieving location data.
+   - Considered user authentication and real-time data updates as future enhancements.
+
+### Learnings
+- **Gesture Handling:** Developed skills in handling user gestures and interactions within SwiftUI.
+- **UI/UX Design:** Improved understanding of designing intuitive and visually appealing user interfaces.
+- **Project Planning:** Learned the importance of planning for future features and backend integration to ensure scalability.
+
+
