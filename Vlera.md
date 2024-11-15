@@ -184,7 +184,7 @@ Coming Soon :)
 
 **Sign Language to Speech App**
 Project Description
-My idea is to develop an app that uses the camera to recognize sign language gestures and then turns them into spoken words. For example, when a user signs “Hello,” the app says “Hello” out loud. This app is for people who are mute or have difficulty speaking and use sign language to communicate, so this app is intended to help them communicate with people who don’t know sign language.
+My idea is to develop an app that uses the camera to recognize sign language gestures and turn them into spoken words. For example, when a user signs “Hello,” the app says “Hello” out loud. This app is for people who are mute or have difficulty speaking and use sign language to communicate, so this app is intended to help them communicate with people who don’t know sign language.
 
 Main Features
 Gesture Detection - the app will recognize some hand gesture .. describe more
