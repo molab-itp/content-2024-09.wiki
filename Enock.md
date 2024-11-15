@@ -132,8 +132,8 @@ In Week 9, I focused on enhancing the app by adding more interactive features an
 - **UI/UX Design:** Improved understanding of designing intuitive and visually appealing user interfaces.
 - **Project Planning:** Learned the importance of planning for future features and backend integration to ensure scalability.
 
-#FINAL PROJECT PROPOSAL
-# Final Project Proposal: Community Map App
+# FINAL PROJECT PROPOSAL
+#Final Project Proposal: Community Map App
 
 ## Project Overview
 
