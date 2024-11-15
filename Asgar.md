@@ -105,3 +105,8 @@ Features:
 This app leverages face mesh technology to recognize and respond to various facial expressions in real-time. By identifying key expressions such as smiling, being angry, shocked, sad etc the app provides an interactive and fun experience by generating corresponding emojis on the screen. This dynamic emoji overlay feature allows users to see expressive emojis appear instantly as their facial expressions change, creating an engaging and entertaining experience.
 
 
+
+
+![Alt text](https://github.com/Asgar-Fataymamode/molab-2024-09-Asgar/blob/main/Week%2010/Images/goals.png)
+
+
