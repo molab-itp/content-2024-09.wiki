@@ -105,7 +105,7 @@ Features:
 This app leverages face mesh technology to recognize and respond to various facial expressions in real-time. By identifying key expressions such as smiling, being angry, shocked, sad etc the app provides an interactive and fun experience by generating corresponding emojis on the screen. This dynamic emoji overlay feature allows users to see expressive emojis appear instantly as their facial expressions change, creating an engaging and entertaining experience.
 
 
-# Week 9 - Thinking of how to implement Firebase Backend for our Final Project
+# Week 9 - Implementing Firebase Backend for Final Project
 
 1. User Data and Profiles
 - **Firebase Authentication** secures user accounts and enables seamless cross-device syncing.
