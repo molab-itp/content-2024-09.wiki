@@ -200,3 +200,9 @@ Week 11: Research and set up the app with a camera view.
 Week 12: Add gesture detection for three simple words.
 Week 13: Add speech output to say the word when the gesture is recognized.
 Week 14: Add more words, test the app, fix any issues, and prepare for the presentation.
+
+
+# Week 11
+
+
+
