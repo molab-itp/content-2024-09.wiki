@@ -158,11 +158,37 @@ Aspiring footballers often struggle to reach their full potential due to the abs
 - Users can create training groups, join communities, and participate in team challenges.
 - A mentor feature connects users with experienced players or trainers for advice and motivation.
 
+
+## Homepage
+
+
+![homepage](https://github.com/Asgar-Fataymamode/molab-2024-09-Asgar/blob/main/Week%2010/Images/homepage.png)
+
+
 ## Sign-Up Page
 
 ![signup1](https://github.com/Asgar-Fataymamode/molab-2024-09-Asgar/blob/main/Week%2010/Images/signup1.png)
 
 ![signup2](https://github.com/Asgar-Fataymamode/molab-2024-09-Asgar/blob/main/Week%2010/Images/signup2.png)
+
+## Dashboard
+
+## - Progress Tracker
+![progress_tracker](https://github.com/Asgar-Fataymamode/molab-2024-09-Asgar/blob/main/Week%2010/Images/progress.png)
+
+## - Goals
+
+![goals](https://github.com/Asgar-Fataymamode/molab-2024-09-Asgar/blob/main/Week%2010/Images/goals.png)
+
+## - Leaderboard
+
+![leaderboard](https://github.com/Asgar-Fataymamode/molab-2024-09-Asgar/blob/main/Week%2010/Images/leaderboard.png)
+
+## - Profile
+
+![profile](https://github.com/Asgar-Fataymamode/molab-2024-09-Asgar/blob/main/Week%2010/Images/profile.png)
+
+
 
 
 
