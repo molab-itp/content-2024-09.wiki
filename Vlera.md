@@ -180,5 +180,6 @@ Coming Soon :)
 #Week 10
 
 
-Project proposal
+** Final Project Proposal**
+
 
