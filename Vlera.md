@@ -204,5 +204,23 @@ Week 14: Add more words, test the app, fix any issues, and prepare for the prese
 
 # Week 11
 
+This week I started doing research and I found this resource very helpful: 
+
+These were some key points I need to keep in mind when I start executing:
+
+"While a static image represents a hand pose, videos are used to capture and represent hand actions. So to train a Hand Action Classifier, you use short videos, where each video represents hand action. These videos can be organized into folders, where each folder name represents an action class.
+
+And remember to include a Background class containing videos with action dissimilar than the action you want the classifier to recognize.
+
+As alternative representation, you can add all your example video files in a single folder.
+
+Then, you add an annotation file, using either a CSV or JSON format.
+
+Each entry in the annotation file represents the name of the video file, the associated class, the starting and ending times of the hand action.
+
+Also, in this case, remember to include a Background class.
+
+Remember, you train the model with videos of the same length, more or less. Indeed, you provide the action duration as a training parameter and then Create ML randomly samples a consecutive number of frames according to the value you provide. You can also provide video frame rate and training iterations. In addition to that, the app offers different types of data augmentation that will help the model to generalize better and increase its accuracy. In particular, Time Interpolate and Frame Drop are the two augmentations added to Hand Action Classification to provide video variation closer to real use cases."
+
 
 
