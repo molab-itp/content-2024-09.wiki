@@ -204,7 +204,19 @@ Week 14: Add more words, test the app, fix any issues, and prepare for the prese
 
 # Week 11
 
-This week I started doing research and I found this resource very helpful: 
+This week I worked on the User Interface and set up the camera view where I modified the sample code from this documentation:
+https://developer.apple.com/documentation/createml/detecting_human_actions_in_a_live_video_feed
+and so I am planning the UI to be very straightforward and intuitive since this is mainly going to be used for the purpose of communicating and so I thought it shows the live camera view directly when the app opens and I put an info button at the top to give instructions on how to use it and another button if they want to flip the camera. At the bottom there is the prediction confidence value which I am going to keep for testing purposes only and will remove afterwards. This is what I have so far for the user interface:
+
+ 
+![C0863B7D-6DFB-46DE-921A-441D79BE647A](https://github.com/user-attachments/assets/bfd561ec-d43e-4a46-b0ff-a48205d4c188)
+
+I was specifically having difficulty with body text as I was not sure how could I add some margin so that it's a bit away from the scree 
+
+I did not know how to build the UI from that environement so I learned how to do it and it was very frustrating at times but I reached a UI that I am satisfied with for now as it is intuitive I believe for users oon how to use the app so I will now focus on the rest and if I have time at the end I can upgrade this UI more. There was just one thing that I could not figure out, how to add a margin around the body text, so I will ask the professor on that.
+
+I also started doing research and I found this resource very helpful: https://developer.apple.com/videos/play/wwdc2021/10039
+
 
 These were some key points I need to keep in mind when I start executing:
 
