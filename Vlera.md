@@ -214,9 +214,20 @@ and so I am planning the UI to be very straightforward and intuitive since this 
 
 I did not know how to build the UI from that environement so I learned how to do it and it was very frustrating at times but I reached a UI that I am satisfied with for now as it is intuitive I believe for users on how to use the app so I will now focus on the rest and if I have time at the end I can upgrade this UI more. There was just one thing that I could not figure out that I want to include which is  adding a margin around the body text, so I will ask the professor on that.
 
-I also started doing research and I found this resource very helpful: https://developer.apple.com/videos/play/wwdc2021/10039
+Also I came across this issue when I ran the app:
+<img width="462" alt="Screenshot 2024-11-21 at 11 07 21 PM" src="https://github.com/user-attachments/assets/0f1344e7-d190-4b89-8a2d-d21e75473849">
 
-These were some key points I need to keep in mind when I start executing:
+and to solve it I tried deleting some of the apps I had in my phone that I had ran for class exercises and it worked after that.
+
+Also when I tried to push the changes  in the github I got this error:
+
+<img width="958" alt="Screenshot 2024-11-22 at 8 15 14 AM" src="https://github.com/user-attachments/assets/5e62d720-29ef-4a15-a88c-3d66f2a8a708">
+
+and I am planning to ask the professor on this too. 
+
+This week I also started doing research and I found this resource very helpful: https://developer.apple.com/videos/play/wwdc2021/10039
+
+These were some key points I need to keep in mind when I start executing which I am putting here for reference:
 
 "While a static image represents a hand pose, videos are used to capture and represent hand actions. So to train a Hand Action Classifier, you use short videos, where each video represents hand action. These videos can be organized into folders, where each folder name represents an action class.
 
