@@ -43,9 +43,7 @@ This week, I planned to follow the FireCards tutorial to recreate the app step-b
 [Echos of Infinity Slides](https://docs.google.com/presentation/d/1kZNuxwRXdMZS1x56guYsSt838WKXQVV-t1RbbFZTIIk/edit#slide=id.ge7646c84f0_1_2)
 
 # Week 11
-ChatGPT 4o Mini: https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence/
-
--for Text Generations Replicate: https://replicate.com/home
--for online hosting ComfyUI: https://github.com/comfyanonymous/ComfyUI
--for workflow design Flux 1 dev: https://huggingface.co/XLabs-AI/flux-dev-fp8
--for image generations
+- ChatGPT 4o Mini: https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence/ -- for Text Generations
+- Replicate: https://replicate.com/home -- for online hosting
+- ComfyUI: https://github.com/comfyanonymous/ComfyUI -- for workflow design
+- Flux 1 dev: https://huggingface.co/XLabs-AI/flux-dev-fp8 -- for image generations
