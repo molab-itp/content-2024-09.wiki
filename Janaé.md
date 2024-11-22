@@ -43,5 +43,8 @@ I was inspired to create the "Are You Hungry Right Now?" app after experiencing 
 
 I am creating a user-friendly dental health detection app with a sleek blue and white color scheme. I focus on designing a modern and intuitive interface that helps users easily identify potential dental issues and guides them toward better oral care.
 
-This app will make dental health approachable by combining smart technology with a clean, accessible design. It’s not just a tool—it’s a way to support healthier smiles and stronger habits for everyone."
+This app will make dental health approachable by combining smart technology with a clean, accessible design. It’s not just a too
+<img width="1440" alt="Screenshot 2024-11-22 at 9 12 40 AM" src="https://github.com/user-attachments/assets/27af438f-973f-4350-9b26-e307114b8cd6">
+l—it’s a way to support healthier smiles and stronger habits for everyone."
+<img width="1440" alt="Screenshot 2024-11-22 at 9 06 29 AM" src="https://github.com/user-attachments/assets/2fe7a331-62bf-49f7-8190-976d92557131">
 
