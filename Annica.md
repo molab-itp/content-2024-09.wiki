@@ -110,3 +110,15 @@ Part 2:
 https://github.com/user-attachments/assets/c021c471-2799-4d76-b01c-b0b014bdd73a
 
 The app is a social networking platform for people at concerts who would like to connect with other people around them. The connection is possible via Bluetooth, and the app has three features, 1, a home page that displays nearby devices, 2, a light editor page that displays controls to adjust the light brightness/speed/other settings of the LED light fanny pack they are wearing that is enabled via Bluetooth (so on the home page the 'nearby devices' would be the nearby fanny packs), and 3, a message portal that opens up when a user is connected to another user. I can't implement all of these pages, but I will try my best to at least implement the UI for it. The profile setup is what I am going to be focusing on for the final project. I hope that the Figma file to Swift file converter works well, but given what I've been reading on Reddit and some other developer forums, it seems as if plugins such as builder.io aren't that effective. Therefore, I think it is best that I attempt to hardcode everything for the final project. I will attempt to integrate data storage into my app to save people's data.
+
+# Week 11
+
+I will be saving my project on files stored on my computer, then uploading everything to the repo at the end. It might be better to upload it to my repo as I go,however.
+
+Progress - I've successfully converted my Figma prototype to code and edited some of the code to fix the front end. The conversion wasn't terrible but it looks like a Walmart version of what my prototype looks like, so I will need to spend the bulk of my time modifying the code.
+
+Problems (that can't be fixed with this class) - Builder.io caps the amount of prototypes I can convert at a minimum of 200 I think. So I have to be really particular about what I convert otherwise I might let the 200 attempts go to waste. Also, some of my keys broke off.
+
+Plans - Continue working on the front end for now. By next week I hope to have a workable app. Get my laptop fixed.
+
+Questions - none for now.
