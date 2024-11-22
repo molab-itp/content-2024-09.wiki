@@ -45,10 +45,10 @@ Week 9-This is a frustrating week, as all of the exercises and tutorials are out
 # Week 10
 
 ChatGPT 4o Mini: https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence/
-  - for Text Generations
+- for Text Generations
 Replicate: https://replicate.com/home
-  - for online hosting
+- for online hosting
 ComfyUI: https://github.com/comfyanonymous/ComfyUI
-  - for workflow design
+- for workflow design
 Flux 1 dev: https://huggingface.co/XLabs-AI/flux-dev-fp8
-  - for image generations
+- for image generations
