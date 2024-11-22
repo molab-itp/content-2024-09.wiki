@@ -211,12 +211,10 @@ and so I am planning the UI to be very straightforward and intuitive since this 
  
 ![C0863B7D-6DFB-46DE-921A-441D79BE647A](https://github.com/user-attachments/assets/bfd561ec-d43e-4a46-b0ff-a48205d4c188)
 
-I was specifically having difficulty with body text as I was not sure how could I add some margin so that it's a bit away from the scree 
 
-I did not know how to build the UI from that environement so I learned how to do it and it was very frustrating at times but I reached a UI that I am satisfied with for now as it is intuitive I believe for users oon how to use the app so I will now focus on the rest and if I have time at the end I can upgrade this UI more. There was just one thing that I could not figure out, how to add a margin around the body text, so I will ask the professor on that.
+I did not know how to build the UI from that environement so I learned how to do it and it was very frustrating at times but I reached a UI that I am satisfied with for now as it is intuitive I believe for users on how to use the app so I will now focus on the rest and if I have time at the end I can upgrade this UI more. There was just one thing that I could not figure out that I want to include which is  adding a margin around the body text, so I will ask the professor on that.
 
 I also started doing research and I found this resource very helpful: https://developer.apple.com/videos/play/wwdc2021/10039
-
 
 These were some key points I need to keep in mind when I start executing:
 
