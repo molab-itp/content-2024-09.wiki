@@ -1,6 +1,19 @@
 # Week 1
 
-This week I focused on learning swift fundamentals and for that I used this resource: https://docs.swift.org/swift-book/documentation/the-swift-programming-language/guidedtour that was listed under the options we could choose to learn swift fundamentals. I went through these topics “Basics”, “Basic Operations”, "Strings and Characters", "Collection Types", "Control Flow", “Variables”, and “Functions”. The programming languages I most familiar with is C++  and it was very interesting to see the differences between these two languages.
+This week I focused on learning swift fundamentals and for that I used this resource: https://docs.swift.org/swift-book/documentation/the-swift-programming-language/guidedtour that was listed under the options we could choose to learn swift fundamentals. I went through these topics “Basics”, “Basic Operations”, "Strings and Characters", "Collection Types". The programming languages I most familiar with is C++  and it was very interesting to see the differences between these two languages.
+
+For the assignment I was just trying out different ideas to practice and learn. I started by making functions to print the letters "V" and "M" for my initials with "@" symbol. And this is how it turned out:
+
+
+
+Then, I created a function to draw a diamond shape with "&" symbols by using loops to control spaces and symbols for each line. I had to figure out how to manage spaces and symbols for each line and I am happy with how it turned out:
+
+I also made a function to generate random emoji patterns by picking emojis randomly from a list:
+
+
+All these helped me understand how to use loops, functions, and randomization in Swift. 
+
+
 
 # Week 2
  
