@@ -4,29 +4,14 @@ This week I focused on learning swift fundamentals and for that I used this reso
 
 For the assignment "create a playground that produces text art, demonstrate use of variables, for-loops, and functions"
 
-
-
 I started by trying out different ideas to practice and learn. I first made a function to print the letters "V" and "M" for my initials with "@" symbol. And this is how it turned out:
-
-
-
-<img width="153" alt="Screenshot 2024-11-28 at 1 32 05 PM" src="https://github.com/user-attachments/assets/6d6a8fb8-66f5-4cc9-8f55-0ee3829d47af">
-
-
-
 
 Then, I created a function to draw a diamond shape with "&" symbols by using loops to control spaces and symbols for each line. I had to figure out how to manage spaces and symbols for each line and I am happy with how it turned out:
 
-
-
-<img width="155" alt="Screenshot 2024-11-28 at 1 33 04 PM" src="https://github.com/user-attachments/assets/846bd8fd-3a7b-4d52-8efb-9605c74ef8c3">
-
-
-
 I also made a function to generate random emoji patterns by picking emojis randomly from a list.
 
-
 All these helped me understand how to use loops, functions, variables and randomization in Swift. 
+
 <img width="150" alt="Screenshot 2024-11-28 at 1 34 35 PM" src="https://github.com/user-attachments/assets/f9cc471e-a06b-421b-af14-c2c7db40d14b">
 
 
