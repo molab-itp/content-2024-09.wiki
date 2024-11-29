@@ -36,6 +36,11 @@ Both parts were fun and rewarding. I enjoyed seeing the results come to life and
 
 # Week 3 
 
+For this week's homework, I created a single-view SwiftUI app with a moon and stars. The app generates a scene with a moon that changes color when I press a button and stars that are randomized in size, position, and rotation. I used a star emoji for the stars, which worked really well with the overall design. At first, I tried using custom-shaped stars, but it didn’t turn out well. Switching to the star emoji made things much simpler, and I was able to focus more on getting the randomization and layout right. I also forgot to include import SwiftUI at the start, which caused some confusion, but I fixed it and realized it was a simple oversight.
+
+I learned how to use arrays to store options for colors and how to use random numbers to make the stars look unique every time. I also worked with modifiers like offset to position elements and rotationEffect to rotate the stars. I was happy to see everything come together and work smoothly in the end.
+
+
 I am still learning from the "hacking with swift" and this week I was taking the tests. Here is my progress in more detail for each concept: 
 
 <img width="1098" alt="Screenshot 2024-10-18 at 12 06 25 PM" src="https://github.com/user-attachments/assets/0d07f488-5dc0-4e69-a259-950d9327a3eb">
