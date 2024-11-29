@@ -44,24 +44,7 @@ I also missed adding import SwiftUI at first, which caused errors, but I fixed i
 
 
 
-
-I am still learning from the "hacking with swift" and this week I was taking the tests. Here is my progress in more detail for each concept: 
-
-<img width="1098" alt="Screenshot 2024-10-18 at 12 06 25 PM" src="https://github.com/user-attachments/assets/0d07f488-5dc0-4e69-a259-950d9327a3eb">
-
-
-<img width="516" alt="2" src="https://github.com/user-attachments/assets/274e0d12-7f3e-421a-9557-dc89b4986a80">
-
-
-<img width="479" alt="3" src="https://github.com/user-attachments/assets/d442dfeb-ee6f-48b7-9133-d43ed3b767f3">
-
-
-<img width="748" alt="4" src="https://github.com/user-attachments/assets/6ffb205f-1fe1-42ee-87e2-6a57c0e23ed8">
-
-
-For that one question I had wrong, I had not noticed the brackets were not the correct ones.
-
-
+I am still learning from the "hacking with swift" and this week I was taking the tests. 
 
 Also, when I wanted to push this week's homework I came across this error:
 <img width="957" alt="githubPushError" src="https://github.com/user-attachments/assets/eaa363fc-6335-406d-81ec-4f67db0a8574">
