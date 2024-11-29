@@ -1,6 +1,6 @@
 # Week 1
 
-This week I focused on learning swift fundamentals and for that I used this resource: https://docs.swift.org/swift-book/documentation/the-swift-programming-language/guidedtour that was listed under the options we could choose to learn swift fundamentals. I went through these topics “Basic Operations”, "Strings and Characters", "Collection Types", Arrays, and "Functions". The programming languages I most familiar with is C++  and it was very interesting to see the differences between these two languages.
+This week I focused on learning swift fundamentals and for that I used this resource: https://docs.swift.org/swift-book/documentation/the-swift-programming-language/guidedtour that was listed under the options we could choose to learn swift fundamentals. I went through these topics “Basics”, “Basic Operations”, "Strings and Characters", "Collection Types" and "Functions". The programming languages I most familiar with is C++  and it was very interesting to see the differences between these two languages.
 
 For the assignment "create a playground that produces text art, demonstrate use of variables, for-loops, and functions"
 
@@ -15,10 +15,24 @@ All these helped me understand how to use loops, functions, variables and random
 
 # Week 2
  
-This week I wanted to change the resource for learning because I felt like it was not very interactive and there were some concepts I did not understand very well.  So I was looking for another resource that would be more interactive than the swift fundamentals documentation like something where I would be able to build projects so that I get to try myself and not just read about it. I found the resource Hacking with Swift - https://www.hackingwithswift.com/review#start very helpful for that. After every topic there is a quiz to test my comprehension of the concepts explained and then after a few topics there are checkpoints like there is some coding challenges for us to solve and projects to build. So I started learning the concepts with this resource from scratch.
+This week I wanted to change the resource for learning because I felt like it was not very interactive and there were some concepts I did not understand very well.  So I was looking for another resource that would be more interactive than the swift fundamentals documentation like something where I would be able to build projects so that I get to try myself and not just read about it. I found the resource Hacking with Swift - https://www.hackingwithswift.com/review#start very helpful for that. After every topic there is a quiz to test my comprehension of the concepts explained and then after a few topics there are checkpoints like there is some coding challenges for us to solve and projects to build. So I started learning the concepts with this resource.
 
 In order to be able to update the Xcode to version 16 I had to update my MacOS version and I had very little storage left so it took me some time to free up some space and do this updates and set up but now I can focus solely on learning swift fundamentals and making projects. 
 
+
+Homework:
+
+hw1:
+ "create an Xcode playground that creates an image using ascii text based on the techniques demonstrated in [02-Ascii-Play](https://github.com/molab-itp/02-Ascii-Play)
+
+hw2:
+OR: create an Xcode playground that makes an 1024x1024 image based on the techniques demonstrated in [01-UIRender-playground](https://github.com/molab-itp/01-UIRender-playground)"
+
+In the first homework, I created an Xcode Playground to display ASCII art based on the techniques shown in class. I used the same source provided by the professor (asciiart.website) to select three unique art pieces: a moon, a spaceship (Spaceship Earth), and an abstract starry pattern. I saved these as .txt files, added them to the project, and used Swift to load and print them. I learned how to load resource files using Bundle.main, read their content with String(contentsOfFile:), and display the results in the console.
+
+I wanted to practice more so I did the second option too, I created a 1024x1024 image in another Xcode Playground using UIGraphicsImageRenderer. The image had a light gray background, two blue circles near the top (resembling eyes), a green rectangle in the center (a horizontal bar), and a black border around the canvas. I also learned to save the generated image as a PNG file to the local system using FileManager. Working with the coordinate system and positioning shapes took a bit of practice but became clearer as I progressed.
+
+Both parts were fun and rewarding. I enjoyed seeing the results come to life and feel more confident about working with files and graphics in Swift.
 
 # Week 3 
 
