@@ -34,11 +34,17 @@ I wanted to practice more so I did the second option too, I created a 1024x1024 
 
 Both parts were fun and rewarding. I enjoyed seeing the results come to life and feel more confident about working with files and graphics in Swift.
 
-# Week 3 
+# Week 3
 
-For this week's homework, I created a single-view SwiftUI app with a moon and stars. The app generates a scene with a moon that changes color when I press a button and stars that are randomized in size, position, and rotation. I used a star emoji for the stars, which worked really well with the overall design. At first, I tried using custom-shaped stars, but it didn’t turn out well. Switching to the star emoji made things much simpler, and I was able to focus more on getting the randomization and layout right. I also forgot to include import SwiftUI at the start, which caused some confusion, but I fixed it and realized it was a simple oversight.
+For this week's homework, I created a single-view SwiftUI app with a moon and stars. The app generates a scene with a moon that changes color when I press a button and stars that are randomized in size, position, and rotation.
 
-I learned how to use arrays to store options for colors and how to use random numbers to make the stars look unique every time. I also worked with modifiers like offset to position elements and rotationEffect to rotate the stars. I was happy to see everything come together and work smoothly in the end.
+To make the moon, I used two overlapping circles. The first circle is the main body of the moon, filled with a color that changes based on the @State variable currentMoonColor. The second circle is smaller and slightly offset to the side, giving the moon a crescent look. I used the .fill modifier to apply colors and .offset to shift the position of the smaller circle. Through this I learned how to combine simple shapes and modifiers to create something more complex. I was happy with how the moon turned out because it looks unique and fits the scene well.
+
+For the stars, at first tried making custom-shaped stars using the Shape protocol, but it didn’t look nice. So I thought of using the star emoji instead. Switching to the star emoji allowed me to focus on randomizing the stars’ size, position, and rotation. 
+
+I also missed adding import SwiftUI at first, which caused errors, but I fixed it quickly. I learned how to use arrays to store color options and random numbers to make the stars and scene look unique each time. I worked with modifiers like offset to position elements and rotationEffect to rotate the stars. Seeing everything come together was satisfying, and I feel more confident working with SwiftUI now.
+
+
 
 
 I am still learning from the "hacking with swift" and this week I was taking the tests. Here is my progress in more detail for each concept: 
