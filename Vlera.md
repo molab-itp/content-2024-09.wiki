@@ -51,12 +51,6 @@ I am still learning from the "hacking with swift" and this week I was taking the
 Here I thought since it's saying <10 it would not enter the loop and meet the condition of equal but then I realized that it increments inside before the condition so when it's 8 it enters the loop since it's less than 10 but then it gets incremented by 2 so that's why it meets the condition of ==10 and it works. 
 
 
-Also, when I wanted to push this week's homework I came across this error:
-<img width="957" alt="githubPushError" src="https://github.com/user-attachments/assets/eaa363fc-6335-406d-81ec-4f67db0a8574">
-
-I learned from the professor that the way to fix is to go to the folder (Github repo - Reveal in Finder) do list view and press: command shift period and delete the git hidden file that was created. 
-I also learned that the reason this error appeared was because when a new project is created I should make sure to unselect Github repository.  Also when creating a new project I learned that there is no need to create tests so I should unselect that too because it's unnecessary code. 
-
 
 # Week 4 
 
@@ -76,6 +70,11 @@ print(Set(checkpoint2Array).count)
 
 I was not sure how to do the last one but then I reminded that I could use the Set properties. I don't know if this was the correct way to do this challenge but it did what was required so hopefully it's good!
 
+Also, when I wanted to push this week's homework I came across this error:
+<img width="957" alt="githubPushError" src="https://github.com/user-attachments/assets/eaa363fc-6335-406d-81ec-4f67db0a8574">
+
+I learned from the professor that the way to fix is to go to the folder (Github repo - Reveal in Finder) do list view and press: command shift period and delete the git hidden file that was created. 
+I also learned that the reason this error appeared was because when a new project is created I should make sure to unselect Github repository.  Also when creating a new project I learned that there is no need to create tests so I should unselect that too because it's unnecessary code. 
 
 
 
