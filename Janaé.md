@@ -53,6 +53,15 @@ In section 6 of Linked In Learning, I learned about the differences between clas
 
 # Week 8
 
+<img width="1440" alt="Screenshot 2024-11-30 at 3 52 55 PM" src="https://github.com/user-attachments/assets/30066b8c-07bf-4121-9512-b4d52731b804">
+
+<img width="1440" alt="Screenshot 2024-11-30 at 3 52 50 PM" src="https://github.com/user-attachments/assets/8b73e341-fe40-49a4-bf7d-74054ac1ebf1">
+
+This app lets you edit and enhance videos easily right on your phone. I can pick a video from my library, apply cool filters like sepia, grayscale, or a custom "cool" filter with a blue tint, and preview the changes in real-time. Once your happy with the result, I can save the edited video directly to my photo library. It’s simple to use, and I can navigate through steps like importing, editing, and saving seamlessly, making it perfect for quick video tweaks or creative editing projects.
+
+
+
+
 # Week 9
 
 #  Final Project Proposal
