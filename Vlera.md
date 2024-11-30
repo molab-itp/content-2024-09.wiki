@@ -59,12 +59,6 @@ I also learned that the reason this error appeared was because when a new projec
 This week I continued learning from "hacking with swift" and for each topic I took the review tests to reflect on what I have learned for the topics: constants, sets, type annotations, enumarations, combining conditions, for loops
 
 
-<img width="762" alt="10a" src="https://github.com/user-attachments/assets/f070b3c3-9eff-42d9-82d6-df49e6b4c77c">
-
-Here I did not carefully look at the boundaries.
-
-
-
 
 I also did this checkpoint 2 challenge "create an array of strings, then write some code that prints the number of items in the array and also the number of unique items in the array."
 here is my code for it:
