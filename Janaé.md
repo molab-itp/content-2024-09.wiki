@@ -59,6 +59,10 @@ In section 6 of Linked In Learning, I learned about the differences between clas
 
 This app lets you edit and enhance videos easily right on your phone. I can pick a video from my library, apply cool filters like sepia, grayscale, or a custom "cool" filter with a blue tint, and preview the changes in real-time. Once your happy with the result, I can save the edited video directly to my photo library. It’s simple to use, and I can navigate through steps like importing, editing, and saving seamlessly, making it perfect for quick video tweaks or creative editing projects.
 
+## Problem 
+ 
+I wanted to create a different  app with a live filter but it did not work out so I created this one. 
+
 
 
 
