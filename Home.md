@@ -84,7 +84,7 @@ Welcome to the content-2024-09 wiki!
 - 07-Keya -- [Fun with Filters](https://github.com/keys19/molab-2024-09-keya/tree/main/week08)
 - 08-James -- [MoreCustomizationFilter](https://github.com/DaBanBa/molab-2024-09-JamesWang)
 - 09-Leo -- [ANIMAL_VISION](https://github.com/ImPrankster/molab-2024-09-Leo/tree/main/week08/Animal%20Vision)
-- 10-Janae --[CollagePicker](https://github.com/JanaeSylOli/MoLab02024-09-Janae/tree/main/Week07)
+- 10-Janae --[Title](repo link molab-2024-09-name/week08)
 - 11-Vlera --[Title](repo link molab-2024-09-name/week08)
 
 ## Week 07 Homework
@@ -104,7 +104,7 @@ Welcome to the content-2024-09 wiki!
 - 07-Keya -- [Are you calm enough to meditate?](https://github.com/keys19/molab-2024-09-keya/tree/main/week07)
 - 08-James -- [ImageMod](https://github.com/DaBanBa/molab-2024-09-JamesWang/tree/main/Week7/ImageMod)
 - 09-Leo -- [TIME_MACHINE](https://github.com/ImPrankster/molab-2024-09-Leo/tree/main/week07)
-- 10-Janae --[Title](repo link molab-2024-09-name/week07)
+- 10-Janae --[CollagePicker](https://github.com/JanaeSylOli/MoLab02024-09-Janae/tree/main/Week07)
 - 11-Vlera --[Title](repo link molab-2024-09-name/week07)
 
 ## Week 06 Homework
