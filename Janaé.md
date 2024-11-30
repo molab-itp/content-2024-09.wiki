@@ -53,7 +53,7 @@ In section 6 of Linked In Learning, I learned about the differences between clas
 
 # Week 8
 
-# week 9
+# Week 9
 
 #  Final Project Proposal
 
