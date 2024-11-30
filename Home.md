@@ -124,7 +124,7 @@ Welcome to the content-2024-09 wiki!
 - 07-Keya -- [Your Mindful Minutes](https://github.com/keys19/molab-2024-09-keya/tree/main/week6new/week06)
 - 08-James -- [WordGuesser2.0](https://github.com/DaBanBa/molab-2024-09-JamesWang/tree/main/Week6/MusicMaker)
 - 09-Leo -- [COOL_TODO_APP_V2](https://github.com/ImPrankster/molab-2024-09-Leo)
-- 10-Janae --[Title](repo link molab-2024-09-name/week06)
+- 10-Janae --[Birthday Planner](https://github.com/JanaeSylOli/MoLab02024-09-Janae/tree/main/Week06/Week06/Week06-BirthdayPlanner-Final)
 - 11-Vlera --[Title](repo link molab-2024-09-name/week06)
 
 ## Week 05 Homework
