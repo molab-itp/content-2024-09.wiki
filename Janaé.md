@@ -38,13 +38,17 @@ I was inspired to create the "Are You Hungry Right Now?" app after experiencing 
 <img width="266" alt="Screenshot 2024-10-30 at 9 51 25 PM" src="https://github.com/user-attachments/assets/1055fc23-de7c-4fc7-9457-013740e4bc8c">
 
 # Week 6
+<img width="1440" alt="Screenshot 2024-11-30 at 1 17 43 AM" src="https://github.com/user-attachments/assets/c86e601a-b8df-4548-8ba8-f1f46b535902">
+
+I've created a Birthday Generator Project with an API. I want to use this app for my final.
+
+In section 6 of Linked In Learning, I learned about the differences between classes and structs in Swift. Classes are reference types, so changes to one instance affect all references, while structs are value types, creating independent copies. I explored how to define and use both, including their properties, methods, and access levels like private or public. I also learned about inheritance with classes, and optional chaining for safer code, and applied these concepts by building an inventory system. This helped me understand how to organize and manage data effectively in Swift.
+
+# Week 7 
+
+
 
 #  Final Project Proposal
 
-I am creating a user-friendly dental health detection app with a sleek blue and white color scheme. I focus on designing a modern and intuitive interface that helps users easily identify potential dental issues and guides them toward better oral care.
-
-This app will make dental health approachable by combining smart technology with a clean, accessible design. It’s not just a too
-<img width="1440" alt="Screenshot 2024-11-22 at 9 12 40 AM" src="https://github.com/user-attachments/assets/27af438f-973f-4350-9b26-e307114b8cd6">
-l—it’s a way to support healthier smiles and stronger habits for everyone."
-<img width="1440" alt="Screenshot 2024-11-22 at 9 06 29 AM" src="https://github.com/user-attachments/assets/2fe7a331-62bf-49f7-8190-976d92557131">
+Birthday Planner is an app that helps you plan your birthday when unsure what to do. You just tell it where you are, and what kind of activities you're interested in, and it generates ideas for your day—like local events, fun activities, or even just a great restaurant. It also checks the weather for you so you can decide between indoor or outdoor plans. Plus, you can save your favorite ideas if you’re planning. It’s perfect for anyone who doesn’t want to stress about planning and just wants simple, fun suggestions for their birthday.
 
