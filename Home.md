@@ -84,7 +84,7 @@ Welcome to the content-2024-09 wiki!
 - 07-Keya -- [Fun with Filters](https://github.com/keys19/molab-2024-09-keya/tree/main/week08)
 - 08-James -- [MoreCustomizationFilter](https://github.com/DaBanBa/molab-2024-09-JamesWang)
 - 09-Leo -- [ANIMAL_VISION](https://github.com/ImPrankster/molab-2024-09-Leo/tree/main/week08/Animal%20Vision)
-- 10-Janae --[Title](repo link molab-2024-09-name/week08)
+- 10-Janae --[Video Manipulator](https://github.com/JanaeSylOli/MoLab02024-09-Janae/tree/main/Week08/Week08-Video)
 - 11-Vlera --[Title](repo link molab-2024-09-name/week08)
 
 ## Week 07 Homework
