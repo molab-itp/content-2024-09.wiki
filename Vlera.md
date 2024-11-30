@@ -53,7 +53,7 @@ Here I thought since it's saying <10 it would not enter the loop and meet the co
 
 
 # Week 4 
-
+https://developer.apple.com/documentation/swiftui/
 
 This week I continued learning from "hacking with swift" and for each topic I took the review tests to reflect on what I have learned for the topics: constants, sets, type annotations, enumarations, combining conditions, for loops
 
