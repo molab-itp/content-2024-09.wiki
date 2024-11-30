@@ -51,6 +51,9 @@ In section 6 of Linked In Learning, I learned about the differences between clas
 
  In this section, I learned about Swift enumerations (enums). Enums let me group related values together, making my code more organized and readable. I practiced creating a simple enum called GameState to represent different stages of a game. I also learned how to use enums in switch statements to handle each value separately, and I explored the @unknown keyword, which helps catch any new enum cases that might be added later. Overall, enums are great for managing sets of related options or states in a clear way.
 
+# Week 8
+
+# week 9
 
 #  Final Project Proposal
 
