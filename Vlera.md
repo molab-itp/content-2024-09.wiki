@@ -129,7 +129,7 @@ This week I worked on the video manipulation homework and practiced diffrent exr
 * Sketch - a black and white hand-drawn effect.
 * Vignette - darkened edges and a cinematic style.
 
-I learned how to use Core Image filters like CISepiaTone, CIPixellate, CIEdgeWork, and CIVignette. For the drawing filter, I combined CIEdgeWork and CIPhotoEffectMono to create a black and white sketch effect. I also adjusted parameters like intensity and radius for the vignette and sepia filters to make them look better. I practiced using @Binding and @StateObject to manage the state of the filters in the UI and connect it to the logic in the ContentViewModel. I initially overcomplicated the implementation, which broke the app. After reworking my approach, the filters started working well. I am very happy with how the sketch turned out! 
+I learned how to use Core Image filters like CISepiaTone, CIPixellate, CIEdgeWork, and CIVignette. For the drawing filter, I combined CIEdgeWork and CIPhotoEffectMono to create a black and white sketch effect. I also adjusted parameters like intensity and radius for the vignette and sepia filters to make them look better. I practiced using @Binding and @StateObject to manage the state of the filters in the UI and connect it to the logic in the ContentViewModel. I initially overcomplicated the implementation, which broke the app. After reworking my approach, the filters started working well. 
 
 
 # Week 9 
