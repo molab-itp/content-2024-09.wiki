@@ -122,9 +122,14 @@ Coming Soon :)
 
 # Week 8 
 
-Coming Soon :)
+This week I worked on the video manipulation homework and practiced diffrent exrtensions of the app that was pressentend in class "Filter the World". The project had a working setup for the live camera feed and a set of filters (like Mono, Comic, etc.). I carefully went through the code to see how the filters were applied and how the UI controlled them. Then I started modifying the code and added four new filters:
 
+* Sepia - vintage look.
+* Pixellate - a pixelated effect.
+* Sketch - a black and white hand-drawn effect.
+* Vignette - darkened edges and a cinematic style.
 
+I learned how to use Core Image filters like CISepiaTone, CIPixellate, CIEdgeWork, and CIVignette. For the drawing filter, I combined CIEdgeWork and CIPhotoEffectMono to create a black and white sketch effect. I also adjusted parameters like intensity and radius for the vignette and sepia filters to make them look better. I practiced using @Binding and @StateObject to manage the state of the filters in the UI and connect it to the logic in the ContentViewModel. I initially overcomplicated the implementation, which broke the app. After reworking my approach, the filters started working well. I am very happy with how the sketch turned out! 
 
 
 # Week 9 
