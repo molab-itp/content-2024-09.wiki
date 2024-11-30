@@ -45,7 +45,11 @@ I've created a Birthday Generator Project with an API. I want to use this app fo
 In section 6 of Linked In Learning, I learned about the differences between classes and structs in Swift. Classes are reference types, so changes to one instance affect all references, while structs are value types, creating independent copies. I explored how to define and use both, including their properties, methods, and access levels like private or public. I also learned about inheritance with classes, and optional chaining for safer code, and applied these concepts by building an inventory system. This helped me understand how to organize and manage data effectively in Swift.
 
 # Week 7 
+<img width="1440" alt="Screenshot 2024-11-30 at 2 09 02 AM" src="https://github.com/user-attachments/assets/0acab280-d1d1-42a2-8bcd-714e08fa4dc7">
 
+ I created a Photo Collage Maker app that lets me select multiple photos from my library and arrange them into a simple collage. First, I can choose up to six images using the photo picker, and then I can add captions to each photo directly in the app. Once I’ve selected the images and added captions, I can generate a collage, which arranges the photos into a neat grid layout with captions displayed below each image.
+
+ In this section, I learned about Swift enumerations (enums). Enums let me group related values together, making my code more organized and readable. I practiced creating a simple enum called GameState to represent different stages of a game. I also learned how to use enums in switch statements to handle each value separately, and I explored the @unknown keyword, which helps catch any new enum cases that might be added later. Overall, enums are great for managing sets of related options or states in a clear way.
 
 
 #  Final Project Proposal
