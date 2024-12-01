@@ -59,9 +59,21 @@ Here I thought since it's saying <10 it would not enter the loop and meet the co
 
 
 # Week 4 
+
+This week, I created a Sleep Scheduler app with two pages. The first page lets the user choose a wake-up time and see the sleep duration calculated from the current time. The second page shows a countdown timer for the set sleep duration.
+
+The app calculates sleep duration in real time as the user adjusts the wake-up time with a time picker. I also added a button to "Set This Sleep Duration." When the button is clicked, it locks the duration and starts the countdown on the second page. The button’s label changes to "Update Sleep Duration" if the user wants to modify the time later. A message saying "Duration was set!" appears as confirmation.
+
+The second page shows the countdown for the set sleep duration. The countdown starts as soon as the duration is set and remains unaffected by further adjustments to the wake-up time unless the user updates it by clicking the button again.
+
+I referred to Hacking with Swift for examples on working with Timer in SwiftUI and how to handle navigation between pages. These resources were very helpful. One challenge I faced was ensuring the countdown on the second page didn’t change when the wake-up time was adjusted on the first page. I solved this by storing the set sleep duration in a separate variable, so the countdown updates only when the user clicks the button.
+
+I learned how to use a DatePicker for time selection and calculate the difference between the current time and the selected time. I used Timer to update the current time live and show how the sleep duration changes dynamically. I also learned how to make state changes, like updating the button label and showing a confirmation message, to improve the app’s usability.
+
+
 https://developer.apple.com/documentation/swiftui/
 
-This week I continued learning from "hacking with swift" and for each topic I took the review tests to reflect on what I have learned for the topics: constants, sets, type annotations, enumarations, combining conditions, for loops
+I continued learning from "hacking with swift" and for each topic I took the review tests to reflect on what I have learned for the topics: constants, sets, type annotations, enumarations, combining conditions, for loops
 
 
 
