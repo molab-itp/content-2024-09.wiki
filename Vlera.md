@@ -64,7 +64,7 @@ This week, I created a Sleep Scheduler app with two pages. The first page lets t
 
 The app calculates sleep duration in real time as the user adjusts the wake-up time with a time picker. I also added a button to "Set This Sleep Duration." When the button is clicked, it locks the duration and starts the countdown on the second page. The button’s label changes to "Update Sleep Duration" if the user wants to modify the time later. A message saying "Duration was set!" appears as confirmation.
 
-The second page shows the countdown for the set sleep duration. The countdown starts as soon as the duration is set and remains unaffected by further adjustments to the wake-up time unless the user updates it by clicking the button again.
+The second page shows the countdown for the set sleep duration. The countdown starts as soon as the duration is set and remains unaffected by unless the user updates it by clicking the update button.
 
 I referred to Hacking with Swift for examples on working with Timer in SwiftUI and how to handle navigation between pages. These resources were very helpful. One challenge I faced was ensuring the countdown on the second page didn’t change when the wake-up time was adjusted on the first page. I solved this by storing the set sleep duration in a separate variable, so the countdown updates only when the user clicks the button.
 
