@@ -2,6 +2,7 @@
 
 I started learning swift fundamentals and for that I used this resource: https://docs.swift.org/swift-book/documentation/the-swift-programming-language/guidedtour that was listed under the options we could choose to learn swift fundamentals. I went through these topics “Basics”, “Basic Operations”, "Strings and Characters", "Collection Types" and "Functions". The programming languages I most familiar with is C++  and it was very interesting to see the differences between these two languages.
 
+## Homework
 For the homework "create a playground that produces text art, demonstrate use of variables, for-loops, and functions"
 
 I started by trying out different ideas to practice and learn. I first made a function to print the letters "V" and "M" for my initials with "@" symbol. 
@@ -19,8 +20,18 @@ This week I wanted to change the resource for learning because I felt like it wa
 
 In order to be able to update the Xcode to version 16 I had to update my MacOS version and I had very little storage left so it took me some time to free up some space and do this updates and set up but now I can focus solely on learning and making projects. 
 
+I did this checkpoint 2 challenge "create an array of strings, then write some code that prints the number of items in the array and also the number of unique items in the array."
+here is my code for it:
 
-Homework:
+var checkpoint2Array = ["ex 1", "ex 2", "ex 3", "ex 4", "ex 4"]
+
+print(checkpoint2Array.count)
+
+print(Set(checkpoint2Array).count)
+
+I was not sure how to do the last one but then I reminded that I could use the Set properties. I don't know if this was the correct way to do this challenge but it did what was required so hopefully it's good!
+
+## Homework:
 
 hw1:
  "create an Xcode playground that creates an image using ascii text based on the techniques demonstrated in [02-Ascii-Play](https://github.com/molab-itp/02-Ascii-Play)
@@ -49,16 +60,6 @@ I also missed adding import SwiftUI at first, which caused errors, but I fixed i
 I alsocontinued learning from "hacking with swift" and for each topic I took the review tests to reflect on what I have learned for the topics: constants, sets, type annotations, enumarations, combining conditions, for loops
 
 
-I did this checkpoint 2 challenge "create an array of strings, then write some code that prints the number of items in the array and also the number of unique items in the array."
-here is my code for it:
-
-var checkpoint2Array = ["ex 1", "ex 2", "ex 3", "ex 4", "ex 4"]
-
-print(checkpoint2Array.count)
-
-print(Set(checkpoint2Array).count)
-
-I was not sure how to do the last one but then I reminded that I could use the Set properties. I don't know if this was the correct way to do this challenge but it did what was required so hopefully it's good!
 
 <img width="727" alt="Screenshot 2024-10-28 at 4 16 30 PM" src="https://github.com/user-attachments/assets/0df3e7ac-eef9-475b-8e16-8d76522b48a2"> 
 
