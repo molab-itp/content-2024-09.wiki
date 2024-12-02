@@ -3,7 +3,7 @@
 I started learning swift fundamentals and for that I used this resource: https://docs.swift.org/swift-book/documentation/the-swift-programming-language/guidedtour that was listed under the options we could choose to learn swift fundamentals. I went through these topics “Basics”, “Basic Operations”, "Strings and Characters", "Collection Types" and "Functions". The programming languages I most familiar with is C++  and it was very interesting to see the differences between these two languages.
 
 ## Homework
-For the homework "create a playground that produces text art, demonstrate use of variables, for-loops, and functions"
+For the ## homework "create a playground that produces text art, demonstrate use of variables, for-loops, and functions"
 
 I started by trying out different ideas to practice and learn. I first made a function to print the letters "V" and "M" for my initials with "@" symbol. 
 
