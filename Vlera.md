@@ -44,13 +44,25 @@ I also missed adding import SwiftUI at first, which caused errors, but I fixed i
 
 
 
-I am still learning from the "hacking with swift" and this week I was taking the tests.
+
+
+I alsocontinued learning from "hacking with swift" and for each topic I took the review tests to reflect on what I have learned for the topics: constants, sets, type annotations, enumarations, combining conditions, for loops
+
+
+I did this checkpoint 2 challenge "create an array of strings, then write some code that prints the number of items in the array and also the number of unique items in the array."
+here is my code for it:
+
+var checkpoint2Array = ["ex 1", "ex 2", "ex 3", "ex 4", "ex 4"]
+
+print(checkpoint2Array.count)
+
+print(Set(checkpoint2Array).count)
+
+I was not sure how to do the last one but then I reminded that I could use the Set properties. I don't know if this was the correct way to do this challenge but it did what was required so hopefully it's good!
 
 <img width="727" alt="Screenshot 2024-10-28 at 4 16 30 PM" src="https://github.com/user-attachments/assets/0df3e7ac-eef9-475b-8e16-8d76522b48a2"> 
 
 Here I was not sure whether that was invalid syntax or not but I learned now! :)
-
-
 
 <img width="716" alt="Screenshot 2024-10-28 at 4 21 08 PM" src="https://github.com/user-attachments/assets/a6d39ac6-8838-494a-9d96-cb8dce66d087">
 
@@ -71,22 +83,7 @@ I referred to Hacking with Swift for examples on working with Timer in SwiftUI a
 I learned how to use a DatePicker for time selection and calculate the difference between the current time and the selected time. I used Timer to update the current time live and show how the sleep duration changes dynamically. I also learned how to make state changes, like updating the button label and showing a confirmation message, to improve the app’s usability.
 
 
-https://developer.apple.com/documentation/swiftui/
 
-I continued learning from "hacking with swift" and for each topic I took the review tests to reflect on what I have learned for the topics: constants, sets, type annotations, enumarations, combining conditions, for loops
-
-
-
-I also did this checkpoint 2 challenge "create an array of strings, then write some code that prints the number of items in the array and also the number of unique items in the array."
-here is my code for it:
-
-var checkpoint2Array = ["ex 1", "ex 2", "ex 3", "ex 4", "ex 4"]
-
-print(checkpoint2Array.count)
-
-print(Set(checkpoint2Array).count)
-
-I was not sure how to do the last one but then I reminded that I could use the Set properties. I don't know if this was the correct way to do this challenge but it did what was required so hopefully it's good!
 
 Also, when I wanted to push this week's homework I came across this error:
 <img width="957" alt="githubPushError" src="https://github.com/user-attachments/assets/eaa363fc-6335-406d-81ec-4f67db0a8574">
@@ -96,8 +93,6 @@ I also learned that the reason this error appeared was because when a new projec
 
 
 
-
-# Week 5
 
 I continued learning from "hacking with swift" watching the videos and went through the review tests and I also did checkpoint 3.
 
@@ -115,6 +110,15 @@ My solution:
 
 
 <img width="844" alt="Screenshot 2024-10-30 at 3 33 10 PM" src="https://github.com/user-attachments/assets/7841f89f-edb8-4899-ae33-0b73f3ad2700">
+
+
+
+# Week 5
+This week, I updated my Sleep Scheduler app to save the sleep duration and countdown timer even after the app is closed and reopened. I used @AppStorage to store the wake-up time and countdown start time. This makes sure the countdown doesn’t reset when I close the app. If there’s still time left on the countdown when I reopen, I can see the “View Sleep Duration Countdown” link and go check the remaining time.
+
+At first, I wasn’t sure how to save the countdown data or check if the countdown was still running when I reopened the app. It took some trial and error to make the countdown pick up from where it left off.
+
+Through updating this app, I learned how to use @AppStorage to save data when I close the app and how to work with dates and time to calculate the remaining time for the countdown. I also learned how to show or hide a button depending on whether the countdown is running or not.
 
 After this instead of instead of going through each topics' reflection test I decided to do from now on chapter reflection tests and focus more on building the projects. I went through closures, passing functions into functions, structs, classes, inheritance, and closures.
 
