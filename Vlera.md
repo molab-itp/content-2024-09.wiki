@@ -121,7 +121,7 @@ At first, I wasn’t sure how to save the countdown data or check if the countdo
 
 Through updating this app, I learned how to use @AppStorage to save data when I close the app and how to work with dates and time to calculate the remaining time for the countdown. I also learned how to show or hide a button depending on whether the countdown is running or not.
 
-After this instead of instead of going through each topics' reflection test I decided to do from now on chapter reflection tests and focus more on building the projects. I went through closures, passing functions into functions, structs, classes, inheritance, and closures.
+For the swift fundamentals I had left these topics: closures, passing functions into functions, structs, classes, inheritance, so I went through them and now I am focusing on learning through building projects.
 
 # Week 6
 I realized the learning log should include homework descriptions as well and I had thought it was just about learning swift language so I was going very in detail but I have learned a lot so I don't regret it. I will update my learning log to include homework descriptions and catch up on week 6-9 assignments.
