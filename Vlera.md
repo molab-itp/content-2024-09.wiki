@@ -124,7 +124,7 @@ Through updating this app, I learned how to use @AppStorage to save data when I 
 For the swift fundamentals I had left these topics: closures, passing functions into functions, structs, classes, inheritance, so I went through them and now I am focusing on learning through building projects.
 
 # Week 6
-I realized the learning log should include homework descriptions as well and I had thought it was just about learning swift language so I was going very in detail but I have learned a lot so I don't regret it. I will update my learning log to include homework descriptions and catch up on week 6-9 assignments.
+work in progress
 
 
 
