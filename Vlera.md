@@ -114,7 +114,7 @@ At first, I wasn’t sure how to save the countdown data or check if the countdo
 
 Through updating this app, I learned how to use @AppStorage to save data when I close the app and how to work with dates and time to calculate the remaining time for the countdown. I also learned how to show or hide a button depending on whether the countdown is running or not.
 
-For the swift fundamentals I had left these topics: closures, passing functions into functions, structs, classes, inheritance, so I went through them and now I am focusing on learning through building projects.
+For the swift fundamentals I had left these topics: closures, structs, inheritance, optionals and I went through them so now I am focusing on learning through building projects.
 
 Also, when I wanted to push this week's homework I came across this error:
 <img width="957" alt="githubPushError" src="https://github.com/user-attachments/assets/eaa363fc-6335-406d-81ec-4f67db0a8574">
