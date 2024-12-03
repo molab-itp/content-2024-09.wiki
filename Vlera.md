@@ -86,16 +86,9 @@ I learned how to use a DatePicker for time selection and calculate the differenc
 
 
 
-Also, when I wanted to push this week's homework I came across this error:
-<img width="957" alt="githubPushError" src="https://github.com/user-attachments/assets/eaa363fc-6335-406d-81ec-4f67db0a8574">
-
-I learned from the professor that the way to fix is to go to the folder (Github repo - Reveal in Finder) do list view and press: command shift period and delete the git hidden file that was created. 
-I also learned that the reason this error appeared was because when a new project is created I should make sure to unselect Github repository.  Also when creating a new project I learned that there is no need to create tests so I should unselect that too because it's unnecessary code. 
 
 
-
-
-I continued learning from "hacking with swift" watching the videos and went through the review tests and I also did checkpoint 3.
+I also continued learning from "hacking with swift" watching the videos and went through the review tests and I also did checkpoint 3.
 
 It took me quite some time since the boundaries were quite tricky but I am glad I did not rush and went through each question carefully and along this process learned a lot, the explanations provided after responding to each are very useful to clarify any doubts.
 
@@ -122,6 +115,12 @@ At first, I wasn’t sure how to save the countdown data or check if the countdo
 Through updating this app, I learned how to use @AppStorage to save data when I close the app and how to work with dates and time to calculate the remaining time for the countdown. I also learned how to show or hide a button depending on whether the countdown is running or not.
 
 For the swift fundamentals I had left these topics: closures, passing functions into functions, structs, classes, inheritance, so I went through them and now I am focusing on learning through building projects.
+
+Also, when I wanted to push this week's homework I came across this error:
+<img width="957" alt="githubPushError" src="https://github.com/user-attachments/assets/eaa363fc-6335-406d-81ec-4f67db0a8574">
+
+I learned from the professor that the way to fix is to go to the folder (Github repo - Reveal in Finder) do list view and press: command shift period and delete the git hidden file that was created. 
+I also learned that the reason this error appeared was because when a new project is created I should make sure to unselect Github repository.  Also when creating a new project I learned that there is no need to create tests so I should unselect that too because it's unnecessary code. 
 
 # Week 6
 work in progress
