@@ -16,9 +16,9 @@ All these helped me understand how to use loops, functions, variables and random
 
 # Week 2
  
-This week I wanted to change the resource for learning because I felt like it was not very interactive and there were some concepts I did not understand very well.  So I was looking for another resource that would be more interactive than the swift fundamentals documentation like something where I would be able to build projects so that I get to try myself and not just read about it. I found the resource Hacking with Swift - https://www.hackingwithswift.com/review#start very helpful for that. After every topic there is a quiz to test my comprehension of the concepts explained and then after a few topics there are checkpoints like there is some coding challenges for us to solve and projects to build. So I started learning the concepts with this resource.
+This week I wanted to change the resource for learning because I felt like it was not very interactive and there were some concepts I did not understand very well.  So I was looking for another resource that would be more interactive than the swift fundamentals documentation. I found the resource Hacking with Swift - https://www.hackingwithswift.com/review#start very helpful for that. After every topic there is a quiz to test my comprehension of the concepts explained and then after a few topics there are checkpoints like there is some coding challenges for us to solve and projects to build. So I started learning the concepts with this resource.
 
-In order to be able to update the Xcode to version 16 I had to update my MacOS version and I had very little storage left so it took me some time to free up some space and do this updates and set up but now I can focus solely on learning and making projects. 
+In order to be able to update the Xcode to version 16 I had to update my MacOS version and I had very little storage left so it took me some time to free up some space and do these updates and set up but now I can focus solely on learning and making projects. 
 
 I did this checkpoint 2 challenge "create an array of strings, then write some code that prints the number of items in the array and also the number of unique items in the array."
 here is my code for it:
