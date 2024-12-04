@@ -123,7 +123,12 @@ I learned from the professor that the way to fix is to go to the folder (Github 
 I also learned that the reason this error appeared was because when a new project is created I should make sure to unselect Github repository.  Also when creating a new project I learned that there is no need to create tests so I should unselect that too because it's unnecessary code. 
 
 # Week 6
-work in progress
+
+This week, I added a "Sleeping Log" feature to my Sleep Scheduler app. When the countdown finishes or when I manually stop it early through a button(in case I wake up before the countdown ends), the app now logs how much I have slept. I used a JSON file to save these logs. The app also has a new "View Sleeping Log" page, where I can see a list of all the sleep logs, including the date and duration. Through this assignment I learned how to use JSON to store data, update it, and display it in a list. This made the app more useful for tracking sleeping habits over time.
+
+I also learned how to check when the countdown reaches zero and trigger the same actions as when the "Stop Countdown" button is pressed. I made sure the countdown stops completely and takes me back to the main page when the time runs out, hiding the "View Sleep Duration Countdown" link unless I set a new sleep duration. Getting this to work wasn’t easy. At first the countdown didn’t stop completely, and the sleep duration wasn’t being logged when it ended on its own. I had to try different ways to detect when the countdown reached zero. I used print statements to debug the logic and see if the timer was actually running out. This helped me figure out what was going wrong and fix it so the app works as expected.
+
+I referred to lecture notes and hacking with swift examples: https://www.hackingwithswift.com/example-code/language/how-to-use-codable-to-load-and-save-custom-data-types?utm_source=chatgpt.com
 
 
 
