@@ -120,7 +120,9 @@ I referred to lecture notes and hacking with swift examples: https://www.hacking
 
 # Week 7
 
-Coming Soon :)
+This week, I added a feature to my Sleep Scheduler app that lets users set a background image for the countdown page. Users can pick any photo from their gallery. While working on this, I learned how to use PhotosUI to access the photo picker. I also worked on improving the user interface by making the countdown timer more readable, even with different background images. I wrapped the timer and title in a dark semi-transparent frame and adjusted the text size and placement. This was a good lesson in balancing design and functionality. 
+
+I faced some challenges with saving the background image and keeping the photo picker button always visible. Even though the feature isn't fully functional yet, it was a good learning experience in integrating photo access and managing UI elements effectively.
 
 
 
