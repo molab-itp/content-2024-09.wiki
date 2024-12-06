@@ -86,9 +86,22 @@ If it’s a multiple of 3 and 5, print “FizzBuzz”
 Otherwise, just print the number.
 
 My solution: 
+for i in 1...100{
+    if (i.isMultiple(of: 3) && i.isMultiple(of: 5))
+    {
+     print("FizzBuzz")
+    }
+    else if (i.isMultiple(of: 3))
+    {
+        print("Fizz")
+    }
+    else if (i.isMultiple(of: 5))
+    {
+        print("Buzz")
+    }
+    else {print(i)}
+}
 
-
-<img width="844" alt="Screenshot 2024-10-30 at 3 33 10 PM" src="https://github.com/user-attachments/assets/7841f89f-edb8-4899-ae33-0b73f3ad2700">
 
 
 
