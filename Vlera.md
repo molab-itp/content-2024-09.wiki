@@ -1,6 +1,6 @@
 # Week 1
 
-I started learning swift fundamentals and for that I used this resource: https://docs.swift.org/swift-book/documentation/the-swift-programming-language/guidedtour that was listed under the options we could choose to learn swift fundamentals. I spent a couple of hours learning and familiarizing myself with the syntax. The programming languages I most familiar with is C++  and it was very interesting to see the differences between these two languages.
+I started learning swift fundamentals and for that I used this resource: https://docs.swift.org/swift-book/documentation/the-swift-programming-language/guidedtour that was listed under the options we could choose to learn swift fundamentals. I spent 4-5 hours learning and familiarizing myself with swift. The programming language I most familiar with is C++  and it was interesting to see the differences between these two languages.
 
 ## Homework
 For the homework "create a playground that produces text art, demonstrate use of variables, for-loops, and functions"
