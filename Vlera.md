@@ -29,6 +29,7 @@ print(Set(checkpoint2Array).count)
 
 I was not sure how to do the last one but then I reminded that I could use the Set properties. I don't know if this was the correct way to do this challenge but it did what was required so hopefully it's good!
 
+
 ## Homework:
 
 hw1:
@@ -122,6 +123,7 @@ I referred to lecture notes and hacking with swift examples: https://www.hacking
 
 
 
+
 # Week 7
 
 This week, I added a feature to my Sleep Scheduler app that lets users set a background image for the countdown page. Users can pick any photo from their gallery. While working on this, I learned how to use PhotosUI to access the photo picker. I also worked on improving the user interface by making the countdown timer more readable, even with different background images. I wrapped the timer and title in a dark semi-transparent frame and adjusted the text size and placement. This was a good lesson in balancing design and functionality. 
@@ -204,7 +206,20 @@ and I am planning to ask the professor on this too.
 
 # Week 12:
 
-This week I started doing research on how to train a model with videos and I found this resource very helpful: https://developer.apple.com/videos/play/wwdc2021/10039
+This week I started doing research on finding a pre-trained model for sign language gesture detection and I reviewed these:
+
+https://arxiv.org/abs/2405.04164
+
+https://github.com/topics/sign-language-recognition-system
+
+https://github.com/salarMokhtariL/American-Sign-Language-MNIST-Gesture-Recognition-CNN
+
+https://github.com/salarMokhtariL/American-Sign-Language-MNIST-Gesture-Recognition-CNN/tree/main/Dataset
+
+https://arxiv.org/abs/2110.05877
+
+
+But unfortunately nothing useful came out. So I wanted to train the model on my own and I researched on how to train a model with videos and I found this resource very helpful: https://developer.apple.com/videos/play/wwdc2021/10039
 
 These were some key points I need to keep in mind when I start executing which I am putting here for reference:
 
@@ -222,6 +237,5 @@ Also, in this case, remember to include a Background class.
 
 Remember, you train the model with videos of the same length, more or less. Indeed, you provide the action duration as a training parameter and then Create ML randomly samples a consecutive number of frames according to the value you provide. You can also provide video frame rate and training iterations. In addition to that, the app offers different types of data augmentation that will help the model to generalize better and increase its accuracy. In particular, Time Interpolate and Frame Drop are the two augmentations added to Hand Action Classification to provide video variation closer to real use cases."
 
-And I looked for a website that has 
-
-
+To get the gesture videos I was planning to download youtube videos however I could not easily find a link as it seems here in the U.S. this is restricted. I found this link: https://publer.io/tools/youtube-downloader that finally worked and I started downloading, editing, and collecting videos. However since this project requires a lot of backstage work and the time is limited I wanted to start another app that I could present next week. Sometimes I get caught up working inside a building  so it will be called 'nature along' people can work/relax hearing rain, ocean waves, or birds chirping sounds and I also want to have another page as a checklist each day making sure I am spending some time outside. 
+ 
