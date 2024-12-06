@@ -195,6 +195,11 @@ Also when I tried to push the changes  in the github I got this error:
 
 and I am planning to ask the professor on this too. 
 
+
+
+
+Week 12:
+
 This week I also started doing research and I found this resource very helpful: https://developer.apple.com/videos/play/wwdc2021/10039
 
 These were some key points I need to keep in mind when I start executing which I am putting here for reference:
