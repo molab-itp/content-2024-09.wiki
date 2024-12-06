@@ -204,7 +204,7 @@ and I am planning to ask the professor on this too.
 
 
 
-# Week 12:
+# Week 12
 
 This week I started doing research on finding a pre-trained model for sign language gesture detection and I reviewed these:
 
