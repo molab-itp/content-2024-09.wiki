@@ -106,7 +106,7 @@ Welcome to the content-2024-09 wiki!
 - 08-James -- [ImageMod](https://github.com/DaBanBa/molab-2024-09-JamesWang/tree/main/Week7/ImageMod)
 - 09-Leo -- [TIME_MACHINE](https://github.com/ImPrankster/molab-2024-09-Leo/tree/main/week07)
 - 10-Janae --[CollagePicker](https://github.com/JanaeSylOli/MoLab02024-09-Janae/tree/main/Week07)
-- 11-Vlera --[Title](repo link molab-2024-09-name/week07)
+- 11-Vlera --[Sleep Scheduler 4.0](https://github.com/vm2291/molab-2024-09-vlera/tree/main/week07)
 
 ## Week 06 Homework
 
