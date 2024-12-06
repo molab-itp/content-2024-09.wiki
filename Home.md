@@ -7,6 +7,7 @@ Welcome to the content-2024-09 wiki!
 **Week 13 Homework Links**
 
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-09-nickname/week13)
+- 04-Chloe - [Progress](https://github.com/chloegg/molab-2024-09-Chloe/tree/main/week10/FinalProject)
 - 07-Keya - [Progess Update](https://github.com/keys19/molab-2024-09-keya/tree/main/week13)
 - 05-Lindsay -- [Progress](https://github.com/l1ndsay05/molab-2024-09-Lindsay/tree/main/LoveActually)
 
