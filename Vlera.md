@@ -204,9 +204,9 @@ and I am planning to ask the professor on this too.
 
 
 
-Week 12:
+# Week 12:
 
-This week I also started doing research and I found this resource very helpful: https://developer.apple.com/videos/play/wwdc2021/10039
+This week I started doing research on how to train a model with videos and I found this resource very helpful: https://developer.apple.com/videos/play/wwdc2021/10039
 
 These were some key points I need to keep in mind when I start executing which I am putting here for reference:
 
@@ -224,5 +224,6 @@ Also, in this case, remember to include a Background class.
 
 Remember, you train the model with videos of the same length, more or less. Indeed, you provide the action duration as a training parameter and then Create ML randomly samples a consecutive number of frames according to the value you provide. You can also provide video frame rate and training iterations. In addition to that, the app offers different types of data augmentation that will help the model to generalize better and increase its accuracy. In particular, Time Interpolate and Frame Drop are the two augmentations added to Hand Action Classification to provide video variation closer to real use cases."
 
+And I looked for a website that has 
 
 
