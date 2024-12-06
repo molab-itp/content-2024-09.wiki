@@ -72,3 +72,6 @@ I wanted to create a different  app with a live filter but it did not work out s
 
 Birthday Planner is an app that helps you plan your birthday when unsure what to do. You just tell it where you are, and what kind of activities you're interested in, and it generates ideas for your day—like local events, fun activities, or even just a great restaurant. It also checks the weather for you so you can decide between indoor or outdoor plans. Plus, you can save your favorite ideas if you’re planning. It’s perfect for anyone who doesn’t want to stress about planning and just wants simple, fun suggestions for their birthday.
 
+## FINALS UPDATE
+
+I have to understand JSON and its usage and everything about it. I have to re-understand. I've been to YouTube. and still don't understand because it is advanced. Examples that he has provided. I guess I have to retrain myself and use what the professor's examples of images in JSON.
