@@ -109,5 +109,22 @@ Features to implement:
 - [x] Use the model to predict if the picture contains a pigeon or not
 - [x] Authenticate the user using Supabase
 - [ ] User can upload a picture and description of themselves
-- [ ] User can browse profiles of other pigeons
-- [ ] User can like and comment on other pigeons
+- [x] User can browse profiles of other pigeons
+- [x] User can like other pigeons
+- [ ] User can comment on other pigeons
+
+## Week 11
+
+Using supabase I'm able to build a sign in page for the app. After signing in, the user can upload their information and it's going to be stored in the database.
+
+## Week 12
+
+I built a card-swiping view (kinda like tinder). I followed a tutorial to build the view and am able to use the `DragGesture` to detect the swipe gesture.
+
+## Week 13
+
+I restyled the app and made the pages more colorful. `Spacer` is a really useful view that can help you add space between views. I went for a cute and rounded style for the app, added a cute background and making the buttons big and chunky.
+
+## Week 14
+
+I implemented the like feature. The user can like a profile and the profile will be added to the like table in the database. The user can also see the liked profiles in the like page.
