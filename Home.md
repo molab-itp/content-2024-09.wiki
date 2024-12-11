@@ -14,7 +14,7 @@ Welcome to the content-2024-09 wiki!
 - 04-Chloe - [Progress](https://github.com/chloegg/molab-2024-09-Chloe/tree/main/week10/FinalProject)
 - 05-Lindsay -- [Progress](https://github.com/l1ndsay05/molab-2024-09-Lindsay/tree/main/LoveActually)
 - 06-Enock -- [Progress week 13](https://github.com/EnockMagara/molab-2024-09-Enock/tree/main/WEEK10)
-- 07-Keya - [Progess Update](https://github.com/keys19/molab-2024-09-keya/tree/main/week13)
+- 07-Keya - [Final Project](https://github.com/keys19/molab-2024-09-keya/tree/main/week14-final)
 - 08-James -- [Echos of Infinity](https://github.com/DaBanBa/molab-2024-09-JamesWang/tree/main/FinalProject/Echos-of-Infinity-final)
 - 09-Leo -- [PIGEON](https://github.com/ImPrankster/PIGE-ON)
 - 10-Janae --[birthday plan generator ](https://github.com/JanaeSylOli/MoLab02024-09-Janae/tree/main/BirthdayPlanGenerator)
@@ -23,7 +23,7 @@ Welcome to the content-2024-09 wiki!
 ## Week 12 Homework
 
 - [details](https://github.com/molab-itp/content-2024-09/blob/main/weeks/12_workshop.md#homework-week12)
-
+- 07-Keya - [Progess Update](https://github.com/keys19/molab-2024-09-keya/tree/main/week13)
 **Week 12 Homework Links**
 
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-09-nickname/week12)
