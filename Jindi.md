@@ -47,3 +47,7 @@ This week, I planned to follow the FireCards tutorial to recreate the app step-b
 - Replicate: https://replicate.com/home -- for online hosting
 - ComfyUI: https://github.com/comfyanonymous/ComfyUI -- for workflow design
 - Flux 1 dev: https://huggingface.co/XLabs-AI/flux-dev-fp8 -- for image generations
+
+# Week 14
+Final Presentation
+https://docs.google.com/presentation/d/1ITIN-4nT8zEJnrOC7u1tkzDC6W4GHU0aXwwcEoPsXi0/edit?usp=sharing
