@@ -8,14 +8,14 @@ Welcome to the content-2024-09 wiki!
 
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-09-nickname/week13)
 
-- 01-Jindi -- [Title](repo link molab-2024-09-name/week10)
+- 01-Jindi -- [Echos of Infinity](https://github.com/DaBanBa/molab-2024-09-JamesWang/tree/main/FinalProject/Echos-of-Infinity-final)
 - 02-Annica -- [Final](https://github.com/annicadng/molab-2024-09-annica/tree/main/Week10)
 - 03-Asgar -- [Final Project](https://github.com/Asgar-Fataymamode/molab-2024-09-Asgar/tree/main/Final%20Project/Test)
 - 04-Chloe - [Progress](https://github.com/chloegg/molab-2024-09-Chloe/tree/main/week10/FinalProject)
 - 05-Lindsay -- [Progress](https://github.com/l1ndsay05/molab-2024-09-Lindsay/tree/main/LoveActually)
 - 06-Enock -- [Progress week 13](https://github.com/EnockMagara/molab-2024-09-Enock/tree/main/WEEK10)
 - 07-Keya - [Progess Update](https://github.com/keys19/molab-2024-09-keya/tree/main/week13)
-- 08-James -- [Title](repo link molab-2024-09-name/week10)
+- 08-James -- [Echos of Infinity](https://github.com/DaBanBa/molab-2024-09-JamesWang/tree/main/FinalProject/Echos-of-Infinity-final)
 - 09-Leo -- [Title](repo link molab-2024-09-name/week10)
 - 10-Janae --[Title](repo link molab-2024-09-name/week10)
 - 11-Vlera --[Title](repo link molab-2024-09-name/week10)
