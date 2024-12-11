@@ -69,7 +69,7 @@ Additionally, I ensured UI consistency by refining visual elements like shadows 
 ## Digitama App
 Digitama is a gamified productivity and mindfulness app designed to help users achieve their goals while nurturing a virtual pet. By seamlessly integrating task management, focus timers, and reminders, Digitama provides users with an engaging platform to stay productive and mindful. The app is built around the concept of keeping your pet “alive and happy” by completing tasks, maintaining focus, and engaging in self-care practices.
 
-###Features
+### Features
 _Task Management_
 * Create and organize to-do lists with categories and priorities.
 * Complete tasks to earn points that improve your pet’s health and happiness.
@@ -83,7 +83,7 @@ _Pet Customization_
 _Calendar Reminder_
 * Create reminders for future 
 
-###Tech Stack
+### Tech Stack
 _SwiftUI_
 * Developed a sleek and dynamic user interface with smooth animations and transitions.
 * Enabled responsive design to adapt seamlessly to different screen sizes and orientations.
@@ -95,12 +95,12 @@ _Backend_
 * Authentication: Secure user registration and login with cloud-based authentication.
 * Firestore Database: Store and sync user-generated data, including tasks, and customization settings across devices.
 
-###Custom Features
+### Custom Features
 1. Custom Timer Animations: Built transitions for the focus timer that sync with your pet's activities, such as sleeping or waking up.
 2. Pet Interaction Engine: Designed logic to reflect your pet’s health and happiness dynamically based on user engagement.
 3. SVG Rendering: Used scalable vector graphics to ensure high-quality visuals for pet designs and app themes.
 
-###Future Improvements
+### Future Improvements
 * Add more pet species and themed environments for users to unlock.
 * Expand gamification elements, such as daily challenges and social leaderboards.
 * Introduce advanced user analytics to help users track their productivity habits.
