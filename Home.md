@@ -11,7 +11,7 @@ Welcome to the content-2024-09 wiki!
 - 01-Jindi -- [Echos of Infinity](https://github.com/DaBanBa/molab-2024-09-JamesWang/tree/main/FinalProject/Echos-of-Infinity-final)
 - 02-Annica -- [Final](https://github.com/annicadng/molab-2024-09-annica/tree/main/Week10)
 - 03-Asgar -- [Final Project](https://github.com/Asgar-Fataymamode/molab-2024-09-Asgar/tree/main/Final%20Project/Test)
-- 04-Chloe - [Progress](https://github.com/chloegg/molab-2024-09-Chloe/tree/main/week10/FinalProject)
+- 04-Chloe - [Final](https://github.com/chloegg/molab-2024-09-Chloe/tree/main/week10/FinalProject)
 - 05-Lindsay -- [Progress](https://github.com/l1ndsay05/molab-2024-09-Lindsay/tree/main/LoveActually)
 - 06-Enock -- [Progress week 13](https://github.com/EnockMagara/molab-2024-09-Enock/tree/main/WEEK10)
 - 07-Keya - [Final Project](https://github.com/keys19/molab-2024-09-keya/tree/main/week14-final)
