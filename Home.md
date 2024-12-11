@@ -13,7 +13,7 @@ Welcome to the content-2024-09 wiki!
 - 03-Asgar -- [Final Project](https://github.com/Asgar-Fataymamode/molab-2024-09-Asgar/tree/main/Final%20Project/Test)
 - 04-Chloe - [Progress](https://github.com/chloegg/molab-2024-09-Chloe/tree/main/week10/FinalProject)
 - 05-Lindsay -- [Progress](https://github.com/l1ndsay05/molab-2024-09-Lindsay/tree/main/LoveActually)
-- 06-Enock -- [Title](repo link molab-2024-09-name/week10)
+- 06-Enock -- [Progress week 13](https://github.com/EnockMagara/molab-2024-09-Enock/tree/main/WEEK10)
 - 07-Keya - [Progess Update](https://github.com/keys19/molab-2024-09-keya/tree/main/week13)
 - 08-James -- [Title](repo link molab-2024-09-name/week10)
 - 09-Leo -- [Title](repo link molab-2024-09-name/week10)
@@ -38,7 +38,7 @@ Welcome to the content-2024-09 wiki!
 - 04-Chloe - [Progress](https://github.com/chloegg/molab-2024-09-Chloe/tree/main/week10/FinalProject)
 - 07-Keya -- [Progess Update](https://github.com/keys19/molab-2024-09-keya/tree/main/week11)
 - 11-Vlera -- [Final Project Progress Update](https://github.com/vm2291/molab-2024-09-vlera/tree/main/sls)
-
+- 06-Enock -- [Progress week 11](https://github.com/EnockMagara/molab-2024-09-Enock/tree/main/WEEK10)
 ## Week 10 Homework
 
 - final project proposal
