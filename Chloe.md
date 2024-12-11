@@ -106,6 +106,24 @@ _Backend_
 2. Pet Interaction Engine: Designed logic to reflect your pet’s health and happiness dynamically based on user engagement.
 3. SVG Rendering: Used scalable vector graphics to ensure high-quality visuals for pet designs and app themes.
 
+***
+### Development Journey
+_Week 10_
+* Defined the app's features, target audience, and design principles.
+* Sketched wireframes for task management, focus timer, and pet customization views.
+
+_Week 11_
+* Implemented core UI components using SwiftUI.
+* Designed interactive views for task lists, pet profiles, and the focus timer.
+* Added animations for transitions between pet states (e.g., sleeping and awake).
+
+_Week 12_
+* worked on backend integration
+
+_Week 13_
+* continued working on the flow logic
+* debugged code errors in XCode
+
 ### Future Improvements
 * Add more pet species and themed environments for users to unlock.
 * Expand gamification elements, such as daily challenges and social leaderboards.
