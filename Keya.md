@@ -120,6 +120,7 @@ I was able to make a significant progress in terms of the features that I want t
 
 ## Week 14 - Final Project Presentation
 ### **Journo App**
+[Presentation Link](https://www.canva.com/design/DAGY8t7thIQ/1O422wWTWZKziXeSewE0tw/view?utm_content=DAGY8t7thIQ&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h10dad4a822#1)
 
 **Journo** is an interactive mindfulness and journaling app designed to help users reflect, relax, and reconnect with themselves. With features like guided journaling prompts, creative Mandala drawing, mood tracking, and relaxing body mapping, **Journo** provides a holistic approach to mental well-being.
 
