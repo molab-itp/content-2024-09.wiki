@@ -1,3 +1,21 @@
+# Week 14
+Worked on final project
+
+# Week 13
+Continued to work on final project planning and figma file for the UI
+
+# Week 12
+Continued to work on final project planning and started a figma file for the UI
+
+# Week 11
+Continued to work on final project planning
+
+# Week 10
+Continued to work on final project planning
+
+# Week 09
+I started on planning my final project. I decided to focus on themes talked about in my Love Actually class
+
 # Week 08
 This week, I continued working on my colour picker, having it go into different pages, one for image, and one for video. For the image, the user can upload their own image, and it draws circles on it according to the size of the image. However, it works perfectly for the first image selected, but when going onto a second or third, it isn't as sensitive? How would I fix this? For the video, I originally wanted to use the camera, and have the opacity directly on top of the video the camera was capturing, but I didn't quite understand that so I just did a web player video for now instead. 
 
