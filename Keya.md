@@ -111,3 +111,40 @@ Following discussions with professor, I have decided to narrow down the app’s 
 - **Mood-Based Color Palette Generator:** Generates a calming palette based on the selected mood.
 - **Simple Circular Mandala Filling:** Users can color in a circular mandala with the generated palette.
 - Current task: Finding suitable SVG mandala designs online and making them fillable.
+
+## Week 12
+Begun the development of the Interactive journal. Researching and testing on Interactive Journaling concepts. I've also been researching on libraries to help me convert SVG to swift UI components for my mandala section of the app!
+
+## Week 13
+I was able to make a significant progress in terms of the features that I want to incorporate. My focus now is on the user experience and the UI of the app aswell as the compilation of all these features.
+
+## Week 14 - Final Project Presentation
+### **Journo App**
+
+**Journo** is an interactive mindfulness and journaling app designed to help users reflect, relax, and reconnect with themselves. With features like guided journaling prompts, creative Mandala drawing, mood tracking, and relaxing body mapping, **Journo** provides a holistic approach to mental well-being.
+
+#### **Features**
+- **Prompt Journaling**: Reflect on daily experiences with thought-provoking prompts.
+- **Mandala Art**: Relax and express creativity with interactive mandala designs.
+- **Mood Tracker**: Visualize and track your emotional journey over time.
+- **Body Map Relaxation**: Identify restless areas, apply guided stretches, and overlay relaxation zones.
+- **Chest of Thoughts**: Safely store and “lock away” intrusive thoughts for the night.
+
+
+#### **Tech Stack**
+- **SwiftUI**: Designed a clean and dynamic user interface with animations and transitions.
+- **Canvas API**: Enabled interactive drawing on the Body Map and Mandala tools.
+- **Firebase Backend**:
+  - **Authentication**: Secure user sign-in and registration.
+  - **Firestore**: Store and retrieve user-generated journaling data and reflections.
+- **AVFoundation**: Incorporated background music with fade-in and fade-out effects for a calming experience.
+- **SVGKit**: Tested to enhance visual quality for scalable vector graphics in Mandala and other views, but decided not to fully implement.
+
+
+- **Custom Animations**: Built fade-in and fade-out effects from scratch to provide a seamless and calming user experience.
+
+#### **Future Improvements**
+- Optimize the Firebase database for better performance and scalability.
+- Add user analytics to track and improve mental health journeys.
+- Expand journaling prompts and mindfulness activities to enrich the user experience.
+
