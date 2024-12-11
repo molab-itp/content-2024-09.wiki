@@ -9,7 +9,7 @@ Welcome to the content-2024-09 wiki!
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-09-nickname/week13)
 
 - 01-Jindi -- [Title](repo link molab-2024-09-name/week10)
-- 02-Annica -- [Title](repo link molab-2024-09-name/week10)
+- 02-Annica -- [Final](https://github.com/annicadng/molab-2024-09-annica/tree/main/Week10)
 - 03-Asgar -- [Final Project](https://github.com/Asgar-Fataymamode/molab-2024-09-Asgar/tree/main/Final%20Project/Test)
 - 04-Chloe - [Progress](https://github.com/chloegg/molab-2024-09-Chloe/tree/main/week10/FinalProject)
 - 05-Lindsay -- [Progress](https://github.com/l1ndsay05/molab-2024-09-Lindsay/tree/main/LoveActually)
