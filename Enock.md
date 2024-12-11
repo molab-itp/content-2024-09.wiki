@@ -179,5 +179,66 @@ Technologies
 - **Week 3:** Develop basic user profiles and social interaction functionalities.
 - **Week 4:** Test and refine.
 
+# Week 10: Project Setup and Planning
+- Set up the Xcode project and created the basic structure for the MapJournal app.
+- Defined the app's features, user interface, and data models.
+- Researched and selected the necessary frameworks and libraries, such as SwiftUI, MapKit, CoreLocation, and Firebase.
+- Created a project repository on GitHub to track progress
+
+# Week 11: User Interface Development
+- Designed and implemented the main views of the app using SwiftUI.
+- Created the Welcome View with a sign-in button and a brief description of the app.
+- Developed the Main View with a tab view containing the Maps, Starred, and Profile tabs.
+- Implemented the Map View with an interactive map using MapKit and the ability to add new locations.
+- Created the Starred List View to display the user's starred locations.
+- Designed the Profile View to show user information and provide options to edit the profile and sign out.
+- Implemented navigation between views using SwiftUI's navigation system.
+- Challenges faced:
+  - Deciding on the overall layout and user flow of the app.
+  - Ensuring a consistent and visually appealing design across all views.
+  - Integrating MapKit and handling user interactions with the map view.
+- Creative decisions:
+  - Opted for a clean and minimalistic design to focus on the app's core functionality.
+  - Used a tab view for easy navigation between the main sections of the app.
+  - Implemented a floating action button on the map view to allow users to quickly add new locations.
+- Relevant code:
+  - [ContentView.swift](https://github.com/EnockMagara/molab-2024-09-Enock/blob/main/WEEK10/communityMaps/ContentView.swift)
+
+# Week 12: Data Management and Authentication
+- Integrated Firebase into the app for data storage and user authentication.
+- Set up Firestore to store starred locations and event data.
+- Implemented the `AppModel` class to manage data operations and updates.
+- Created the `StarredLocation` and `Event` data models to represent the app's data.
+- Implemented functions to fetch, add, and remove starred locations and events.
+- Integrated Google Sign-In for user authentication using the `GoogleSignIn` framework.
+- Developed the `SignInWithGoogleHelper` class to handle the sign-in process and retrieve user profile information.
+- Challenges faced:
+  - Designing the data models to efficiently store and retrieve data from Firestore.
+  - Handling asynchronous data operations and updating the user interface accordingly.
+  - Implementing a secure and user-friendly authentication flow with Google Sign-In.
+- Creative decisions:
+  - Chose Firebase for its ease of use, real-time data synchronization, and built-in authentication support.
+  - Decided to use Google Sign-In for a seamless and familiar authentication experience for users.
+  - Structured the data models to allow for efficient querying and updating of starred locations and events.
+- Relevant code:
+  - [AppModel.swift](https://github.com/EnockMagara/molab-2024-09-Enock/blob/main/WEEK10/communityMaps/AppModel.swift)
+
+# Week 13: Location Services and Sharing
+- Implemented location services using CoreLocation to access the user's current location.
+- Developed the `LocationManager` class to handle location updates and region monitoring.
+- Added the ability for users to center the map on their current location.
+- Implemented geocoding functionality to convert coordinates to human-readable addresses.
+- Created the sharing feature to allow users to share their starred locations with others.
+- Integrated the `UIActivityViewController` to present sharing options to the user.
+- Challenges faced:
+  - Ensuring proper handling of location permissions and user privacy.
+  - Accurately converting coordinates to addresses using geocoding.
+  - Designing a user-friendly sharing flow that supports multiple sharing options.
+- Creative decisions:
+  - Decided to use CoreLocation for its simplicity and native integration with iOS.
+  - Implemented a custom `LocationManager` class to encapsulate location-related functionality.
+  - Chose to support multiple sharing options, such as messaging, email, and social media, to provide flexibility to users.
+- Relevant code:
+  - [LocationManager.swift](https://github.com/EnockMagara/molab-2024-09-Enock/blob/main/WEEK10/communityMaps/LocationManager.swift)
 
 
