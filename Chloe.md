@@ -87,10 +87,13 @@ _Calendar Reminder_
 _SwiftUI_
 * Developed a sleek and dynamic user interface with smooth animations and transitions.
 * Enabled responsive design to adapt seamlessly to different screen sizes and orientations.
+
 _Core Data_
 * Used for local storage of tasks, mood entries, and pet customization settings.
+
 _AVFoundation_
 * Incorporated relaxing background music and sound effects tied to themes and actions, like focus sessions or pet interactions.
+
 _Backend_
 * Authentication: Secure user registration and login with cloud-based authentication.
 * Firestore Database: Store and sync user-generated data, including tasks, and customization settings across devices.
