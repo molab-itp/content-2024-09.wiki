@@ -50,11 +50,9 @@ This week, I planned to follow the FireCards tutorial to recreate the app step-b
 
 # Week 12
 Design and Developing the app
-
-# Week 13 
 Adding the UI and styling
 Almost Finished
 
-# Week 14
+# Week 13
 Final Presentation
 https://docs.google.com/presentation/d/1ITIN-4nT8zEJnrOC7u1tkzDC6W4GHU0aXwwcEoPsXi0/edit?usp=sharing
