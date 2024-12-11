@@ -73,13 +73,16 @@ Digitama is a gamified productivity and mindfulness app designed to help users a
 _Task Management_
 * Create and organize to-do lists with categories and priorities.
 * Complete tasks to earn points that improve your pet’s health and happiness.
+
 _Focus Timer_
 * Use the built-in timer to stay focused during work or study sessions.
 * Customize timer durations to match your productivity style.
 * Watch your pet rest and rejuvenate while you focus, transforming from a sleeping state to an active one.
+
 _Pet Customization_
 * Personalize your pet with different appearances, including color schemes, accessories, and themes.
 * Unlock new customization options by leveling up your productivity.
+
 _Calendar Reminder_
 * Create reminders for future 
 
