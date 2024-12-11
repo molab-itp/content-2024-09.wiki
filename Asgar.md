@@ -217,7 +217,9 @@ Profile
 
 
 
+# Week 11 / 12 / 13 - Final Project Proposal: *MasterKick*
 
+Configured and implemented the Firebase Backend
 
 
 
