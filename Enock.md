@@ -245,6 +245,6 @@ Project Setup and Planning
 - Relevant code:
   - [LocationManager.swift](https://github.com/EnockMagara/molab-2024-09-Enock/blob/main/WEEK10/communityMaps/LocationManager.swift)
 
-#Final Project documentation
+# Final Project documentation
 
 The complete final project documentation [can be found here](https://github.com/EnockMagara/molab-2024-09-Enock/blob/main/WEEK10/DOCUMENTATION.md)
