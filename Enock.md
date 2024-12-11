@@ -179,13 +179,15 @@ Technologies
 - **Week 3:** Develop basic user profiles and social interaction functionalities.
 - **Week 4:** Test and refine.
 
-# Week 10: Project Setup and Planning
+# Week 10
+Project Setup and Planning
 - Set up the Xcode project and created the basic structure for the MapJournal app.
 - Defined the app's features, user interface, and data models.
 - Researched and selected the necessary frameworks and libraries, such as SwiftUI, MapKit, CoreLocation, and Firebase.
 - Created a project repository on GitHub to track progress
 
-# Week 11: User Interface Development
+# Week 11
+ User Interface Development
 - Designed and implemented the main views of the app using SwiftUI.
 - Created the Welcome View with a sign-in button and a brief description of the app.
 - Developed the Main View with a tab view containing the Maps, Starred, and Profile tabs.
@@ -204,7 +206,8 @@ Technologies
 - Relevant code:
   - [ContentView.swift](https://github.com/EnockMagara/molab-2024-09-Enock/blob/main/WEEK10/communityMaps/ContentView.swift)
 
-# Week 12: Data Management and Authentication
+# Week 12
+ Data Management and Authentication
 - Integrated Firebase into the app for data storage and user authentication.
 - Set up Firestore to store starred locations and event data.
 - Implemented the `AppModel` class to manage data operations and updates.
@@ -223,7 +226,8 @@ Technologies
 - Relevant code:
   - [AppModel.swift](https://github.com/EnockMagara/molab-2024-09-Enock/blob/main/WEEK10/communityMaps/AppModel.swift)
 
-# Week 13: Location Services and Sharing
+# Week 13
+ Location Services and Sharing
 - Implemented location services using CoreLocation to access the user's current location.
 - Developed the `LocationManager` class to handle location updates and region monitoring.
 - Added the ability for users to center the map on their current location.
