@@ -132,7 +132,7 @@ In Week 9, I focused on enhancing the app by adding more interactive features an
 - **UI/UX Design:** Improved understanding of designing intuitive and visually appealing user interfaces.
 - **Project Planning:** Learned the importance of planning for future features and backend integration to ensure scalability.
 
-# FINAL PROJECT PROPOSAL
+# Final Project Proposal
 Final Project Proposal: Community Map App
 
  Project Overview
@@ -245,6 +245,6 @@ Project Setup and Planning
 - Relevant code:
   - [LocationManager.swift](https://github.com/EnockMagara/molab-2024-09-Enock/blob/main/WEEK10/communityMaps/LocationManager.swift)
 
-# Final Project documentation
+# Final Project Documentation
 
 The complete final project documentation [can be found here](https://github.com/EnockMagara/molab-2024-09-Enock/blob/main/WEEK10/DOCUMENTATION.md)
