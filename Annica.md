@@ -122,3 +122,8 @@ Problems (that can't be fixed with this class) - Builder.io caps the amount of p
 Plans - Continue working on the front end for now. By next week I hope to have a workable app. Get my laptop fixed.
 
 Questions - none for now.
+
+# Week 14
+
+https://docs.google.com/presentation/d/1KNpl7KUi7K4c7SdxLA3sBGZScOv3aDmST_wyVWb3184/edit?usp=sharing
+
