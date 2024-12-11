@@ -64,3 +64,49 @@ This week, I made significant progress on my interactive project by enhancing th
 I also worked on navigation between views, ensuring a smooth transition from the signup page to the “Choose Your Digi-Pet” page when users press the "continue" button. To enhance the user experience further, I removed the default navigation back button for a cleaner design. On the pet selection page, I finalized the layout and added interactivity to the pet options, allowing users to click on the rounded rectangles containing the animals to make their selection. The design now features proper alignment, spacing, and clickable elements, improving the overall functionality.
 
 Additionally, I ensured UI consistency by refining visual elements like shadows and text across all views. Inner shadows were applied to buttons and input fields to align with the project's cohesive aesthetic. Color palettes were chosen to reflect the vibrant, playful theme. Finally, I resolved navigation bugs and layout alignment issues to provide a polished and intuitive user experience. These updates have brought the project closer to being a functional and visually appealing final product.
+
+# Final Documentation
+## Digitama App
+Digitama is a gamified productivity and mindfulness app designed to help users achieve their goals while nurturing a virtual pet. By seamlessly integrating task management, focus timers, and reminders, Digitama provides users with an engaging platform to stay productive and mindful. The app is built around the concept of keeping your pet “alive and happy” by completing tasks, maintaining focus, and engaging in self-care practices.
+
+###Features
+_Task Management_
+* Create and organize to-do lists with categories and priorities.
+* Complete tasks to earn points that improve your pet’s health and happiness.
+_Focus Timer_
+* Use the built-in timer to stay focused during work or study sessions.
+* Customize timer durations to match your productivity style.
+* Watch your pet rest and rejuvenate while you focus, transforming from a sleeping state to an active one.
+_Pet Customization_
+* Personalize your pet with different appearances, including color schemes, accessories, and themes.
+* Unlock new customization options by leveling up your productivity.
+_Calendar Reminder_
+* Create reminders for future 
+
+###Tech Stack
+_SwiftUI_
+* Developed a sleek and dynamic user interface with smooth animations and transitions.
+* Enabled responsive design to adapt seamlessly to different screen sizes and orientations.
+_Core Data_
+* Used for local storage of tasks, mood entries, and pet customization settings.
+_AVFoundation_
+* Incorporated relaxing background music and sound effects tied to themes and actions, like focus sessions or pet interactions.
+_Backend_
+* Authentication: Secure user registration and login with cloud-based authentication.
+* Firestore Database: Store and sync user-generated data, including tasks, and customization settings across devices.
+
+###Custom Features
+1. Custom Timer Animations: Built transitions for the focus timer that sync with your pet's activities, such as sleeping or waking up.
+2. Pet Interaction Engine: Designed logic to reflect your pet’s health and happiness dynamically based on user engagement.
+3. SVG Rendering: Used scalable vector graphics to ensure high-quality visuals for pet designs and app themes.
+
+###Future Improvements
+* Add more pet species and themed environments for users to unlock.
+* Expand gamification elements, such as daily challenges and social leaderboards.
+* Introduce advanced user analytics to help users track their productivity habits.
+* Add guided mindfulness and meditation exercises to foster mental health awareness.
+* Work on connection between pet and productivity tasks 
+* enhance on illustrations & animations
+
+***
+Digitama redefines productivity by making it personal, fun, and rewarding. Whether you’re completing a major project, reflecting on your emotions, or simply taking a moment to relax, Digitama ensures your journey is meaningful and engaging.
