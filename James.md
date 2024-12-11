@@ -42,7 +42,7 @@ Week 9-This is a frustrating week, as all of the exercises and tutorials are out
 
 [Echos of Infinity Slides](https://docs.google.com/presentation/d/1kZNuxwRXdMZS1x56guYsSt838WKXQVV-t1RbbFZTIIk/edit#slide=id.ge7646c84f0_1_2)
 
-# Week 10
+# Week 11
 
 - ChatGPT 4o Mini: https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence/
 -- for Text Generations
@@ -52,3 +52,15 @@ Week 9-This is a frustrating week, as all of the exercises and tutorials are out
 -- for workflow design
 - Flux 1 dev: https://huggingface.co/XLabs-AI/flux-dev-fp8
 -- for image generations
+
+# Week 12
+
+worked hard
+
+# Week 13
+
+worked hard
+
+# Week 14 
+
+work done
