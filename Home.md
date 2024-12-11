@@ -7,11 +7,18 @@ Welcome to the content-2024-09 wiki!
 **Week 13 Homework Links**
 
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-09-nickname/week13)
-- 04-Chloe - [Progress](https://github.com/chloegg/molab-2024-09-Chloe/tree/main/week10/FinalProject)
-- 07-Keya - [Progess Update](https://github.com/keys19/molab-2024-09-keya/tree/main/week13)
-- 05-Lindsay -- [Progress](https://github.com/l1ndsay05/molab-2024-09-Lindsay/tree/main/LoveActually)
-- 03-Asgar -- [Final Project](https://github.com/Asgar-Fataymamode/molab-2024-09-Asgar/tree/main/Final%20Project/Test)
 
+- 01-Jindi -- [Title](repo link molab-2024-09-name/week10)
+- 02-Annica -- [Title](repo link molab-2024-09-name/week10)
+- 03-Asgar -- [Final Project](https://github.com/Asgar-Fataymamode/molab-2024-09-Asgar/tree/main/Final%20Project/Test)
+- 04-Chloe - [Progress](https://github.com/chloegg/molab-2024-09-Chloe/tree/main/week10/FinalProject)
+- 05-Lindsay -- [Progress](https://github.com/l1ndsay05/molab-2024-09-Lindsay/tree/main/LoveActually)
+- 06-Enock -- [Title](repo link molab-2024-09-name/week10)
+- 07-Keya - [Progess Update](https://github.com/keys19/molab-2024-09-keya/tree/main/week13)
+- 08-James -- [Title](repo link molab-2024-09-name/week10)
+- 09-Leo -- [Title](repo link molab-2024-09-name/week10)
+- 10-Janae --[Title](repo link molab-2024-09-name/week10)
+- 11-Vlera --[Title](repo link molab-2024-09-name/week10)
 
 ## Week 12 Homework
 
