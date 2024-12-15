@@ -24,6 +24,7 @@ Welcome to the content-2024-09 wiki!
 
 - [details](https://github.com/molab-itp/content-2024-09/blob/main/weeks/12_workshop.md#homework-week12)
 - 07-Keya - [Progess Update](https://github.com/keys19/molab-2024-09-keya/tree/main/week13)
+- 11-Vlera - [Final Project Progess](https://github.com/vm2291/molab-2024-09-vlera/tree/main/nat)
 **Week 12 Homework Links**
 
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-09-nickname/week12)
@@ -57,7 +58,7 @@ Welcome to the content-2024-09 wiki!
 - 08-James -- [Echos of Infinite](https://github.com/DaBanBa/molab-2024-09-JamesWang/tree/main/FinalProject/The%20Echos%20of%20Infinity)
 - 09-Leo -- [PIGE-ON](https://github.com/ImPrankster/PIGE-ON)
 - 10-Janae --[Title](repo link molab-2024-09-name/week10)
-- 11-Vlera --[Final Project](https://github.com/vm2291/molab-2024-09-vlera/tree/main/week10)
+- 11-Vlera --[Final Project](https://github.com/vm2291/molab-2024-09-vlera/tree/main/sls)
 
 Welcome to the content-2024-09 wiki!
 
