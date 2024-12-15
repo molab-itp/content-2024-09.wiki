@@ -184,18 +184,14 @@ and so I am planning the UI to be very straightforward and intuitive since this 
 ![C0863B7D-6DFB-46DE-921A-441D79BE647A](https://github.com/user-attachments/assets/bfd561ec-d43e-4a46-b0ff-a48205d4c188)
 
 
-I did not know how to build the UI from that environement so I learned how to do it and it was very frustrating at times but I reached a UI that I am satisfied with for now as it is intuitive I believe for users on how to use the app so I will now focus on the rest and if I have time at the end I can upgrade this UI more. There was just one thing that I could not figure out that I want to include which is  adding a margin around the body text, so I will ask the professor on that.
+I did not know how to build the UI from that environement so I learned how to do it and it was very frustrating at times but I reached a UI that I am satisfied with for now as it is intuitive I believe for users on how to use the app so I will now focus on the rest and if I have time at the end I can upgrade this UI more. 
 
 Also I came across this issue when I ran the app on my device:
 <img width="462" alt="Screenshot 2024-11-21 at 11 07 21 PM" src="https://github.com/user-attachments/assets/0f1344e7-d190-4b89-8a2d-d21e75473849">
 
 and to solve it I tried deleting some of the apps I had in my phone that I had ran for class exercises and it worked after that.
 
-Also when I tried to push the changes  in the github I got this error:
-
-<img width="958" alt="Screenshot 2024-11-22 at 8 15 14 AM" src="https://github.com/user-attachments/assets/5e62d720-29ef-4a15-a88c-3d66f2a8a708">
-
-and I am planning to ask the professor on this too. 
+Also when I tried to push the changes  in the github I got an error and I am planning to ask the professor about it. 
 
 
 
