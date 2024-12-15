@@ -61,8 +61,11 @@ Otherwise, just print the number."
 
 My solution:
  
-for i in 1...100{
 
+
+for i in 1...100
+
+{
     if (i.isMultiple(of: 3) && i.isMultiple(of: 5))
 
     {
@@ -80,6 +83,7 @@ for i in 1...100{
     }
 
     else {print(i)}
+
 }
 
 
