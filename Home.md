@@ -23,11 +23,12 @@ Welcome to the content-2024-09 wiki!
 ## Week 12 Homework
 
 - [details](https://github.com/molab-itp/content-2024-09/blob/main/weeks/12_workshop.md#homework-week12)
-- 07-Keya - [Progess Update](https://github.com/keys19/molab-2024-09-keya/tree/main/week13)
-- 11-Vlera - [Final Project Progess](https://github.com/vm2291/molab-2024-09-vlera/tree/main/nat)
+
 **Week 12 Homework Links**
 
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-09-nickname/week12)
+- 07-Keya - [Progess Update](https://github.com/keys19/molab-2024-09-keya/tree/main/week13)
+- 11-Vlera - [Final Project Progess](https://github.com/vm2291/molab-2024-09-vlera/tree/main/nat)
 
 ## Week 11 Homework
 
