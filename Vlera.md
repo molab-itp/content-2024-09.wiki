@@ -2,7 +2,6 @@
 
 I started learning swift fundamentals and for that I used this resource: https://docs.swift.org/swift-book/documentation/the-swift-programming-language/guidedtour that was listed under the options we could choose to learn swift fundamentals. I spent 4-5 hours learning and familiarizing myself with swift. The programming language I most familiar with is C++  and it was interesting to see the differences between these two languages.
 
-## Homework
 For the homework "create a playground that produces text art, demonstrate use of variables, for-loops, and functions"
 
 I started by trying out different ideas to practice and learn. I first made a function to print the letters "V" and "M" for my initials with "@" symbol. 
@@ -30,7 +29,7 @@ print(Set(checkpoint2Array).count)
 I was not sure how to do the last one but then I reminded that I could use the Set properties. I don't know if this was the correct way to do this challenge but it did what was required so hopefully it's good!
 
 
-## Homework:
+Homework
 
 hw1:
  "create an Xcode playground that creates an image using ascii text based on the techniques demonstrated in [02-Ascii-Play](https://github.com/molab-itp/02-Ascii-Play)
