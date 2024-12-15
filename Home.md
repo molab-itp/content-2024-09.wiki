@@ -59,7 +59,7 @@ Welcome to the content-2024-09 wiki!
 - 08-James -- [Echos of Infinite](https://github.com/DaBanBa/molab-2024-09-JamesWang/tree/main/FinalProject/The%20Echos%20of%20Infinity)
 - 09-Leo -- [PIGE-ON](https://github.com/ImPrankster/PIGE-ON)
 - 10-Janae --[Title](repo link molab-2024-09-name/week10)
-- 11-Vlera --[Final Project](https://github.com/vm2291/molab-2024-09-vlera/tree/main/sls)
+- 11-Vlera --[Sign language to Speech](https://github.com/vm2291/molab-2024-09-vlera/tree/main/sls)
 
 Welcome to the content-2024-09 wiki!
 
