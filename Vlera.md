@@ -148,12 +148,17 @@ I learned how to use Core Image filters like CISepiaTone, CIPixellate, CIEdgeWor
 
 # Week 9 
 
+I chose to work on the first option for the homework:  
+"setup a firebase project and build one of the firebase tutorial apps:
+FireCards
+MakeItSo"
 
-For this week, I chose to work on the Firebase tutorial app MakeItSo. I downloaded the project from the professor’s repo and set it up in Xcode. Even though I didn’t have a Firebase account initially, I created one during this process and set up a new Firebase project. I also downloaded the GoogleService-Info.plist file and added it to the Xcode project. Luckily, most Firebase libraries were already added by the professor, so I didn’t have to do much there except for confirming everything was correct.
+I worked with the MakeItSo app and followed [this tutorial](https://peterfriese.github.io/MakeItSo/tutorials/makeitso/01-adding-firebase-to-your-project/) to set up Firebase. I started by creating a Firebase account and set up a Firebase project. I downloaded the GoogleService-Info.plist file and since the project already included a plist file, I deleted it and replaced it with mine to make sure Firebase was connected to my account. The Firebase libraries and initialization code were already included in the project, so I just double-checked them and ran the app, which worked fine.
 
-The next step was to initialize Firebase in the app. When I checked the code, I noticed the professor had already added the necessary Firebase setup in MakeItSoApp.swift. This meant I didn’t need to write or modify any initialization code. After that, I ran the app in the iPhone simulator to make sure everything was working. The app launched successfully, and there were no errors related to Firebase, so it looks like I completed the setup correctly.
+The app only lets you add and edit reminders, and the design and experience isn't that good, so I wanted to add a delete feature and improve the UI. I added a trash icon next to each reminder. When the trash icon is clicked, a message asks, “Are you sure you want to delete [reminder name]?” If yes, the reminder is deleted both in the app and in the Firebase database, and a message shows up saying “[reminder name] deleted successfully.” While doing this, I faced some problems where clicking the trash icon opened the edit screen instead of deleting the reminder. I fixed this after a lot of trial and error and learned how to handle multiple actions in SwiftUI.
 
-This process wasn’t too hard, but I needed to double-check steps like adding the plist file and selecting the right Firebase libraries to avoid missing anything important.
+I also changed the UI to make it easier to use. Before, completed reminders were shown in red so I updated instead of the red circle to show a green checkmark with a green strikethrough of the reminder name to make it clear that the reminder is done.
+
 
 
 
