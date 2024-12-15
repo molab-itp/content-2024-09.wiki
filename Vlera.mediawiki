@@ -77,8 +77,7 @@ My solution:
         print("Buzz")
     }
 
-    else {print(i)}
-}
+    else {print(i)}}
 
 
 # Week 4 
