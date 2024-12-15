@@ -148,7 +148,12 @@ I learned how to use Core Image filters like CISepiaTone, CIPixellate, CIEdgeWor
 
 # Week 9 
 
-Coming Soon :)
+
+For this week, I chose to work on the Firebase tutorial app MakeItSo. I downloaded the project from the professor’s repo and set it up in Xcode. Even though I didn’t have a Firebase account initially, I created one during this process and set up a new Firebase project. I also downloaded the GoogleService-Info.plist file and added it to the Xcode project. Luckily, most Firebase libraries were already added by the professor, so I didn’t have to do much there except for confirming everything was correct.
+
+The next step was to initialize Firebase in the app. When I checked the code, I noticed the professor had already added the necessary Firebase setup in MakeItSoApp.swift. This meant I didn’t need to write or modify any initialization code. After that, I ran the app in the iPhone simulator to make sure everything was working. The app launched successfully, and there were no errors related to Firebase, so it looks like I completed the setup correctly.
+
+This process wasn’t too hard, but I needed to double-check steps like adding the plist file and selecting the right Firebase libraries to avoid missing anything important.
 
 
 
