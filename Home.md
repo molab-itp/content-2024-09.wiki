@@ -79,7 +79,7 @@ Welcome to the content-2024-09 wiki!
 - 08-James -- [Failed](https://excessive-oval-2eb.notion.site/Cargo-Ship-Training-Simulator-138974b5ce2780deb170c4ea3ce65d8e)
 - 09-Leo -- [PIGE-ON](https://github.com/ImPrankster/molab-2024-09-Leo/tree/main/week09/PIGE-ON)
 - 10-Janae --[Title](repo link molab-2024-09-name/week09)
-- 11-Vlera --[Title](repo link molab-2024-09-name/week09)
+- 11-Vlera --[Reminder](https://github.com/vm2291/molab-2024-09-vlera/tree/main/week09)
 
 ## Week 08 Homework
 
