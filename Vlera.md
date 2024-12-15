@@ -239,3 +239,11 @@ Remember, you train the model with videos of the same length, more or less. Inde
 
 To get the gesture videos I was planning to download youtube videos however I could not easily find a link as it seems here in the U.S. this is restricted. I found this link: https://publer.io/tools/youtube-downloader that finally worked and I started downloading, editing, and collecting videos. However since this project requires a lot of backstage work and the time is limited I wanted to start another app that I could present next week. Sometimes I get caught up working inside a building  so it will be called 'nature along' people can work/relax hearing rain, ocean waves, or birds chirping sounds and I also want to have another page as a checklist each day making sure I am spending some time outside. 
  
+# Week 13
+
+This week I started working on the new app and I intensively worked on it to complete the main features by next week for the presentation. I did 4 pages: 
+Home - Summary Dashboard includes the total time spent in nature that day and the toggle to switch between a dark mode or a light mode, deafult is the black mode as it's better for accessibility since the contrast is higher. 
+Nature Sounds - It includes navigation to three different sound pages: rain, birds chirping, ocean waves.
+Time Tracker - it tracks the time spent at a specific current time that you start - so when one goes out in nature you press the button to start tracking and when you are going inside you press to stop the tracking and this will be logged and displayed in the home page.
+Nature Journal - When the person is nature they can jot down their oberservations like a unique flower pattern or bird color where they go what did they see and so on.
+
