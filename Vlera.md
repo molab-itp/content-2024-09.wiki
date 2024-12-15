@@ -60,24 +60,8 @@ If it’s a multiple of 3 and 5, print “FizzBuzz”
 Otherwise, just print the number."
 
 My solution:
- for i in 1...100{
-    if (i.isMultiple(of: 3) && i.isMultiple(of: 5))
-
-    {
-     print("FizzBuzz")
-    }
-
-    else if (i.isMultiple(of: 3))
-    {
-        print("Fizz")
-    }
-
-    else if (i.isMultiple(of: 5))
-    {
-        print("Buzz")
-    }
-
-    else {print(i)}}
+ 
+<img width="571" alt="1111" src="https://github.com/user-attachments/assets/ed23f704-8539-4317-97a2-adedde7f45ec" />
 
 
 # Week 4 
