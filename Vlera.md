@@ -240,18 +240,18 @@ Nature Journal - When the person is nature they can jot down their oberservation
 
 ## Week 13 Progress
 
-Throughout the process, I learned how to manage **state, data storage, and view customization** using SwiftUI tools.
+Throughout the process, I learned how to manage state, data storage, and view customization** using SwiftUI tools.
 
 1. **Dark and Light Mode**:  
-   I used `@AppStorage` to toggle between dark mode and light mode, making the app more accessible and user-friendly. I applied `.preferredColorScheme()` and created a dynamic system where the **background color** and **accent colors** change based on the mode. This was challenging at first because some colors (like blue) were hardcoded in the navigation links, which caused conflicts. I fixed this by applying custom colors globally using `.accentColor()` and making adjustments for dark mode.
+   I used @AppStorage to toggle between dark mode and light mode, making the app more accessible and user-friendly. I applied .preferredColorScheme() and created a dynamic system where the background color and accent colors change based on the mode. This was challenging at first because some colors (like blue) were hardcoded in the navigation links, which caused conflicts. I fixed this by applying custom colors globally using .accentColor() and making adjustments for dark mode.
 
 2. **Navigation Links and Buttons**:  
-   On the **Nature Sounds** page, I added navigation links to take users to specific pages (Rain, Birds Chirping, Ocean Waves). Initially, there was an issue where the buttons stopped working because of the way I applied the `.foregroundColor` modifier. I fixed this by organizing the modifiers and ensuring the buttons remained clickable. I also made sure the text color adapts dynamically based on the app theme.
+   On the Nature Sounds page, I added navigation links to take users to specific pages (Rain, Birds Chirping, Ocean Waves). Initially, there was an issue where the buttons stopped working because of the way I applied the .foregroundColor modifier. I fixed this by organizing the modifiers and ensuring the buttons remained clickable. I also made sure the text color adapts dynamically based on the app theme.
 
 3. **State Management and Data Storage**:  
-   For the **Time Tracker** page, I implemented a timer using `Timer` and stored logs using `@AppStorage` and JSON encoding/decoding. I  use `reduce()` to calculate the **total time spent** in nature on a specific day and display it on the **Home Dashboard**. This was difficult because I had to correctly decode and load the data each time the app started. I also improved the format of time display to show "0 hr 0 min 0 s" instead of the default numeric format.
+   For the **Time Tracker** page, I implemented a timer using Timer and stored logs using @AppStorage and JSON encoding/decoding. I  use reduce() to calculate the total time spent in nature on a specific day and display it on the Home Dashboard for the current day. This was difficult because I had to correctly decode and load the data each time the app started. I also improved the format of time display to show "0 hr 0 min 0 s" instead of the default numeric format.
 
 4. **Global UI Customization**:  
-   I learned how to apply custom colors and use the **Assets catalog** to create reusable colors like  **Dark Green**. I applied this color to the navigation bar, background, and buttons, making the app look more polished. I also made sure the navigation bar text and icons appear clearly in both themes.
+I learned how to apply custom colors and use the **Assets catalog** to create reusable colors like  **Dark Green**. I applied this color to the navigation bar, background, and buttons, making the app look more polished. I also made sure the navigation bar text and icons appear clearly in both themes.
 
 
