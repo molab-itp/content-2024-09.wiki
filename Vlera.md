@@ -252,3 +252,39 @@ Nature Journal - When the person is nature they can jot down their oberservation
 I learned how to apply custom colors and use the **Assets catalog** to create reusable colors like  **Dark Green**. I applied this color to the navigation bar, background, and buttons, making the app look more polished. I also made sure the navigation bar text and icons appear clearly in both themes.
 
 
+# Week 14 - Final Project Documentation
+
+ **Nature Along** 
+In today's world many of us spend too much time indoors (including me), disconnected from the natural world. The Nature Along app helps users reconnect with nature, even during their daily routines and encourages them to step outside to observe the unique colors of birds, patterns of flowers, and the serenity that nature provides. For those moments when stepping outside isn’t possible, the app offers calming nature sounds, allowing you to work or relax while listening to nature sounds.
+
+### Features of *Nature Along*:
+1. **Home Dashboard**  
+   - Shows the **total time spent in nature** that current today, with hours and minutes (seconds part of the testing).  
+   - Has a **"View Details"** page to check logs for each day in detail. You can see all sessions for that day like when they started and how long they lasted.  
+   - Includes a toggle for **dark mode and light mode**, with dark mode on by default because it is easier to read.
+
+2. **View Details Page**  
+   - A log page where users can see all sessions for that day like when they started and how long they lasted.  
+   - Users can swipe to see logs for other days.
+   - Graphs representation of the time in nature during that day to show the progress visually.
+
+3. **Time Tracker**  
+   - Users can press a button to **start tracking** their time in nature and then press **stop** when they are done.  
+   - The tracker saves logs of the exact start and stop times for that day. These logs are shown on the **Home Dashboard** and the **"View Details"** page.  
+
+4. **Nature Sounds**  
+   - Lets users work/relax with sounds like **Rain**, **Birds Chirping**, and **Ocean Waves**.  
+   - Each sound has its own page with a background image and a **button** to turn it on/off.
+
+5. **Nature Journal**  
+   - A space where users can write their thoughts or describe what they saw in nature.  
+
+
+---
+
+### Planned Next Steps:
+1. Create a **checklist/goals page for outdoor activities** (like spending 30 mins in a park).  
+2. Allow users to **save Nature Journal notes by date** so they can look back at their entries.  
+3. Improve the **graph view** in the logs for a better way to see trends over time.  
+
+
