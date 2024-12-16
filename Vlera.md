@@ -252,9 +252,9 @@ Nature Journal - When the person is nature they can jot down their oberservation
 I learned how to apply custom colors and use the **Assets catalog** to create reusable colors like  **Dark Green**. I applied this color to the navigation bar, background, and buttons, making the app look more polished. I also made sure the navigation bar text and icons appear clearly in both themes.
 
 
-# Week 14 - Final Project Documentation
+# Week 14 - Final Project Documentation **Nature Along** 
 
- **Nature Along** 
+
 In today's world many of us spend too much time indoors (including me), disconnected from the natural world. The Nature Along app helps users reconnect with nature, even during their daily routines and encourages them to step outside to observe the unique colors of birds, patterns of flowers, and the serenity that nature provides. For those moments when stepping outside isn’t possible, the app offers calming nature sounds, allowing you to work or relax while listening to nature sounds.
 
 ### Features of *Nature Along*:
