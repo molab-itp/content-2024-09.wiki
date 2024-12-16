@@ -238,9 +238,6 @@ Nature Sounds - It includes navigation to three different sound pages: rain, bir
 Time Tracker - it tracks the time spent at a specific current time that you start - so when one goes out in nature you press the button to start tracking and when you are going inside you press to stop the tracking and this will be logged and displayed in the home page.
 Nature Journal - When the person is nature they can jot down their oberservations like a unique flower pattern or bird color where they go what did they see and so on.
 
-## Week 13 Progress
-
-Throughout the process, I learned how to manage state, data storage, and view customization** using SwiftUI tools.
 
 1. **Dark and Light Mode**:  
    I used @AppStorage to toggle between dark mode and light mode, making the app more accessible and user-friendly. I applied .preferredColorScheme() and created a dynamic system where the background color and accent colors change based on the mode. This was challenging at first because some colors (like blue) were hardcoded in the navigation links, which caused conflicts. I fixed this by applying custom colors globally using .accentColor() and making adjustments for dark mode.
