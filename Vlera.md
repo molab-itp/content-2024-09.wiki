@@ -75,7 +75,7 @@ I referred to Hacking with Swift for examples on working with Timer in SwiftUI a
 
 I learned how to use a DatePicker for time selection and calculate the difference between the current time and the selected time. I used Timer to update the current time live and show how the sleep duration changes dynamically. I also learned how to make state changes, like updating the button label and showing a confirmation message, to improve the app’s usability.
 
-I also continued learning from "hacking with swift" watching the videos and went through the review tests. It took me quite some time since the questions were quite tricky but I am glad I did not rush and went through each question carefully and along this process learned a lot, the explanations provided after responding to each are very useful to clarify any doubts.
+I also continued learning from "hacking with swift" watching the videos and did the review tests. I went through closures, passing functions into functions, structs and classes. For the review tests it took me quite some time since the questions were quite tricky but I am glad I did not rush and went through each question carefully and along this process learned a lot, the explanations provided after responding to each are very useful to clarify any doubts.
 
 
 
@@ -89,7 +89,7 @@ At first, I wasn’t sure how to save the countdown data or check if the countdo
 
 Through updating this app, I learned how to use @AppStorage to save data when I close the app and how to work with dates and time to calculate the remaining time for the countdown. I also learned how to show or hide a button depending on whether the countdown is running or not.
 
-For the swift fundamentals I had left these topics: closures, structs, inheritance, optionals and I went through them so now I am focusing on learning through building projects.
+For the swift fundamentals I had a few topics left which were: inheritance, optionals, protocols, extensions and nil coalescing, I went through these topics, did some review tests, and now I am focusing on learning through building projects.
 
 Also, when I wanted to push this week's homework I came across this error:
 <img width="957" alt="githubPushError" src="https://github.com/user-attachments/assets/eaa363fc-6335-406d-81ec-4f67db0a8574">
